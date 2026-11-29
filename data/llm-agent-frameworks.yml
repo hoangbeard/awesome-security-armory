@@ -135,12 +135,3 @@ items:
   tier: watchlist
   added: '2026-11-09'
   notes: 'Watchlist: anomaly: 17411 commits in 90 days (8.3 per contributor), likely automated/agent commits.'
-- repo: microsoft/autogen
-  name: autogen
-  description: Microsoft framework for building multi-agent AI applications.
-  tags:
-  - ai
-  subcategory: Agent Frameworks
-  tier: watchlist
-  added: '2026-11-09'
-  notes: null
