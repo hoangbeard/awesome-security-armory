@@ -347,3 +347,165 @@ candidates:
   added: '2026-11-22'
   reason: NSA-maintained SRE framework widely used in malware analysis; base for GhidraMCP already in candidates; Apache-2.0, created 2019-03-01, last push 2026-11-20, release Ghidra_12.2_build on 2026-10-22. Star count rose sharply versus earlier public figures, verify with snapshots at scoring.
   source: gap-check defensive-security Malware Analysis (https://github.com/NationalSecurityAgency/ghidra)
+- repo: Checkmarx/kics
+  category: devsecops-appsec
+  name: KICS
+  description: Static analysis of infrastructure as code (Terraform, Kubernetes, Docker, CloudFormation, Ansible and more) for security misconfigurations.
+  tags: []
+  subcategory: IaC
+  added: '2026-11-24'
+  reason: Checkmarx-maintained IaC scanner with large query library and docs site (kics.io); Apache-2.0, created 2020-07-08, last push 2026-11-23, release v2.2.1 on 2026-11-09. Check overlap with checkov at scoring.
+  source: gap-check devsecops-appsec IaC (https://github.com/Checkmarx/kics)
+- repo: kubearmor/KubeArmor
+  category: cloud-kubernetes-security
+  name: KubeArmor
+  description: Runtime security enforcement for Kubernetes and VMs using LSMs (AppArmor, SELinux, BPF-LSM) to restrict process, file and network behavior.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-11-24'
+  reason: CNCF sandbox project focused on enforcement, complementing detection-first falco/tetragon; docs site (kubearmor.io); Apache-2.0, created 2020-11-26, last push 2026-11-24, release v1.7.7 on 2026-11-19.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/kubearmor/KubeArmor)
+- repo: hadolint/hadolint
+  category: devsecops-appsec
+  name: hadolint
+  description: Dockerfile linter that checks best practices and runs ShellCheck on RUN instructions, commonly used in CI.
+  tags: []
+  subcategory: Container & SCA
+  added: '2026-11-24'
+  reason: Widely used Dockerfile linter in CI pipelines and pre-commit; GPL-3.0, created 2015-11-15, last push 2026-10-19, release v2.15.1 on 2026-07-31. Lint/hardening focus rather than vuln scanning; confirm subcategory (Container vs IaC) at scoring.
+  source: gap-check devsecops-appsec Container (https://github.com/hadolint/hadolint)
+- repo: opengrep/opengrep
+  category: devsecops-appsec
+  name: Opengrep
+  description: Open-source static analysis engine (community fork of Semgrep CE) for finding bugs and security issues with pattern rules across many languages.
+  tags: []
+  subcategory: SAST
+  added: '2026-11-25'
+  reason: Community-governed SAST engine backed by multiple AppSec vendors after Semgrep's licensing change; LGPL-2.1, created 2024-12-14, last push 2026-11-24, release v2.0.0 on 2026-11-13. Overlaps semgrep/semgrep; decide at scoring whether both belong in Main.
+  source: gap-check devsecops-appsec SAST (https://github.com/opengrep/opengrep)
+- repo: WithSecureOpenSource/chainsaw
+  category: defensive-security
+  name: Chainsaw
+  description: Fast search and hunting over Windows event logs (EVTX) and other forensic artifacts using Sigma rules and custom detections.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-11-25'
+  reason: Widely used DFIR triage tool from WithSecure Labs that complements hayabusa; GPL-3.0, created 2021-08-13, last push 2026-11-15, release v2.18.0 on 2026-11-15. Canonical repo moved from WithSecureLabs/chainsaw.
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/WithSecureOpenSource/chainsaw)
+- repo: securego/gosec
+  category: devsecops-appsec
+  name: gosec
+  description: Go security checker that inspects source code AST/SSA for common security problems, with SARIF output for CI.
+  tags: []
+  subcategory: SAST
+  added: '2026-11-25'
+  reason: De facto Go SAST linter (bundled in golangci-lint) with docs site (securego.io); Apache-2.0, created 2016-07-18, last push 2026-11-24, release v2.30.0 on 2026-10-23.
+  source: gap-check devsecops-appsec SAST (https://github.com/securego/gosec)
+- repo: cartography-cncf/cartography
+  category: cloud-kubernetes-security
+  name: Cartography
+  description: Consolidates cloud, Kubernetes, identity and SaaS assets and their relationships into a Neo4j graph to find attack paths and security risks.
+  tags: []
+  subcategory: Cloud Posture
+  added: '2026-11-26'
+  reason: CNCF-hosted asset-graph tool (originally from Lyft) widely used for cloud security inventory and attack-path analysis; docs site (docs.cartography.dev); Apache-2.0, created 2019-02-27, last push 2026-11-25, release 0.145.0 on 2026-11-19. Graph/inventory focus complements posture scanners like prowler.
+  source: gap-check cloud-kubernetes-security Cloud Posture (https://github.com/cartography-cncf/cartography)
+- repo: projectdiscovery/naabu
+  category: offensive-security
+  name: naabu
+  description: Fast port scanner written in Go with SYN/CONNECT scans, host discovery and easy piping into other ProjectDiscovery recon tools.
+  tags: []
+  subcategory: Recon
+  added: '2026-11-26'
+  reason: Core port-scanning step in the ProjectDiscovery recon chain alongside subfinder/httpx/nuclei (already listed); MIT, created 2020-01-21, last push 2026-11-25, release v2.7.0 on 2026-10-28. OSI-licensed alternative to nmap, which was skipped for its non-standard license.
+  source: gap-check offensive-security Recon (https://github.com/projectdiscovery/naabu)
+- repo: google/timesketch
+  category: defensive-security
+  name: Timesketch
+  description: Collaborative forensic timeline analysis platform for importing, searching and annotating large event timelines (works with plaso output).
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-11-26'
+  reason: Established DFIR timeline tool that pairs with log2timeline/plaso (already listed); Apache-2.0, created 2014-06-19, last push 2026-11-12, release 20261014 on 2026-10-14.
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/google/timesketch)
+- repo: google/grr
+  category: defensive-security
+  name: GRR Rapid Response
+  description: Remote live forensics and incident response framework with agents on endpoints for fleet-wide artifact collection and hunts.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-11-27'
+  reason: Long-running Google incident-response framework with readthedocs docs (grr-doc.readthedocs.io); Apache-2.0, created 2013-12-04, last push 2026-11-26, release v4.0.0.0 on 2025-12-15. Fleet-scale live collection complements timeline tools already listed (plaso, timesketch).
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/google/grr)
+- repo: aquasecurity/tracee
+  category: cloud-kubernetes-security
+  name: Tracee
+  description: eBPF-based runtime security and forensics tool for Linux hosts and Kubernetes that detects suspicious behavior from kernel events.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-11-27'
+  reason: Aqua Security's eBPF runtime detection tool with docs site (aquasecurity.github.io/tracee); Apache-2.0, created 2019-09-18, last push 2026-11-01, release v0.24.1 on 2025-11-19. Alternative to Falco/KubeArmor in the same subcategory.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/aquasecurity/tracee)
+- repo: dfir-iris/iris-web
+  category: defensive-security
+  name: IRIS
+  description: Collaborative incident response case management platform for DFIR teams to track cases, assets, IOCs, evidence and timelines.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-11-27'
+  reason: Open-source IR case-management platform used by DFIR teams; LGPL-3.0 (OSI), created 2021-12-20, last push 2026-11-10, release v2.4.29 on 2026-08-10. Fills the case-management gap next to collection/timeline tools.
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/dfir-iris/iris-web)
+- repo: google/osv-scalibr
+  category: devsecops-appsec
+  name: OSV-SCALIBR
+  description: Google's extensible library and CLI for software composition analysis, extracting installed packages and known vulnerabilities from filesystems and container images.
+  tags: []
+  subcategory: SCA
+  added: '2026-11-28'
+  reason: Google-maintained SCA engine (announced on the Google Security Blog) that also powers osv-scanner v2; Apache-2.0, created 2024-04-10, last push 2026-11-26, release v0.5.4 on 2026-11-26. Complements osv-scanner already listed as the underlying scanning library.
+  source: gap-check devsecops-appsec SCA (https://github.com/google/osv-scalibr)
+- repo: gchq/CyberChef
+  category: defensive-security
+  name: CyberChef
+  description: Browser-based "cyber swiss army knife" from GCHQ for encoding, decoding, decrypting, parsing and analysing data in chained recipes.
+  tags: []
+  subcategory: Data Analysis & Decoding
+  added: '2026-11-28'
+  reason: Widely used analyst tool in SOC, DFIR and CTF work, runs fully client-side (gchq.github.io/CyberChef); Apache-2.0, created 2016-11-28, last push 2026-11-27, release v11.6.0 on 2026-11-20.
+  source: gap-check defensive-security (https://github.com/gchq/CyberChef)
+- repo: lasso-security/mcp-gateway
+  category: ai-security
+  name: Lasso MCP Gateway
+  description: Plugin-based gateway that proxies MCP servers and applies security plugins to sanitize tokens, PII and risky tool responses.
+  tags: []
+  subcategory: MCP Runtime Security
+  added: '2026-11-28'
+  reason: Open-source MCP proxy with guardrail plugins from Lasso Security; MIT, created 2025-04-14, last push 2026-01-22, release v1.2.0 on 2026-01-21. Activity slowed since January, so maintenance should be watched at scoring.
+  source: carried over from 2026-11-26 shortlist (https://github.com/lasso-security/mcp-gateway)
+- repo: mitmproxy/mitmproxy
+  category: offensive-security
+  name: mitmproxy
+  description: Interactive TLS-capable intercepting HTTP proxy with console, web UI (mitmweb) and Python scripting API (mitmdump) for inspecting and modifying traffic.
+  tags: []
+  subcategory: Web
+  added: '2026-11-29'
+  reason: Long-standing open-source intercepting proxy used for web/API and mobile app testing (docs at mitmproxy.org); MIT, created 2010-02-16, last push 2026-11-23, release v12.3.1 on 2026-10-25.
+  source: gap-check offensive-security Web (https://github.com/mitmproxy/mitmproxy)
+- repo: Yelp/detect-secrets
+  category: devsecops-appsec
+  name: detect-secrets
+  description: Baseline-driven secret scanner from Yelp that prevents new secrets from entering a codebase via pre-commit hooks and audits.
+  tags: []
+  subcategory: Secrets
+  added: '2026-11-29'
+  reason: Widely adopted baseline/pre-commit approach to secret detection, complementary to history scanners; Apache-2.0, created 2017-12-05, last push 2026-04-02, latest release v1.5.0 on 2024-05-06. Release cadence is slow, so maintenance should be weighed at scoring.
+  source: carried over from 2026-11-28 shortlist (https://github.com/Yelp/detect-secrets)
+- repo: slsa-framework/slsa-verifier
+  category: devsecops-appsec
+  name: slsa-verifier
+  description: Official SLSA tool to verify build provenance of artifacts and container images generated by SLSA-compliant builders.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-11-29'
+  reason: Reference verifier from the OpenSSF SLSA framework for checking artifact provenance in CI/CD; Apache-2.0, created 2022-03-25, last push 2026-08-07, release v2.7.1 on 2025-06-27.
+  source: carried over from 2026-11-28 shortlist (https://github.com/slsa-framework/slsa-verifier)

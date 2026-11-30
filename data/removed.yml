@@ -204,3 +204,15 @@ removed:
   last_score: 19.5
   reason: score 19.5 below 50 (not admitted)
   source: ai-skills-candidate
+- repo: microsoft/autogen
+  category: llm-agent-frameworks
+  removed: '2026-11-30'
+  last_score: 55.1
+  reason: archived
+  source: weekly-rescore
+- repo: AIPentest/CyberStrikeAI
+  category: offensive-security
+  removed: '2026-11-30'
+  last_score: null
+  reason: HTTP 404 (not found)
+  source: weekly-rescore
