@@ -88,15 +88,6 @@ items:
   tier: main
   added: '2026-11-09'
   notes: null
-- repo: AIPentest/CyberStrikeAI
-  name: CyberStrikeAI
-  description: AI-native penetration testing platform that orchestrates security tools.
-  tags:
-  - ai
-  subcategory: AI Pentest Agents
-  tier: main
-  added: '2026-11-09'
-  notes: null
 - repo: sqlmapproject/sqlmap
   name: sqlmap
   description: Automatic SQL injection detection and database takeover tool.

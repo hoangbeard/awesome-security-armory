@@ -127,7 +127,7 @@ items:
   tags:
   - ai
   subcategory: Coding Workflows
-  tier: watchlist
+  tier: main
   added: '2026-11-09'
   notes: 'Watchlist: anomaly: star velocity 1020 stars/day since creation. Canonical repository; affaan-m/everything-claude-code redirects here.'
 - repo: mattpocock/skills
