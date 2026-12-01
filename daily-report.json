@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T04:10:04.062292+00:00",
+  "generated": "2026-12-01T11:45:17.621037+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -29,21 +29,101 @@
       "published_at": "2026-11-29T21:48:06Z"
     },
     {
+      "repo": "can1357/oh-my-pi",
+      "tag": "v19.4.0",
+      "published_at": "2026-11-30T14:24:48Z"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.333",
+      "published_at": "2026-11-30T22:30:49Z"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "tag": "v21.6.0",
+      "published_at": "2026-11-30T10:39:46Z"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "tag": "v2.14.19",
+      "published_at": "2026-11-30T05:15:02Z"
+    },
+    {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/zai@3.0.60",
-      "published_at": "2026-11-30T00:44:26Z"
+      "tag": "@ai-sdk/vue@2.0.295",
+      "published_at": "2026-11-30T18:58:58Z"
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.26.1",
+      "published_at": "2026-11-30T18:53:08Z"
+    },
+    {
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.47",
+      "published_at": "2026-11-30T13:42:56Z"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "tag": "1.0.10",
+      "published_at": "2026-11-30T07:21:54Z"
+    },
+    {
+      "repo": "snyk/agent-scan",
+      "tag": "v0.7.2",
+      "published_at": "2026-12-01T09:28:57Z"
+    },
+    {
+      "repo": "cisco-ai-defense/mcp-scanner",
+      "tag": "4.8.8",
+      "published_at": "2026-11-30T19:03:41Z"
     },
     {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261130-3d67d2ad",
-      "published_at": "2026-11-30T01:33:20Z"
+      "tag": "20261201-138d7e76",
+      "published_at": "2026-12-01T05:44:29Z"
+    },
+    {
+      "repo": "usestrix/strix",
+      "tag": "v1.8.0",
+      "published_at": "2026-11-30T16:36:14Z"
+    },
+    {
+      "repo": "aquasecurity/kube-bench",
+      "tag": "v0.17.0",
+      "published_at": "2026-11-30T13:22:51Z"
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "tag": "v0.77.0",
+      "published_at": "2026-12-01T10:54:41Z"
+    },
+    {
+      "repo": "DefectDojo/django-DefectDojo",
+      "tag": "3.5.400",
+      "published_at": "2026-11-30T23:20:24Z"
+    },
+    {
+      "repo": "bridgecrewio/checkov",
+      "tag": "3.4.12",
+      "published_at": "2026-11-30T23:02:38Z"
+    },
+    {
+      "repo": "opentofu/opentofu",
+      "tag": "v1.13.11",
+      "published_at": "2026-11-30T15:11:05Z"
+    },
+    {
+      "repo": "jdx/mise",
+      "tag": "v2026.12.0",
+      "published_at": "2026-12-01T07:13:29Z"
     }
   ],
   "stale_push": [
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 985
+      "days": 986
     }
   ],
   "errors": [
