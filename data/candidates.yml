@@ -536,3 +536,30 @@ candidates:
   added: '2026-12-01'
   reason: Widely used linter for GitHub Actions workflows, including untrusted-input script injection checks, complementary to CI/CD security scanners; MIT, created 2021-05-25, last push 2026-07-16, release v1.7.12 on 2026-03-30.
   source: gap-check devsecops-appsec CI/CD Security (https://github.com/rhysd/actionlint)
+- repo: AFLplusplus/AFLplusplus
+  category: devsecops-appsec
+  name: AFL++
+  description: Community-maintained successor to AFL, a coverage-guided fuzzer with QEMU, Unicorn, FRIDA and LLVM instrumentation modes for finding memory-safety bugs.
+  tags: []
+  subcategory: Fuzzing
+  added: '2026-12-02'
+  reason: De facto standard open-source coverage-guided fuzzer, used by OSS-Fuzz and in security research; docs at aflplus.plus; AGPL-3.0, created 2019-05-28, last push 2026-11-27, release v5.03c on 2026-09-02.
+  source: carried over from 2026-12-01 shortlist (https://github.com/AFLplusplus/AFLplusplus)
+- repo: boostsecurityio/poutine
+  category: devsecops-appsec
+  name: poutine
+  description: Security scanner that detects misconfigurations and vulnerabilities in CI/CD build pipelines (GitHub Actions, GitLab CI, Azure Pipelines and more).
+  tags: []
+  subcategory: CI/CD Security
+  added: '2026-12-02'
+  reason: Pipeline-focused supply chain scanner from BoostSecurity that finds injection and untrusted-checkout patterns across repos and orgs, complementary to zizmor and actionlint; Apache-2.0, created 2024-04-09, last push 2026-11-16, release v1.1.6 on 2026-05-22.
+  source: gap-check devsecops-appsec CI/CD Security (https://github.com/boostsecurityio/poutine)
+- repo: CISOfy/lynis
+  category: defensive-security
+  name: Lynis
+  description: Security auditing and hardening tool for Linux, macOS and Unix systems that runs on-host compliance and configuration checks.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-02'
+  reason: Long-standing, widely used host hardening and compliance audit tool with documentation at cisofy.com; GPL-3.0, created 2013-12-10, last push 2026-11-20, release 3.1.7 on 2026-06-25. Host hardening rather than DFIR; confirm subcategory at scoring.
+  source: gap-check defensive-security host hardening (https://github.com/CISOfy/lynis)
