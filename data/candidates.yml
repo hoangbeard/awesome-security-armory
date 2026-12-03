@@ -563,3 +563,30 @@ candidates:
   added: '2026-12-02'
   reason: Long-standing, widely used host hardening and compliance audit tool with documentation at cisofy.com; GPL-3.0, created 2013-12-10, last push 2026-11-20, release 3.1.7 on 2026-06-25. Host hardening rather than DFIR; confirm subcategory at scoring.
   source: gap-check defensive-security host hardening (https://github.com/CISOfy/lynis)
+- repo: google/oss-fuzz
+  category: devsecops-appsec
+  name: OSS-Fuzz
+  description: Google's continuous fuzzing infrastructure and project integrations for critical open-source software, built on libFuzzer, AFL++ and Honggfuzz.
+  tags: []
+  subcategory: Fuzzing
+  added: '2026-12-03'
+  reason: Reference continuous fuzzing setup used by many major open-source projects, with documentation at google.github.io/oss-fuzz; also a self-hostable framework for running fuzz builds locally. Apache-2.0, created 2016-07-20, last push 2026-12-02, no GitHub releases (rolling). Complements AFL++ and oss-fuzz-gen.
+  source: carried over from 2026-12-02 shortlist (https://github.com/google/oss-fuzz)
+- repo: gvisor/gvisor
+  category: cloud-kubernetes-security
+  name: gVisor
+  description: Application kernel that sandboxes containers with an OCI runtime (runsc) to reduce host kernel attack surface.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-03'
+  reason: Widely used container isolation runtime (documented at gvisor.dev) that fills a sandboxing gap next to detection-focused Falco and Tetragon; repo moved from google/gvisor (GitHub redirect). Apache-2.0, created 2018-04-26, last push 2026-12-03, release release-20261130.0 on 2026-12-02. Isolation rather than detection; confirm subcategory at scoring.
+  source: carried over from 2026-12-02 shortlist (https://github.com/gvisor/gvisor)
+- repo: openvex/vexctl
+  category: devsecops-appsec
+  name: vexctl
+  description: CLI to create, merge, attest and apply OpenVEX documents that state whether a vulnerability actually affects a product.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-03'
+  reason: Reference tool of the OpenVEX spec (OpenSSF), used to cut scanner false positives by attaching VEX statements to SBOM and image scans. Apache-2.0, created 2023-01-10, last push 2026-12-01, release v0.4.4 on 2026-06-16. Adoption is modest; weigh at scoring.
+  source: carried over from 2026-12-02 shortlist (https://github.com/openvex/vexctl)
