@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T22:13:21.901682+00:00",
+  "generated": "2026-12-04T11:40:02.609972+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -35,8 +35,8 @@
     },
     {
       "repo": "openai/codex",
-      "tag": "rust-v0.173.0",
-      "published_at": "2026-12-02T02:16:28Z"
+      "tag": "rust-v0.174.0",
+      "published_at": "2026-12-04T02:05:06Z"
     },
     {
       "repo": "OpenHands/OpenHands",
@@ -45,13 +45,13 @@
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.4.2",
-      "published_at": "2026-12-03T16:21:04Z"
+      "tag": "v19.4.3",
+      "published_at": "2026-12-04T01:50:21Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "v0.29.3",
-      "published_at": "2026-12-03T04:05:06Z"
+      "tag": "sdk-typescript-v0.1.45",
+      "published_at": "2026-12-04T02:19:42Z"
     },
     {
       "repo": "anthropics/claude-code",
@@ -65,8 +65,8 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v21.8.0",
-      "published_at": "2026-12-02T11:28:31Z"
+      "tag": "v21.9.0",
+      "published_at": "2026-12-04T08:51:27Z"
     },
     {
       "repo": "addyosmani/agent-skills",
@@ -80,8 +80,13 @@
     },
     {
       "repo": "vercel/ai",
-      "tag": "ai@7.1.0",
-      "published_at": "2026-12-03T20:32:53Z"
+      "tag": "@ai-sdk/alibaba@1.0.80",
+      "published_at": "2026-12-03T22:25:25Z"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "tag": "v1.1.1",
+      "published_at": "2026-12-04T08:21:49Z"
     },
     {
       "repo": "openai/openai-agents-python",
@@ -95,8 +100,8 @@
     },
     {
       "repo": "crewAIInc/crewAI",
-      "tag": "1.15.48",
-      "published_at": "2026-12-02T17:27:14Z"
+      "tag": "1.15.49",
+      "published_at": "2026-12-03T23:20:32Z"
     },
     {
       "repo": "pydantic/pydantic-ai",
@@ -114,6 +119,11 @@
       "published_at": "2026-12-01T15:43:20Z"
     },
     {
+      "repo": "ollama/ollama",
+      "tag": "v0.40.21",
+      "published_at": "2026-12-04T03:20:31Z"
+    },
+    {
       "repo": "BerriAI/litellm",
       "tag": "v1.112.1",
       "published_at": "2026-12-02T21:33:51Z"
@@ -122,6 +132,11 @@
       "repo": "promptfoo/promptfoo",
       "tag": "0.127.0",
       "published_at": "2026-12-02T22:46:07Z"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "tag": "v0.18.0",
+      "published_at": "2026-12-04T03:02:04Z"
     },
     {
       "repo": "snyk/agent-scan",
@@ -154,9 +169,19 @@
       "published_at": "2026-12-02T17:10:44Z"
     },
     {
+      "repo": "OpenCTI-Platform/opencti",
+      "tag": "7.261204.0",
+      "published_at": "2026-12-04T09:32:26Z"
+    },
+    {
       "repo": "Yamato-Security/hayabusa",
       "tag": "v4.5.1",
       "published_at": "2026-12-02T09:06:57Z"
+    },
+    {
+      "repo": "prowler-cloud/prowler",
+      "tag": "5.54.0",
+      "published_at": "2026-12-04T10:50:23Z"
     },
     {
       "repo": "stackrox/stackrox",
@@ -214,6 +239,11 @@
       "published_at": "2026-12-02T16:05:52Z"
     },
     {
+      "repo": "cli/cli",
+      "tag": "v2.106.1",
+      "published_at": "2026-12-04T00:13:44Z"
+    },
+    {
       "repo": "neovim/neovim",
       "tag": "v0.12.7",
       "published_at": "2026-12-01T13:29:30Z"
@@ -240,13 +270,13 @@
     },
     {
       "repo": "NVIDIA/SkillSpector",
-      "tag": "v2.13.8",
-      "published_at": "2026-12-02T04:45:40Z"
+      "tag": "v2.13.9",
+      "published_at": "2026-12-04T10:23:39Z"
     },
     {
       "repo": "vercel-labs/skills",
-      "tag": "v1.10.0",
-      "published_at": "2026-12-02T05:05:17Z"
+      "tag": "v1.10.1",
+      "published_at": "2026-12-04T03:27:48Z"
     }
   ],
   "stale_push": [
