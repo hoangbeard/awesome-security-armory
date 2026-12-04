@@ -590,3 +590,30 @@ candidates:
   added: '2026-12-03'
   reason: Reference tool of the OpenVEX spec (OpenSSF), used to cut scanner false positives by attaching VEX statements to SBOM and image scans. Apache-2.0, created 2023-01-10, last push 2026-12-01, release v0.4.4 on 2026-06-16. Adoption is modest; weigh at scoring.
   source: carried over from 2026-12-02 shortlist (https://github.com/openvex/vexctl)
+- repo: getsops/sops
+  category: devsecops-appsec
+  name: SOPS
+  description: Editor of encrypted files that encrypts values in YAML, JSON, ENV, INI and binary files with age, PGP or cloud KMS keys.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-04'
+  reason: Widely used way to keep secrets encrypted in Git (GitOps with Flux/Argo CD, Terraform), a CNCF project with docs at getsops.io; fills a secrets-management gap next to scanners like gitleaks and trufflehog. MPL-2.0, created 2015-08-13, last push 2026-11-30, release v3.13.3 on 2026-07-23.
+  source: gap-check devsecops-appsec Secrets (https://github.com/getsops/sops)
+- repo: danielmiessler/SecLists
+  category: offensive-security
+  name: SecLists
+  description: Collection of wordlists for security testing, including usernames, passwords, URLs, fuzzing payloads and sensitive data patterns.
+  tags: []
+  subcategory: Web
+  added: '2026-12-04'
+  reason: De facto standard wordlist collection used with ffuf, gobuster and Burp in pentests and CTFs, shipped in Kali. MIT, created 2012-02-19, last push 2026-12-03, release 2026.2 on 2026-10-27. Data resource rather than a tool; confirm subcategory at scoring.
+  source: gap-check offensive-security wordlists (https://github.com/danielmiessler/SecLists)
+- repo: bee-san/RustScan
+  category: offensive-security
+  name: RustScan
+  description: Fast port scanner that finds open ports quickly and pipes them into Nmap for service detection.
+  tags: []
+  subcategory: Recon
+  added: '2026-12-04'
+  reason: Popular network recon scanner used in pentests and CTFs, complementing ProjectDiscovery tooling; repo moved from RustScan/RustScan (GitHub redirect). GPL-3.0, created 2020-07-11, last push 2026-12-01, latest release 2.4.1 on 2025-02-23 (releases are infrequent; weigh maintenance at scoring).
+  source: gap-check offensive-security Recon (https://github.com/bee-san/RustScan)
