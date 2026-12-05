@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:40:02.609972+00:00",
+  "generated": "2026-12-05T04:17:02.675497+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -25,8 +25,8 @@
   "new_releases": [
     {
       "repo": "anomalyco/opencode",
-      "tag": "v2.4.4",
-      "published_at": "2026-12-03T00:37:51Z"
+      "tag": "v2.4.5",
+      "published_at": "2026-12-04T23:55:08Z"
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -39,14 +39,19 @@
       "published_at": "2026-12-04T02:05:06Z"
     },
     {
+      "repo": "aaif-goose/goose",
+      "tag": "v1.62.0",
+      "published_at": "2026-12-04T18:39:36Z"
+    },
+    {
       "repo": "OpenHands/OpenHands",
-      "tag": "v1.48.0",
-      "published_at": "2026-12-02T20:38:26Z"
+      "tag": "v1.49.0",
+      "published_at": "2026-12-05T02:16:40Z"
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.4.3",
-      "published_at": "2026-12-04T01:50:21Z"
+      "tag": "v19.4.4",
+      "published_at": "2026-12-04T19:07:14Z"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -55,8 +60,8 @@
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.336",
-      "published_at": "2026-12-03T20:16:11Z"
+      "tag": "v2.1.337",
+      "published_at": "2026-12-04T19:25:32Z"
     },
     {
       "repo": "charmbracelet/crush",
@@ -79,9 +84,14 @@
       "published_at": "2026-12-03T05:15:55Z"
     },
     {
+      "repo": "Jeffallan/claude-skills",
+      "tag": "v0.5.4",
+      "published_at": "2026-12-04T14:23:22Z"
+    },
+    {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/alibaba@1.0.80",
-      "published_at": "2026-12-03T22:25:25Z"
+      "tag": "@ai-sdk/zai@3.0.64",
+      "published_at": "2026-12-04T22:07:16Z"
     },
     {
       "repo": "ggml-org/llama.cpp",
@@ -95,18 +105,18 @@
     },
     {
       "repo": "langchain-ai/langchain",
-      "tag": "langchain-core==1.9.0",
-      "published_at": "2026-12-03T16:25:38Z"
+      "tag": "langchain-core==1.9.1",
+      "published_at": "2026-12-04T21:00:20Z"
     },
     {
       "repo": "crewAIInc/crewAI",
-      "tag": "1.15.49",
-      "published_at": "2026-12-03T23:20:32Z"
+      "tag": "1.15.50",
+      "published_at": "2026-12-04T22:04:00Z"
     },
     {
       "repo": "pydantic/pydantic-ai",
-      "tag": "v2.78.0",
-      "published_at": "2026-12-02T16:07:21Z"
+      "tag": "v2.79.0",
+      "published_at": "2026-12-04T21:37:44Z"
     },
     {
       "repo": "browser-use/browser-use",
@@ -125,8 +135,8 @@
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.112.1",
-      "published_at": "2026-12-02T21:33:51Z"
+      "tag": "v1.112.2",
+      "published_at": "2026-12-04T22:43:20Z"
     },
     {
       "repo": "promptfoo/promptfoo",
@@ -155,8 +165,8 @@
     },
     {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261202-1c3baba4",
-      "published_at": "2026-12-02T10:23:36Z"
+      "tag": "20261205-231dfbac",
+      "published_at": "2026-12-05T01:42:11Z"
     },
     {
       "repo": "usestrix/strix",
@@ -170,8 +180,8 @@
     },
     {
       "repo": "OpenCTI-Platform/opencti",
-      "tag": "7.261204.0",
-      "published_at": "2026-12-04T09:32:26Z"
+      "tag": "7.261204.1",
+      "published_at": "2026-12-04T13:59:00Z"
     },
     {
       "repo": "Yamato-Security/hayabusa",
@@ -185,8 +195,8 @@
     },
     {
       "repo": "stackrox/stackrox",
-      "tag": "4.11.8",
-      "published_at": "2026-12-03T13:32:32Z"
+      "tag": "4.10.12",
+      "published_at": "2026-12-04T14:37:51Z"
     },
     {
       "repo": "turbot/steampipe",
@@ -225,8 +235,8 @@
     },
     {
       "repo": "astral-sh/uv",
-      "tag": "0.13.12",
-      "published_at": "2026-12-01T22:25:48Z"
+      "tag": "0.13.13",
+      "published_at": "2026-12-04T15:28:05Z"
     },
     {
       "repo": "opentofu/opentofu",
@@ -250,8 +260,8 @@
     },
     {
       "repo": "jdx/mise",
-      "tag": "v2026.12.2",
-      "published_at": "2026-12-03T06:36:19Z"
+      "tag": "v2026.12.3",
+      "published_at": "2026-12-04T11:40:45Z"
     },
     {
       "repo": "jesseduffield/lazygit",
@@ -283,7 +293,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 989
+      "days": 990
     }
   ],
   "errors": [
