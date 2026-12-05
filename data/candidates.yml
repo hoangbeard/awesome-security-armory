@@ -617,3 +617,31 @@ candidates:
   added: '2026-12-04'
   reason: Popular network recon scanner used in pentests and CTFs, complementing ProjectDiscovery tooling; repo moved from RustScan/RustScan (GitHub redirect). GPL-3.0, created 2020-07-11, last push 2026-12-01, latest release 2.4.1 on 2025-02-23 (releases are infrequent; weigh maintenance at scoring).
   source: gap-check offensive-security Recon (https://github.com/bee-san/RustScan)
+- repo: guacsec/guac
+  category: devsecops-appsec
+  name: GUAC
+  description: Graph for Understanding Artifact Composition that ingests SBOMs, SLSA attestations, OSV and Scorecard data into a queryable supply chain graph.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-05'
+  reason: OpenSSF project that aggregates SBOM and attestation metadata to answer blast-radius and dependency questions, complementing syft, grype, osv-scanner and vexctl; docs at guac.sh. Apache-2.0, created 2022-06-10, last push 2026-12-04, release v1.1.0 on 2026-03-13. Adoption is modest; weigh at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/guacsec/guac)
+- repo: hashcat/hashcat
+  category: offensive-security
+  name: hashcat
+  description: GPU-accelerated password recovery tool supporting hundreds of hash types and attack modes.
+  tags: []
+  subcategory: Exploitation
+  added: '2026-12-05'
+  reason: Standard password-cracking tool in pentests, red teams and CTFs, shipped in Kali, docs and wiki at hashcat.net. License is MIT per docs/license.txt (GitHub API reports no SPDX, may need a license_overrides entry). Created 2015-12-04, last push 2026-12-04, release v8.1.0 on 2026-11-30. No password-cracking subcategory exists; confirm subcategory at scoring.
+  source: gap-check offensive-security password cracking (https://github.com/hashcat/hashcat)
+- repo: agamm/claude-code-owasp
+  category: ai-skills
+  name: claude-code-owasp
+  description: Claude Code skill and plugin with OWASP security best practices (Top 10:2025, ASVS) and a security review workflow for AI coding agents.
+  tags:
+  - ai
+  subcategory: Security Skills
+  added: '2026-12-05'
+  reason: Focused AppSec skill pack for coding agents with a review checklist, finding-triage rubric and evals, installable as a Claude Code plugin or plain SKILL.md folder. MIT, created 2026-01-30, last push 2026-11-03, no GitHub releases. Single-author project with modest adoption; weigh at scoring.
+  source: GitHub search topic:claude-skills security (https://github.com/agamm/claude-code-owasp)
