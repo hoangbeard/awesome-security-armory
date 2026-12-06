@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:17:02.675497+00:00",
+  "generated": "2026-12-06T03:53:28.661526+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -50,8 +50,8 @@
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.4.4",
-      "published_at": "2026-12-04T19:07:14Z"
+      "tag": "v19.4.5",
+      "published_at": "2026-12-05T20:09:08Z"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -70,8 +70,8 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v21.9.0",
-      "published_at": "2026-12-04T08:51:27Z"
+      "tag": "v21.10.0",
+      "published_at": "2026-12-05T08:07:18Z"
     },
     {
       "repo": "addyosmani/agent-skills",
@@ -92,6 +92,11 @@
       "repo": "vercel/ai",
       "tag": "@ai-sdk/zai@3.0.64",
       "published_at": "2026-12-04T22:07:16Z"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "tag": "v2.7.0",
+      "published_at": "2026-12-05T09:05:24Z"
     },
     {
       "repo": "ggml-org/llama.cpp",
@@ -165,8 +170,8 @@
     },
     {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261205-231dfbac",
-      "published_at": "2026-12-05T01:42:11Z"
+      "tag": "20261205-eea429cd",
+      "published_at": "2026-12-05T22:11:44Z"
     },
     {
       "repo": "usestrix/strix",
@@ -293,7 +298,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 990
+      "days": 991
     }
   ],
   "errors": [
