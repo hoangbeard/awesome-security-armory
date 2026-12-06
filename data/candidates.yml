@@ -645,3 +645,30 @@ candidates:
   added: '2026-12-05'
   reason: Focused AppSec skill pack for coding agents with a review checklist, finding-triage rubric and evals, installable as a Claude Code plugin or plain SKILL.md folder. MIT, created 2026-01-30, last push 2026-11-03, no GitHub releases. Single-author project with modest adoption; weigh at scoring.
   source: GitHub search topic:claude-skills security (https://github.com/agamm/claude-code-owasp)
+- repo: sigstore/rekor
+  category: devsecops-appsec
+  name: Rekor
+  description: Sigstore's software supply chain transparency log, an immutable tamper-resistant ledger of signed metadata with a REST API and CLI.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-06'
+  reason: Core Sigstore component behind cosign keyless signing and npm/PyPI provenance, so a natural pair for cosign already listed; docs at docs.sigstore.dev. Apache-2.0, created 2020-06-17, last push 2026-12-04, release v1.6.5 on 2026-11-22. Mostly infrastructure rather than an end-user tool; weigh practical use at scoring.
+  source: gap-check devsecops-appsec Supply Chain, Sigstore project (https://github.com/sigstore/rekor)
+- repo: volatilityfoundation/volatility3
+  category: defensive-security
+  name: Volatility 3
+  description: Memory forensics framework for extracting artifacts from RAM images of Windows, Linux and macOS systems.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-06'
+  reason: Standard memory forensics framework in DFIR and incident response training, documented at volatility3.readthedocs.io. Licensed under the Volatility Software License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate unless an override shows otherwise. Created 2014-01-26, last push 2026-12-04, release v2.28.2 on 2026-09-17.
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/volatilityfoundation/volatility3)
+- repo: nmap/nmap
+  category: offensive-security
+  name: Nmap
+  description: Network scanner for host discovery, port and service detection, OS fingerprinting and scripted checks via NSE.
+  tags: []
+  subcategory: Recon
+  added: '2026-12-06'
+  reason: Baseline network discovery tool in pentests, CTFs and security courses, with extensive docs at nmap.org; complements RustScan already in candidates. GitHub repo is the official mirror of the SVN tree. Licensed under the Nmap Public Source License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate. Created 2012-03-09, last push 2026-12-06, no GitHub releases (releases ship on nmap.org).
+  source: gap-check offensive-security Recon (https://github.com/nmap/nmap)
