@@ -509,3 +509,166 @@ candidates:
   added: '2026-11-29'
   reason: Reference verifier from the OpenSSF SLSA framework for checking artifact provenance in CI/CD; Apache-2.0, created 2022-03-25, last push 2026-08-07, release v2.7.1 on 2025-06-27.
   source: carried over from 2026-11-28 shortlist (https://github.com/slsa-framework/slsa-verifier)
+- repo: BishopFox/sliver
+  category: offensive-security
+  name: Sliver
+  description: Cross-platform adversary emulation and red team C2 framework from Bishop Fox, with implants over mTLS, WireGuard, HTTP(S) and DNS.
+  tags: []
+  subcategory: C2 & Post-Exploitation
+  added: '2026-12-01'
+  reason: Widely used open-source C2 for authorized red team engagements, maintained by Bishop Fox with docs at sliver.sh; GPL-3.0, created 2019-01-17, last push 2026-12-01, release v1.7.9 on 2026-10-25.
+  source: gap-check offensive-security C2 & Post-Exploitation (https://github.com/BishopFox/sliver)
+- repo: apache/caldera
+  category: defensive-security
+  name: Caldera
+  description: Automated adversary emulation platform (originally MITRE Caldera) built on MITRE ATT&CK for running breach-and-attack simulations and testing detections.
+  tags: []
+  subcategory: Detection Engineering
+  added: '2026-12-01'
+  reason: Established ATT&CK-based adversary emulation platform for purple teaming and detection validation; repo moved from mitre/caldera to apache/caldera (GitHub redirect, homepage caldera.apache.org); Apache-2.0, created 2017-11-29, last push 2026-11-30, latest release 5.3.0 on 2025-04-24 (release cadence slow, weigh at scoring).
+  source: gap-check defensive-security Detection Engineering (https://github.com/apache/caldera)
+- repo: rhysd/actionlint
+  category: devsecops-appsec
+  name: actionlint
+  description: Static checker for GitHub Actions workflow files that catches syntax errors, type mismatches, script injection risks and shellcheck issues.
+  tags: []
+  subcategory: CI/CD Security
+  added: '2026-12-01'
+  reason: Widely used linter for GitHub Actions workflows, including untrusted-input script injection checks, complementary to CI/CD security scanners; MIT, created 2021-05-25, last push 2026-07-16, release v1.7.12 on 2026-03-30.
+  source: gap-check devsecops-appsec CI/CD Security (https://github.com/rhysd/actionlint)
+- repo: AFLplusplus/AFLplusplus
+  category: devsecops-appsec
+  name: AFL++
+  description: Community-maintained successor to AFL, a coverage-guided fuzzer with QEMU, Unicorn, FRIDA and LLVM instrumentation modes for finding memory-safety bugs.
+  tags: []
+  subcategory: Fuzzing
+  added: '2026-12-02'
+  reason: De facto standard open-source coverage-guided fuzzer, used by OSS-Fuzz and in security research; docs at aflplus.plus; AGPL-3.0, created 2019-05-28, last push 2026-11-27, release v5.03c on 2026-09-02.
+  source: carried over from 2026-12-01 shortlist (https://github.com/AFLplusplus/AFLplusplus)
+- repo: boostsecurityio/poutine
+  category: devsecops-appsec
+  name: poutine
+  description: Security scanner that detects misconfigurations and vulnerabilities in CI/CD build pipelines (GitHub Actions, GitLab CI, Azure Pipelines and more).
+  tags: []
+  subcategory: CI/CD Security
+  added: '2026-12-02'
+  reason: Pipeline-focused supply chain scanner from BoostSecurity that finds injection and untrusted-checkout patterns across repos and orgs, complementary to zizmor and actionlint; Apache-2.0, created 2024-04-09, last push 2026-11-16, release v1.1.6 on 2026-05-22.
+  source: gap-check devsecops-appsec CI/CD Security (https://github.com/boostsecurityio/poutine)
+- repo: CISOfy/lynis
+  category: defensive-security
+  name: Lynis
+  description: Security auditing and hardening tool for Linux, macOS and Unix systems that runs on-host compliance and configuration checks.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-02'
+  reason: Long-standing, widely used host hardening and compliance audit tool with documentation at cisofy.com; GPL-3.0, created 2013-12-10, last push 2026-11-20, release 3.1.7 on 2026-06-25. Host hardening rather than DFIR; confirm subcategory at scoring.
+  source: gap-check defensive-security host hardening (https://github.com/CISOfy/lynis)
+- repo: google/oss-fuzz
+  category: devsecops-appsec
+  name: OSS-Fuzz
+  description: Google's continuous fuzzing infrastructure and project integrations for critical open-source software, built on libFuzzer, AFL++ and Honggfuzz.
+  tags: []
+  subcategory: Fuzzing
+  added: '2026-12-03'
+  reason: Reference continuous fuzzing setup used by many major open-source projects, with documentation at google.github.io/oss-fuzz; also a self-hostable framework for running fuzz builds locally. Apache-2.0, created 2016-07-20, last push 2026-12-02, no GitHub releases (rolling). Complements AFL++ and oss-fuzz-gen.
+  source: carried over from 2026-12-02 shortlist (https://github.com/google/oss-fuzz)
+- repo: gvisor/gvisor
+  category: cloud-kubernetes-security
+  name: gVisor
+  description: Application kernel that sandboxes containers with an OCI runtime (runsc) to reduce host kernel attack surface.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-03'
+  reason: Widely used container isolation runtime (documented at gvisor.dev) that fills a sandboxing gap next to detection-focused Falco and Tetragon; repo moved from google/gvisor (GitHub redirect). Apache-2.0, created 2018-04-26, last push 2026-12-03, release release-20261130.0 on 2026-12-02. Isolation rather than detection; confirm subcategory at scoring.
+  source: carried over from 2026-12-02 shortlist (https://github.com/gvisor/gvisor)
+- repo: openvex/vexctl
+  category: devsecops-appsec
+  name: vexctl
+  description: CLI to create, merge, attest and apply OpenVEX documents that state whether a vulnerability actually affects a product.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-03'
+  reason: Reference tool of the OpenVEX spec (OpenSSF), used to cut scanner false positives by attaching VEX statements to SBOM and image scans. Apache-2.0, created 2023-01-10, last push 2026-12-01, release v0.4.4 on 2026-06-16. Adoption is modest; weigh at scoring.
+  source: carried over from 2026-12-02 shortlist (https://github.com/openvex/vexctl)
+- repo: getsops/sops
+  category: devsecops-appsec
+  name: SOPS
+  description: Editor of encrypted files that encrypts values in YAML, JSON, ENV, INI and binary files with age, PGP or cloud KMS keys.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-04'
+  reason: Widely used way to keep secrets encrypted in Git (GitOps with Flux/Argo CD, Terraform), a CNCF project with docs at getsops.io; fills a secrets-management gap next to scanners like gitleaks and trufflehog. MPL-2.0, created 2015-08-13, last push 2026-11-30, release v3.13.3 on 2026-07-23.
+  source: gap-check devsecops-appsec Secrets (https://github.com/getsops/sops)
+- repo: danielmiessler/SecLists
+  category: offensive-security
+  name: SecLists
+  description: Collection of wordlists for security testing, including usernames, passwords, URLs, fuzzing payloads and sensitive data patterns.
+  tags: []
+  subcategory: Web
+  added: '2026-12-04'
+  reason: De facto standard wordlist collection used with ffuf, gobuster and Burp in pentests and CTFs, shipped in Kali. MIT, created 2012-02-19, last push 2026-12-03, release 2026.2 on 2026-10-27. Data resource rather than a tool; confirm subcategory at scoring.
+  source: gap-check offensive-security wordlists (https://github.com/danielmiessler/SecLists)
+- repo: bee-san/RustScan
+  category: offensive-security
+  name: RustScan
+  description: Fast port scanner that finds open ports quickly and pipes them into Nmap for service detection.
+  tags: []
+  subcategory: Recon
+  added: '2026-12-04'
+  reason: Popular network recon scanner used in pentests and CTFs, complementing ProjectDiscovery tooling; repo moved from RustScan/RustScan (GitHub redirect). GPL-3.0, created 2020-07-11, last push 2026-12-01, latest release 2.4.1 on 2025-02-23 (releases are infrequent; weigh maintenance at scoring).
+  source: gap-check offensive-security Recon (https://github.com/bee-san/RustScan)
+- repo: guacsec/guac
+  category: devsecops-appsec
+  name: GUAC
+  description: Graph for Understanding Artifact Composition that ingests SBOMs, SLSA attestations, OSV and Scorecard data into a queryable supply chain graph.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-05'
+  reason: OpenSSF project that aggregates SBOM and attestation metadata to answer blast-radius and dependency questions, complementing syft, grype, osv-scanner and vexctl; docs at guac.sh. Apache-2.0, created 2022-06-10, last push 2026-12-04, release v1.1.0 on 2026-03-13. Adoption is modest; weigh at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/guacsec/guac)
+- repo: hashcat/hashcat
+  category: offensive-security
+  name: hashcat
+  description: GPU-accelerated password recovery tool supporting hundreds of hash types and attack modes.
+  tags: []
+  subcategory: Exploitation
+  added: '2026-12-05'
+  reason: Standard password-cracking tool in pentests, red teams and CTFs, shipped in Kali, docs and wiki at hashcat.net. License is MIT per docs/license.txt (GitHub API reports no SPDX, may need a license_overrides entry). Created 2015-12-04, last push 2026-12-04, release v8.1.0 on 2026-11-30. No password-cracking subcategory exists; confirm subcategory at scoring.
+  source: gap-check offensive-security password cracking (https://github.com/hashcat/hashcat)
+- repo: agamm/claude-code-owasp
+  category: ai-skills
+  name: claude-code-owasp
+  description: Claude Code skill and plugin with OWASP security best practices (Top 10:2025, ASVS) and a security review workflow for AI coding agents.
+  tags:
+  - ai
+  subcategory: Security Skills
+  added: '2026-12-05'
+  reason: Focused AppSec skill pack for coding agents with a review checklist, finding-triage rubric and evals, installable as a Claude Code plugin or plain SKILL.md folder. MIT, created 2026-01-30, last push 2026-11-03, no GitHub releases. Single-author project with modest adoption; weigh at scoring.
+  source: GitHub search topic:claude-skills security (https://github.com/agamm/claude-code-owasp)
+- repo: sigstore/rekor
+  category: devsecops-appsec
+  name: Rekor
+  description: Sigstore's software supply chain transparency log, an immutable tamper-resistant ledger of signed metadata with a REST API and CLI.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-06'
+  reason: Core Sigstore component behind cosign keyless signing and npm/PyPI provenance, so a natural pair for cosign already listed; docs at docs.sigstore.dev. Apache-2.0, created 2020-06-17, last push 2026-12-04, release v1.6.5 on 2026-11-22. Mostly infrastructure rather than an end-user tool; weigh practical use at scoring.
+  source: gap-check devsecops-appsec Supply Chain, Sigstore project (https://github.com/sigstore/rekor)
+- repo: volatilityfoundation/volatility3
+  category: defensive-security
+  name: Volatility 3
+  description: Memory forensics framework for extracting artifacts from RAM images of Windows, Linux and macOS systems.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-06'
+  reason: Standard memory forensics framework in DFIR and incident response training, documented at volatility3.readthedocs.io. Licensed under the Volatility Software License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate unless an override shows otherwise. Created 2014-01-26, last push 2026-12-04, release v2.28.2 on 2026-09-17.
+  source: gap-check defensive-security Endpoint & DFIR (https://github.com/volatilityfoundation/volatility3)
+- repo: nmap/nmap
+  category: offensive-security
+  name: Nmap
+  description: Network scanner for host discovery, port and service detection, OS fingerprinting and scripted checks via NSE.
+  tags: []
+  subcategory: Recon
+  added: '2026-12-06'
+  reason: Baseline network discovery tool in pentests, CTFs and security courses, with extensive docs at nmap.org; complements RustScan already in candidates. GitHub repo is the official mirror of the SVN tree. Licensed under the Nmap Public Source License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate. Created 2012-03-09, last push 2026-12-06, no GitHub releases (releases ship on nmap.org).
+  source: gap-check offensive-security Recon (https://github.com/nmap/nmap)
