@@ -1,0 +1,1116 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Saigon (UTC+7)",
+  "repos": {
+    "Kilo-Org/kilocode": {
+      "stars": 28221,
+      "forks": 3430,
+      "pushed_at": "2026-12-06T20:10:44Z",
+      "archived": false
+    },
+    "anomalyco/opencode": {
+      "stars": 231402,
+      "forks": 31645,
+      "pushed_at": "2026-12-06T20:50:28Z",
+      "archived": false
+    },
+    "cline/cline": {
+      "stars": 72102,
+      "forks": 8044,
+      "pushed_at": "2026-12-06T06:45:01Z",
+      "archived": false
+    },
+    "google-gemini/gemini-cli": {
+      "stars": 109698,
+      "forks": 15094,
+      "pushed_at": "2026-12-06T01:17:42Z",
+      "archived": false
+    },
+    "openai/codex": {
+      "stars": 137474,
+      "forks": 21769,
+      "pushed_at": "2026-12-06T20:46:37Z",
+      "archived": false
+    },
+    "aaif-goose/goose": {
+      "stars": 57362,
+      "forks": 6751,
+      "pushed_at": "2026-12-04T18:38:00Z",
+      "archived": false
+    },
+    "OpenHands/OpenHands": {
+      "stars": 95020,
+      "forks": 12765,
+      "pushed_at": "2026-12-06T21:03:09Z",
+      "archived": false
+    },
+    "continuedev/continue": {
+      "stars": 36630,
+      "forks": 5611,
+      "pushed_at": "2026-12-03T22:30:19Z",
+      "archived": false
+    },
+    "deepseek-ai/deepseek-harness": {
+      "stars": 291553,
+      "forks": 36605,
+      "pushed_at": "2026-12-05T14:05:59Z",
+      "archived": false
+    },
+    "can1357/oh-my-pi": {
+      "stars": 40633,
+      "forks": 4755,
+      "pushed_at": "2026-12-06T20:38:02Z",
+      "archived": false
+    },
+    "QwenLM/qwen-code": {
+      "stars": 31163,
+      "forks": 3615,
+      "pushed_at": "2026-12-06T21:08:00Z",
+      "archived": false
+    },
+    "anthropics/claude-code": {
+      "stars": 158336,
+      "forks": 25209,
+      "pushed_at": "2026-12-06T20:30:27Z",
+      "archived": false
+    },
+    "charmbracelet/crush": {
+      "stars": 29287,
+      "forks": 2425,
+      "pushed_at": "2026-12-05T20:39:49Z",
+      "archived": false
+    },
+    "Aider-AI/aider": {
+      "stars": 50381,
+      "forks": 5164,
+      "pushed_at": "2026-05-22T14:02:20Z",
+      "archived": false
+    },
+    "SWE-agent/SWE-agent": {
+      "stars": 20930,
+      "forks": 2292,
+      "pushed_at": "2026-11-23T23:02:05Z",
+      "archived": false
+    },
+    "TabbyML/tabby": {
+      "stars": 33943,
+      "forks": 1805,
+      "pushed_at": "2026-06-30T20:38:02Z",
+      "archived": false
+    },
+    "xai-org/grok-build": {
+      "stars": 28147,
+      "forks": 5287,
+      "pushed_at": "2026-09-29T16:57:13Z",
+      "archived": false
+    },
+    "sickn33/agentic-awesome-skills": {
+      "stars": 50934,
+      "forks": 7396,
+      "pushed_at": "2026-12-06T16:42:13Z",
+      "archived": false
+    },
+    "github/awesome-copilot": {
+      "stars": 41883,
+      "forks": 5513,
+      "pushed_at": "2026-12-06T20:42:24Z",
+      "archived": false
+    },
+    "NVIDIA/skills": {
+      "stars": 4367,
+      "forks": 599,
+      "pushed_at": "2026-12-05T10:09:23Z",
+      "archived": false
+    },
+    "addyosmani/agent-skills": {
+      "stars": 123043,
+      "forks": 12787,
+      "pushed_at": "2026-12-03T05:46:19Z",
+      "archived": false
+    },
+    "VoltAgent/awesome-agent-skills": {
+      "stars": 37862,
+      "forks": 4350,
+      "pushed_at": "2026-11-29T12:06:43Z",
+      "archived": false
+    },
+    "alirezarezvani/claude-skills": {
+      "stars": 30982,
+      "forks": 4267,
+      "pushed_at": "2026-12-05T05:05:04Z",
+      "archived": false
+    },
+    "wshobson/agents": {
+      "stars": 43280,
+      "forks": 4584,
+      "pushed_at": "2026-12-02T15:11:02Z",
+      "archived": false
+    },
+    "anthropics/claude-plugins-official": {
+      "stars": 49293,
+      "forks": 5223,
+      "pushed_at": "2026-12-06T02:37:26Z",
+      "archived": false
+    },
+    "google-gemini/gemini-skills": {
+      "stars": 5115,
+      "forks": 564,
+      "pushed_at": "2026-12-03T06:42:04Z",
+      "archived": false
+    },
+    "Jeffallan/claude-skills": {
+      "stars": 12617,
+      "forks": 1252,
+      "pushed_at": "2026-12-06T17:25:33Z",
+      "archived": false
+    },
+    "getsentry/skills": {
+      "stars": 1229,
+      "forks": 75,
+      "pushed_at": "2026-11-14T19:39:01Z",
+      "archived": false
+    },
+    "prompt-security/clawsec": {
+      "stars": 1141,
+      "forks": 112,
+      "pushed_at": "2026-12-06T06:05:14Z",
+      "archived": false
+    },
+    "davepoon/buildwithclaude": {
+      "stars": 3836,
+      "forks": 831,
+      "pushed_at": "2026-12-05T13:52:07Z",
+      "archived": false
+    },
+    "affaan-m/ECC": {
+      "stars": 317647,
+      "forks": 46525,
+      "pushed_at": "2026-12-01T22:33:12Z",
+      "archived": false
+    },
+    "mattpocock/skills": {
+      "stars": 341168,
+      "forks": 28952,
+      "pushed_at": "2026-12-06T19:35:47Z",
+      "archived": false
+    },
+    "obra/superpowers": {
+      "stars": 333840,
+      "forks": 29939,
+      "pushed_at": "2026-11-28T05:13:56Z",
+      "archived": false
+    },
+    "SnailSploit/Claude-Red": {
+      "stars": 11954,
+      "forks": 1689,
+      "pushed_at": "2026-11-17T14:13:12Z",
+      "archived": false
+    },
+    "google/skills": {
+      "stars": 25686,
+      "forks": 2123,
+      "pushed_at": "2026-12-06T12:56:30Z",
+      "archived": false
+    },
+    "microsoft/skills": {
+      "stars": 3317,
+      "forks": 386,
+      "pushed_at": "2026-12-04T15:35:06Z",
+      "archived": false
+    },
+    "trailofbits/skills": {
+      "stars": 8675,
+      "forks": 762,
+      "pushed_at": "2026-12-02T16:36:49Z",
+      "archived": false
+    },
+    "supabase/agent-skills": {
+      "stars": 3201,
+      "forks": 293,
+      "pushed_at": "2026-12-02T10:57:03Z",
+      "archived": false
+    },
+    "vercel-labs/agent-skills": {
+      "stars": 35537,
+      "forks": 3108,
+      "pushed_at": "2026-11-20T19:20:13Z",
+      "archived": false
+    },
+    "agentskills/agentskills": {
+      "stars": 27928,
+      "forks": 2124,
+      "pushed_at": "2026-11-04T19:47:27Z",
+      "archived": false
+    },
+    "openai/plugins": {
+      "stars": 8588,
+      "forks": 1159,
+      "pushed_at": "2026-11-18T19:14:28Z",
+      "archived": false
+    },
+    "cloudflare/security-audit-skill": {
+      "stars": 82766,
+      "forks": 5646,
+      "pushed_at": "2026-09-14T19:29:02Z",
+      "archived": false
+    },
+    "BehiSecc/awesome-claude-skills": {
+      "stars": 10538,
+      "forks": 2538,
+      "pushed_at": "2026-11-02T12:16:33Z",
+      "archived": false
+    },
+    "openai/skills": {
+      "stars": 29349,
+      "forks": 2092,
+      "pushed_at": "2026-10-28T17:31:41Z",
+      "archived": false
+    },
+    "anthropics/skills": {
+      "stars": 205105,
+      "forks": 24048,
+      "pushed_at": "2026-12-04T17:29:03Z",
+      "archived": false
+    },
+    "cursor/plugins": {
+      "stars": 22087,
+      "forks": 2777,
+      "pushed_at": "2026-12-05T22:25:54Z",
+      "archived": false
+    },
+    "PatrickJS/awesome-cursorrules": {
+      "stars": 41214,
+      "forks": 3577,
+      "pushed_at": "2026-05-30T18:01:29Z",
+      "archived": false
+    },
+    "UnitOneAI/SecuritySkills": {
+      "stars": 122,
+      "forks": 135,
+      "pushed_at": "2026-06-18T20:00:00Z",
+      "archived": false
+    },
+    "vercel/ai": {
+      "stars": 28412,
+      "forks": 5831,
+      "pushed_at": "2026-12-06T05:33:29Z",
+      "archived": false
+    },
+    "vllm-project/vllm": {
+      "stars": 98326,
+      "forks": 25794,
+      "pushed_at": "2026-12-06T20:46:18Z",
+      "archived": false
+    },
+    "modelcontextprotocol/servers": {
+      "stars": 92604,
+      "forks": 12038,
+      "pushed_at": "2026-12-05T09:05:23Z",
+      "archived": false
+    },
+    "ggml-org/llama.cpp": {
+      "stars": 137922,
+      "forks": 26733,
+      "pushed_at": "2026-12-06T20:56:35Z",
+      "archived": false
+    },
+    "openai/openai-agents-python": {
+      "stars": 31074,
+      "forks": 5183,
+      "pushed_at": "2026-12-06T20:20:45Z",
+      "archived": false
+    },
+    "langchain-ai/langchain": {
+      "stars": 150449,
+      "forks": 25247,
+      "pushed_at": "2026-12-06T20:54:20Z",
+      "archived": false
+    },
+    "crewAIInc/crewAI": {
+      "stars": 61582,
+      "forks": 9411,
+      "pushed_at": "2026-12-04T22:03:58Z",
+      "archived": false
+    },
+    "pydantic/pydantic-ai": {
+      "stars": 21556,
+      "forks": 3395,
+      "pushed_at": "2026-12-06T21:15:36Z",
+      "archived": false
+    },
+    "browser-use/browser-use": {
+      "stars": 122895,
+      "forks": 13767,
+      "pushed_at": "2026-12-06T04:32:56Z",
+      "archived": false
+    },
+    "langchain-ai/langgraph": {
+      "stars": 45920,
+      "forks": 7964,
+      "pushed_at": "2026-12-06T20:44:44Z",
+      "archived": false
+    },
+    "run-llama/llama_index": {
+      "stars": 53170,
+      "forks": 8741,
+      "pushed_at": "2026-12-06T11:17:40Z",
+      "archived": false
+    },
+    "ollama/ollama": {
+      "stars": 189377,
+      "forks": 19438,
+      "pushed_at": "2026-12-05T03:00:09Z",
+      "archived": false
+    },
+    "modelcontextprotocol/python-sdk": {
+      "stars": 25080,
+      "forks": 4213,
+      "pushed_at": "2026-12-01T16:52:41Z",
+      "archived": false
+    },
+    "BerriAI/litellm": {
+      "stars": 64614,
+      "forks": 13860,
+      "pushed_at": "2026-12-06T20:56:31Z",
+      "archived": false
+    },
+    "microsoft/PyRIT": {
+      "stars": 5291,
+      "forks": 1191,
+      "pushed_at": "2026-12-06T07:25:33Z",
+      "archived": false
+    },
+    "promptfoo/promptfoo": {
+      "stars": 28069,
+      "forks": 2942,
+      "pushed_at": "2026-12-06T20:24:38Z",
+      "archived": false
+    },
+    "Giskard-AI/giskard-oss": {
+      "stars": 5992,
+      "forks": 591,
+      "pushed_at": "2026-12-06T02:26:51Z",
+      "archived": false
+    },
+    "NVIDIA-NeMo/Guardrails": {
+      "stars": 7650,
+      "forks": 933,
+      "pushed_at": "2026-12-05T15:59:28Z",
+      "archived": false
+    },
+    "NVIDIA/garak": {
+      "stars": 10332,
+      "forks": 1577,
+      "pushed_at": "2026-12-04T16:21:13Z",
+      "archived": false
+    },
+    "data-privacy-stack/presidio": {
+      "stars": 12209,
+      "forks": 1495,
+      "pushed_at": "2026-11-28T15:37:12Z",
+      "archived": false
+    },
+    "snyk/agent-scan": {
+      "stars": 3316,
+      "forks": 307,
+      "pushed_at": "2026-12-06T21:13:43Z",
+      "archived": false
+    },
+    "Trusted-AI/adversarial-robustness-toolbox": {
+      "stars": 6341,
+      "forks": 1359,
+      "pushed_at": "2026-11-27T10:08:17Z",
+      "archived": false
+    },
+    "cisco-ai-defense/mcp-scanner": {
+      "stars": 1137,
+      "forks": 179,
+      "pushed_at": "2026-12-05T01:00:13Z",
+      "archived": false
+    },
+    "msoedov/agentic_security": {
+      "stars": 2064,
+      "forks": 331,
+      "pushed_at": "2026-12-02T20:24:03Z",
+      "archived": false
+    },
+    "guardrails-ai/guardrails": {
+      "stars": 7670,
+      "forks": 756,
+      "pushed_at": "2026-12-01T22:04:48Z",
+      "archived": false
+    },
+    "confident-ai/deepteam": {
+      "stars": 3138,
+      "forks": 516,
+      "pushed_at": "2026-11-25T16:32:10Z",
+      "archived": false
+    },
+    "protectai/modelscan": {
+      "stars": 808,
+      "forks": 179,
+      "pushed_at": "2026-09-28T23:10:13Z",
+      "archived": false
+    },
+    "splx-ai/agentic-radar": {
+      "stars": 1080,
+      "forks": 155,
+      "pushed_at": "2026-11-13T13:28:44Z",
+      "archived": false
+    },
+    "rapid7/metasploit-framework": {
+      "stars": 39754,
+      "forks": 15079,
+      "pushed_at": "2026-12-05T01:30:50Z",
+      "archived": false
+    },
+    "projectdiscovery/nuclei": {
+      "stars": 33596,
+      "forks": 4116,
+      "pushed_at": "2026-12-04T16:22:18Z",
+      "archived": false
+    },
+    "fortra/impacket": {
+      "stars": 16365,
+      "forks": 4004,
+      "pushed_at": "2026-12-02T05:08:03Z",
+      "archived": false
+    },
+    "SpecterOps/BloodHound": {
+      "stars": 3644,
+      "forks": 408,
+      "pushed_at": "2026-12-04T23:56:25Z",
+      "archived": false
+    },
+    "projectdiscovery/httpx": {
+      "stars": 10706,
+      "forks": 1153,
+      "pushed_at": "2026-12-06T20:14:08Z",
+      "archived": false
+    },
+    "projectdiscovery/subfinder": {
+      "stars": 14938,
+      "forks": 1685,
+      "pushed_at": "2026-12-06T20:23:31Z",
+      "archived": false
+    },
+    "BC-SECURITY/Empire": {
+      "stars": 5375,
+      "forks": 710,
+      "pushed_at": "2026-11-18T23:12:20Z",
+      "archived": false
+    },
+    "peass-ng/PEASS-ng": {
+      "stars": 20934,
+      "forks": 3419,
+      "pushed_at": "2026-12-06T18:37:55Z",
+      "archived": false
+    },
+    "usestrix/strix": {
+      "stars": 79379,
+      "forks": 9251,
+      "pushed_at": "2026-12-04T20:13:50Z",
+      "archived": false
+    },
+    "vxcontrol/pentagi": {
+      "stars": 35786,
+      "forks": 5856,
+      "pushed_at": "2026-12-05T20:30:29Z",
+      "archived": false
+    },
+    "sqlmapproject/sqlmap": {
+      "stars": 39153,
+      "forks": 6480,
+      "pushed_at": "2026-12-06T15:25:42Z",
+      "archived": false
+    },
+    "CyberStrikeus/CyberStrike": {
+      "stars": 4048,
+      "forks": 891,
+      "pushed_at": "2026-12-06T19:45:02Z",
+      "archived": false
+    },
+    "ffuf/ffuf": {
+      "stars": 17169,
+      "forks": 1651,
+      "pushed_at": "2026-09-26T08:58:08Z",
+      "archived": false
+    },
+    "epi052/feroxbuster": {
+      "stars": 8216,
+      "forks": 648,
+      "pushed_at": "2026-12-01T23:24:18Z",
+      "archived": false
+    },
+    "owasp-amass/amass": {
+      "stars": 15599,
+      "forks": 2227,
+      "pushed_at": "2026-12-06T17:21:58Z",
+      "archived": false
+    },
+    "wazuh/wazuh": {
+      "stars": 18110,
+      "forks": 2662,
+      "pushed_at": "2026-12-06T19:11:16Z",
+      "archived": false
+    },
+    "zeek/zeek": {
+      "stars": 8340,
+      "forks": 1483,
+      "pushed_at": "2026-12-06T20:25:56Z",
+      "archived": false
+    },
+    "log2timeline/plaso": {
+      "stars": 2211,
+      "forks": 444,
+      "pushed_at": "2026-11-25T06:10:05Z",
+      "archived": false
+    },
+    "OpenCTI-Platform/opencti": {
+      "stars": 10523,
+      "forks": 1543,
+      "pushed_at": "2026-12-06T20:01:30Z",
+      "archived": false
+    },
+    "OISF/suricata": {
+      "stars": 6993,
+      "forks": 1812,
+      "pushed_at": "2026-12-06T18:23:17Z",
+      "archived": false
+    },
+    "MISP/MISP": {
+      "stars": 6750,
+      "forks": 1697,
+      "pushed_at": "2026-12-06T20:10:16Z",
+      "archived": false
+    },
+    "osquery/osquery": {
+      "stars": 23830,
+      "forks": 2665,
+      "pushed_at": "2026-12-03T07:04:38Z",
+      "archived": false
+    },
+    "Velocidex/velociraptor": {
+      "stars": 4573,
+      "forks": 769,
+      "pushed_at": "2026-12-04T17:41:55Z",
+      "archived": false
+    },
+    "Yamato-Security/hayabusa": {
+      "stars": 3541,
+      "forks": 314,
+      "pushed_at": "2026-12-06T12:12:41Z",
+      "archived": false
+    },
+    "VirusTotal/yara": {
+      "stars": 10095,
+      "forks": 1609,
+      "pushed_at": "2026-12-05T19:00:35Z",
+      "archived": false
+    },
+    "Shuffle/Shuffle": {
+      "stars": 2506,
+      "forks": 444,
+      "pushed_at": "2026-11-30T10:42:51Z",
+      "archived": false
+    },
+    "mandiant/capa": {
+      "stars": 6392,
+      "forks": 775,
+      "pushed_at": "2026-12-04T19:00:36Z",
+      "archived": false
+    },
+    "Security-Onion-Solutions/securityonion": {
+      "stars": 5044,
+      "forks": 690,
+      "pushed_at": "2026-12-04T13:12:51Z",
+      "archived": false
+    },
+    "SigmaHQ/sigma": {
+      "stars": 11660,
+      "forks": 2999,
+      "pushed_at": "2026-12-06T02:32:31Z",
+      "archived": false
+    },
+    "elastic/detection-rules": {
+      "stars": 3029,
+      "forks": 773,
+      "pushed_at": "2026-12-06T10:26:29Z",
+      "archived": false
+    },
+    "kubescape/kubescape": {
+      "stars": 12038,
+      "forks": 1156,
+      "pushed_at": "2026-12-05T15:33:01Z",
+      "archived": false
+    },
+    "kyverno/kyverno": {
+      "stars": 8417,
+      "forks": 1794,
+      "pushed_at": "2026-12-06T18:46:02Z",
+      "archived": false
+    },
+    "prowler-cloud/prowler": {
+      "stars": 15400,
+      "forks": 2556,
+      "pushed_at": "2026-12-04T23:13:55Z",
+      "archived": false
+    },
+    "cloud-custodian/cloud-custodian": {
+      "stars": 6121,
+      "forks": 1694,
+      "pushed_at": "2026-12-04T20:45:59Z",
+      "archived": false
+    },
+    "cilium/tetragon": {
+      "stars": 5265,
+      "forks": 655,
+      "pushed_at": "2026-12-05T02:59:43Z",
+      "archived": false
+    },
+    "falcosecurity/falco": {
+      "stars": 9667,
+      "forks": 1127,
+      "pushed_at": "2026-12-03T14:03:14Z",
+      "archived": false
+    },
+    "stackrox/stackrox": {
+      "stars": 1312,
+      "forks": 206,
+      "pushed_at": "2026-12-06T17:13:40Z",
+      "archived": false
+    },
+    "open-policy-agent/gatekeeper": {
+      "stars": 4306,
+      "forks": 905,
+      "pushed_at": "2026-12-03T22:16:22Z",
+      "archived": false
+    },
+    "DataDog/stratus-red-team": {
+      "stars": 2470,
+      "forks": 333,
+      "pushed_at": "2026-12-01T11:58:49Z",
+      "archived": false
+    },
+    "turbot/steampipe": {
+      "stars": 8029,
+      "forks": 350,
+      "pushed_at": "2026-12-06T04:20:41Z",
+      "archived": false
+    },
+    "RhinoSecurityLabs/pacu": {
+      "stars": 5415,
+      "forks": 806,
+      "pushed_at": "2026-11-19T17:32:36Z",
+      "archived": false
+    },
+    "BishopFox/cloudfox": {
+      "stars": 2643,
+      "forks": 266,
+      "pushed_at": "2026-11-02T13:30:53Z",
+      "archived": false
+    },
+    "aquasecurity/kube-bench": {
+      "stars": 8285,
+      "forks": 1362,
+      "pushed_at": "2026-11-30T13:02:14Z",
+      "archived": false
+    },
+    "nccgroup/ScoutSuite": {
+      "stars": 7896,
+      "forks": 1240,
+      "pushed_at": "2025-09-23T18:33:52Z",
+      "archived": false
+    },
+    "dependency-check/DependencyCheck": {
+      "stars": 7811,
+      "forks": 1441,
+      "pushed_at": "2026-12-05T20:04:14Z",
+      "archived": false
+    },
+    "google/osv-scanner": {
+      "stars": 11719,
+      "forks": 891,
+      "pushed_at": "2026-12-06T20:57:52Z",
+      "archived": false
+    },
+    "aquasecurity/trivy": {
+      "stars": 40062,
+      "forks": 1003,
+      "pushed_at": "2026-12-03T14:52:54Z",
+      "archived": false
+    },
+    "sigstore/cosign": {
+      "stars": 6507,
+      "forks": 867,
+      "pushed_at": "2026-12-06T14:38:41Z",
+      "archived": false
+    },
+    "trufflesecurity/trufflehog": {
+      "stars": 29892,
+      "forks": 2846,
+      "pushed_at": "2026-12-06T02:15:32Z",
+      "archived": false
+    },
+    "anchore/syft": {
+      "stars": 10032,
+      "forks": 1109,
+      "pushed_at": "2026-12-04T13:44:16Z",
+      "archived": false
+    },
+    "anchore/grype": {
+      "stars": 13415,
+      "forks": 984,
+      "pushed_at": "2026-12-04T17:13:30Z",
+      "archived": false
+    },
+    "DependencyTrack/dependency-track": {
+      "stars": 4583,
+      "forks": 888,
+      "pushed_at": "2026-12-04T08:08:25Z",
+      "archived": false
+    },
+    "DefectDojo/django-DefectDojo": {
+      "stars": 5342,
+      "forks": 2064,
+      "pushed_at": "2026-12-06T19:33:27Z",
+      "archived": false
+    },
+    "bridgecrewio/checkov": {
+      "stars": 9206,
+      "forks": 1499,
+      "pushed_at": "2026-12-02T16:47:27Z",
+      "archived": false
+    },
+    "semgrep/semgrep": {
+      "stars": 18219,
+      "forks": 1245,
+      "pushed_at": "2026-12-04T00:02:59Z",
+      "archived": false
+    },
+    "zaproxy/zaproxy": {
+      "stars": 16383,
+      "forks": 2748,
+      "pushed_at": "2026-12-04T10:39:54Z",
+      "archived": false
+    },
+    "ossf/scorecard": {
+      "stars": 5902,
+      "forks": 809,
+      "pushed_at": "2026-12-04T08:24:24Z",
+      "archived": false
+    },
+    "PyCQA/bandit": {
+      "stars": 8419,
+      "forks": 907,
+      "pushed_at": "2026-11-30T14:22:30Z",
+      "archived": false
+    },
+    "step-security/harden-runner": {
+      "stars": 1314,
+      "forks": 127,
+      "pushed_at": "2026-12-02T20:59:03Z",
+      "archived": false
+    },
+    "gitleaks/gitleaks": {
+      "stars": 31602,
+      "forks": 2457,
+      "pushed_at": "2026-11-25T04:13:57Z",
+      "archived": false
+    },
+    "astral-sh/uv": {
+      "stars": 93102,
+      "forks": 4035,
+      "pushed_at": "2026-12-06T00:25:55Z",
+      "archived": false
+    },
+    "opentofu/opentofu": {
+      "stars": 31096,
+      "forks": 1463,
+      "pushed_at": "2026-12-04T18:10:34Z",
+      "archived": false
+    },
+    "zed-industries/zed": {
+      "stars": 96465,
+      "forks": 12027,
+      "pushed_at": "2026-12-06T16:09:00Z",
+      "archived": false
+    },
+    "cli/cli": {
+      "stars": 47557,
+      "forks": 9522,
+      "pushed_at": "2026-12-06T00:47:12Z",
+      "archived": false
+    },
+    "astral-sh/ruff": {
+      "stars": 51885,
+      "forks": 2859,
+      "pushed_at": "2026-12-06T21:19:27Z",
+      "archived": false
+    },
+    "neovim/neovim": {
+      "stars": 104323,
+      "forks": 7354,
+      "pushed_at": "2026-12-06T13:19:18Z",
+      "archived": false
+    },
+    "jdx/mise": {
+      "stars": 36834,
+      "forks": 1569,
+      "pushed_at": "2026-12-06T21:16:43Z",
+      "archived": false
+    },
+    "jqlang/jq": {
+      "stars": 36644,
+      "forks": 2276,
+      "pushed_at": "2026-12-06T13:09:25Z",
+      "archived": false
+    },
+    "jesseduffield/lazygit": {
+      "stars": 84373,
+      "forks": 3256,
+      "pushed_at": "2026-12-05T14:40:18Z",
+      "archived": false
+    },
+    "tldraw/tldraw": {
+      "stars": 51754,
+      "forks": 3625,
+      "pushed_at": "2026-12-06T21:07:16Z",
+      "archived": false
+    },
+    "junegunn/fzf": {
+      "stars": 84899,
+      "forks": 3482,
+      "pushed_at": "2026-12-01T05:07:35Z",
+      "archived": false
+    },
+    "pre-commit/pre-commit": {
+      "stars": 15728,
+      "forks": 1141,
+      "pushed_at": "2026-11-09T21:42:14Z",
+      "archived": false
+    },
+    "sharkdp/bat": {
+      "stars": 61826,
+      "forks": 2349,
+      "pushed_at": "2026-12-06T20:07:57Z",
+      "archived": false
+    },
+    "BurntSushi/ripgrep": {
+      "stars": 70846,
+      "forks": 3496,
+      "pushed_at": "2026-11-24T14:57:01Z",
+      "archived": false
+    },
+    "RooCodeInc/Roo-Code": {
+      "stars": 24225,
+      "forks": 3442,
+      "pushed_at": "2026-05-15T18:08:47Z",
+      "archived": true
+    },
+    "Comfy-Org/ComfyUI": {
+      "stars": 150238,
+      "forks": 17993,
+      "pushed_at": "2026-12-06T18:04:50Z",
+      "archived": false
+    },
+    "AUTOMATIC1111/stable-diffusion-webui": {
+      "stars": 165421,
+      "forks": 30964,
+      "pushed_at": "2026-03-02T07:00:53Z",
+      "archived": false
+    },
+    "protectai/llm-guard": {
+      "stars": 3225,
+      "forks": 479,
+      "pushed_at": "2026-07-08T23:58:40Z",
+      "archived": true
+    },
+    "meta-llama/PurpleLlama": {
+      "stars": 4504,
+      "forks": 806,
+      "pushed_at": "2026-12-04T20:11:21Z",
+      "archived": false
+    },
+    "GreyDGL/PentestGPT": {
+      "stars": 16758,
+      "forks": 2973,
+      "pushed_at": "2026-07-14T12:58:31Z",
+      "archived": false
+    },
+    "TheHive-Project/TheHive": {
+      "stars": 3952,
+      "forks": 713,
+      "pushed_at": "2025-07-25T13:57:27Z",
+      "archived": true
+    },
+    "aquasecurity/kube-hunter": {
+      "stars": 5095,
+      "forks": 615,
+      "pushed_at": "2024-03-19T12:30:55Z",
+      "archived": false
+    },
+    "jeremylong/DependencyCheck": {
+      "stars": 56,
+      "forks": 29,
+      "pushed_at": "2025-09-27T20:17:48Z",
+      "archived": true
+    },
+    "penpot/penpot": {
+      "stars": 63227,
+      "forks": 4539,
+      "pushed_at": "2026-12-06T21:00:28Z",
+      "archived": false
+    },
+    "excalidraw/excalidraw": {
+      "stars": 137006,
+      "forks": 16509,
+      "pushed_at": "2026-12-06T20:58:10Z",
+      "archived": false
+    },
+    "K-Dense-AI/scientific-agent-skills": {
+      "stars": 59742,
+      "forks": 5209,
+      "pushed_at": "2026-11-30T09:18:39Z",
+      "archived": false
+    },
+    "NVIDIA/SkillSpector": {
+      "stars": 28974,
+      "forks": 2631,
+      "pushed_at": "2026-12-04T10:21:36Z",
+      "archived": false
+    },
+    "vercel-labs/skills": {
+      "stars": 42562,
+      "forks": 3795,
+      "pushed_at": "2026-12-06T01:54:11Z",
+      "archived": false
+    },
+    "OpenMontageInc/OpenMontage": {
+      "stars": 85912,
+      "forks": 11767,
+      "pushed_at": "2026-12-01T18:05:51Z",
+      "archived": false
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "stars": 147077,
+      "forks": 21722,
+      "pushed_at": "2026-12-05T06:13:02Z",
+      "archived": false
+    },
+    "blader/humanizer": {
+      "stars": 77680,
+      "forks": 6134,
+      "pushed_at": "2026-11-19T18:53:14Z",
+      "archived": false
+    },
+    "zero-lab-ai/skills": {
+      "stars": 134,
+      "forks": 7,
+      "pushed_at": "2026-10-15T15:45:42Z",
+      "archived": false
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "stars": 81126,
+      "forks": 10107,
+      "pushed_at": "2026-09-18T07:16:11Z",
+      "archived": false
+    },
+    "instructa/ai-prompts": {
+      "stars": 1106,
+      "forks": 134,
+      "pushed_at": "2026-11-22T18:52:13Z",
+      "archived": false
+    },
+    "Security-Phoenix-demo/security-skills-claude-code": {
+      "stars": 87,
+      "forks": 11,
+      "pushed_at": "2026-11-16T02:26:10Z",
+      "archived": false
+    },
+    "Masriyan/Claude-Code-CyberSecurity-Skill": {
+      "stars": 3,
+      "forks": 0,
+      "pushed_at": "2026-12-03T11:42:20Z",
+      "archived": false
+    },
+    "raroque/vibe-security-skill": {
+      "stars": 1275,
+      "forks": 144,
+      "pushed_at": "2026-03-15T07:40:41Z",
+      "archived": false
+    },
+    "anthropics/claude-code-security-review": {
+      "stars": 7285,
+      "forks": 835,
+      "pushed_at": "2026-02-11T18:01:23Z",
+      "archived": false
+    },
+    "superagent-ai/skills": {
+      "stars": 82,
+      "forks": 15,
+      "pushed_at": "2026-08-15T12:47:01Z",
+      "archived": false
+    },
+    "Hi-FullHouse/CyberSecurity-Skills": {
+      "stars": 884,
+      "forks": 222,
+      "pushed_at": "2026-05-16T02:05:35Z",
+      "archived": false
+    },
+    "semgrep/skills": {
+      "stars": 355,
+      "forks": 36,
+      "pushed_at": "2026-11-11T00:31:33Z",
+      "archived": false
+    },
+    "sanjeed5/awesome-cursor-rules-mdc": {
+      "stars": 3588,
+      "forks": 456,
+      "pushed_at": "2026-11-23T09:49:55Z",
+      "archived": false
+    },
+    "slowmist/slowmist-agent-security": {
+      "stars": 562,
+      "forks": 39,
+      "pushed_at": "2026-04-17T02:12:58Z",
+      "archived": false
+    },
+    "Batman0506/openclaw-sec-skills": {
+      "stars": 349,
+      "forks": 42,
+      "pushed_at": "2026-06-25T03:27:54Z",
+      "archived": false
+    },
+    "travisvn/awesome-claude-skills": {
+      "stars": 16024,
+      "forks": 2246,
+      "pushed_at": "2026-04-28T19:30:24Z",
+      "archived": false
+    },
+    "instavm/security-skills": {
+      "stars": 88,
+      "forks": 14,
+      "pushed_at": "2026-07-29T06:20:43Z",
+      "archived": false
+    },
+    "EvanThomasLuke/Awesome-AI-Security-Skills": {
+      "stars": 119,
+      "forks": 32,
+      "pushed_at": "2026-11-16T03:27:36Z",
+      "archived": false
+    },
+    "mrhlaingbwardev/web-security-skill": {
+      "stars": 317,
+      "forks": 40,
+      "pushed_at": "2026-07-19T14:13:54Z",
+      "archived": false
+    },
+    "microsoft/autogen": {
+      "stars": 61973,
+      "forks": 9446,
+      "pushed_at": "2026-11-12T10:19:36Z",
+      "archived": true
+    }
+  }
+}
