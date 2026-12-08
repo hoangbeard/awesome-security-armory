@@ -672,3 +672,30 @@ candidates:
   added: '2026-12-06'
   reason: Baseline network discovery tool in pentests, CTFs and security courses, with extensive docs at nmap.org; complements RustScan already in candidates. GitHub repo is the official mirror of the SVN tree. Licensed under the Nmap Public Source License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate. Created 2012-03-09, last push 2026-12-06, no GitHub releases (releases ship on nmap.org).
   source: gap-check offensive-security Recon (https://github.com/nmap/nmap)
+- repo: OJ/gobuster
+  category: offensive-security
+  name: Gobuster
+  description: Fast Go brute-forcer for web directories and files, DNS subdomains, virtual hosts, S3/GCS buckets and fuzzing.
+  tags: []
+  subcategory: Web
+  added: '2026-12-08'
+  reason: Staple content and subdomain discovery tool in web pentests, CTFs and security courses, shipped in Kali, with usage docs in the README. Apache-2.0, created 2014-11-14, last push 2026-12-05, latest release v3.8.2 on 2025-09-04 (release cadence slow; weigh maintenance at scoring).
+  source: gap-check offensive-security Web (https://github.com/OJ/gobuster)
+- repo: radareorg/radare2
+  category: defensive-security
+  name: radare2
+  description: UNIX-like reverse engineering framework and command-line toolset for disassembling, debugging, patching and analyzing binaries.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-08'
+  reason: Long-running open-source reverse engineering framework used for malware analysis, exploit work and CTFs, with docs and book at radare.org. COPYING.md says most code is LGPLv3 with some GPL plugins (GitHub API reports NOASSERTION), so it may need a license_overrides entry. Created 2012-07-03, last push 2026-12-07, release 6.2.6 on 2026-11-05. Could also fit offensive-security; confirm category at scoring.
+  source: gap-check defensive-security Malware Analysis / reverse engineering (https://github.com/radareorg/radare2)
+- repo: hahwul/dalfox
+  category: offensive-security
+  name: Dalfox
+  description: Parameter analysis and XSS scanner with DOM, blind and stored XSS checks, pipeline mode and a REST server.
+  tags: []
+  subcategory: Web
+  added: '2026-12-08'
+  reason: Widely used XSS scanner in bug bounty workflows, pipeline-friendly and documented at dalfox.hahwul.com. MIT, created 2020-04-12, last push 2026-12-07, release v3.3.0 on 2026-11-08. Narrow scope (XSS only); weigh practical use at scoring.
+  source: gap-check offensive-security Web (https://github.com/hahwul/dalfox)
