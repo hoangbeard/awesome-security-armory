@@ -699,3 +699,30 @@ candidates:
   added: '2026-12-08'
   reason: Widely used XSS scanner in bug bounty workflows, pipeline-friendly and documented at dalfox.hahwul.com. MIT, created 2020-04-12, last push 2026-12-07, release v3.3.0 on 2026-11-08. Narrow scope (XSS only); weigh practical use at scoring.
   source: gap-check offensive-security Web (https://github.com/hahwul/dalfox)
+- repo: Gallopsled/pwntools
+  category: offensive-security
+  name: pwntools
+  description: Python CTF framework and exploit development library for crafting payloads, ROP chains, shellcode and talking to local or remote processes.
+  tags: []
+  subcategory: Exploitation
+  added: '2026-12-09'
+  reason: De facto exploit development library in CTFs, binary exploitation courses and pentests, documented at docs.pwntools.com. LICENSE-pwntools.txt says most code is MIT with a few GPL/BSD-2 pieces in pwnlib/constants and pwnlib/data (GitHub API reports NOASSERTION), so it may need a license_overrides entry. Created 2013-04-29, last push 2026-11-25, release 4.15.1 on 2026-11-17.
+  source: gap-check offensive-security Exploitation (https://github.com/Gallopsled/pwntools)
+- repo: projectdiscovery/interactsh
+  category: offensive-security
+  name: Interactsh
+  description: Out-of-band interaction server and client for detecting blind SSRF, XXE, RCE and other OOB vulnerabilities over DNS, HTTP, SMTP and LDAP.
+  tags: []
+  subcategory: Web
+  added: '2026-12-09'
+  reason: Common open-source OOB testing tool used with nuclei and in bug bounty workflows, self-hostable (public server app.interactsh.com is a hosted service, note privacy at scoring). MIT, created 2021-01-29, last push 2026-12-08, release v1.4.1 on 2026-09-30.
+  source: gap-check offensive-security Web (https://github.com/projectdiscovery/interactsh)
+- repo: cloudquery/cloudquery
+  category: cloud-kubernetes-security
+  name: CloudQuery
+  description: ELT framework that syncs cloud and SaaS asset configuration into SQL databases for inventory, security posture queries and compliance.
+  tags: []
+  subcategory: Cloud Governance
+  added: '2026-12-09'
+  reason: Widely used cloud asset inventory tool for security and compliance queries, docs at cloudquery.io. Repo license MPL-2.0 per GitHub, but some plugins and the hosted platform are commercial; check license/cost at scoring. Created 2020-11-18, last push 2026-12-08, frequent plugin releases (latest 2026-12-04). Confirm subcategory (Cloud Governance vs Cloud Posture) at scoring.
+  source: gap-check cloud-kubernetes-security Cloud Governance (https://github.com/cloudquery/cloudquery)
