@@ -1,9 +1,12 @@
 {
-  "generated": "2026-12-09T07:41:28.823481+00:00",
+  "generated": "2026-12-10T11:19:46.785064+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
   "archived": [
+    {
+      "repo": "TabbyML/tabby"
+    },
     {
       "repo": "RooCodeInc/Roo-Code"
     },
@@ -25,8 +28,8 @@
   "new_releases": [
     {
       "repo": "anomalyco/opencode",
-      "tag": "v2.5.0",
-      "published_at": "2026-12-09T05:18:41Z"
+      "tag": "v2.5.1",
+      "published_at": "2026-12-09T20:39:51Z"
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -45,28 +48,28 @@
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.4.9",
-      "published_at": "2026-12-08T03:24:50Z"
+      "tag": "v19.4.11",
+      "published_at": "2026-12-10T06:21:57Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.48",
-      "published_at": "2026-12-08T17:29:27Z"
+      "tag": "sdk-typescript-v0.1.49",
+      "published_at": "2026-12-09T17:45:50Z"
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.340",
-      "published_at": "2026-12-08T22:05:51Z"
+      "tag": "v2.1.341",
+      "published_at": "2026-12-09T20:25:55Z"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v21.12.0",
-      "published_at": "2026-12-07T11:42:31Z"
+      "tag": "v22.0.0",
+      "published_at": "2026-12-09T09:44:19Z"
     },
     {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/minimax@2.0.47",
-      "published_at": "2026-12-09T01:28:36Z"
+      "tag": "@ai-sdk/test-server@2.0.5",
+      "published_at": "2026-12-09T20:57:24Z"
     },
     {
       "repo": "vllm-project/vllm",
@@ -74,9 +77,14 @@
       "published_at": "2026-12-08T11:07:57Z"
     },
     {
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.27.0",
+      "published_at": "2026-12-09T18:22:19Z"
+    },
+    {
       "repo": "langchain-ai/langchain",
-      "tag": "langchain-core==1.9.2",
-      "published_at": "2026-12-07T02:05:32Z"
+      "tag": "langchain-core==1.9.3",
+      "published_at": "2026-12-09T19:30:08Z"
     },
     {
       "repo": "crewAIInc/crewAI",
@@ -95,18 +103,23 @@
     },
     {
       "repo": "langchain-ai/langgraph",
-      "tag": "1.3.0",
-      "published_at": "2026-12-08T22:33:18Z"
+      "tag": "1.3.1",
+      "published_at": "2026-12-10T01:28:12Z"
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.113.0",
-      "published_at": "2026-12-08T22:15:58Z"
+      "tag": "v1.113.1",
+      "published_at": "2026-12-09T23:03:18Z"
     },
     {
       "repo": "snyk/agent-scan",
-      "tag": "v0.7.3",
-      "published_at": "2026-12-08T12:12:48Z"
+      "tag": "v0.7.4",
+      "published_at": "2026-12-10T09:27:25Z"
+    },
+    {
+      "repo": "SpecterOps/BloodHound",
+      "tag": "v9.11.0",
+      "published_at": "2026-12-09T16:40:24Z"
     },
     {
       "repo": "projectdiscovery/httpx",
@@ -139,6 +152,11 @@
       "published_at": "2026-12-08T12:09:10Z"
     },
     {
+      "repo": "Security-Onion-Solutions/securityonion",
+      "tag": "3.5.0-20261208",
+      "published_at": "2026-12-09T19:10:53Z"
+    },
+    {
       "repo": "open-policy-agent/gatekeeper",
       "tag": "v3.24.0",
       "published_at": "2026-12-09T05:27:02Z"
@@ -149,24 +167,72 @@
       "published_at": "2026-12-08T09:46:42Z"
     },
     {
+      "repo": "DependencyTrack/dependency-track",
+      "tag": "5.2.3",
+      "published_at": "2026-12-09T22:18:29Z"
+    },
+    {
       "repo": "DefectDojo/django-DefectDojo",
       "tag": "3.6.0",
       "published_at": "2026-12-07T18:56:16Z"
     },
     {
+      "repo": "semgrep/semgrep",
+      "tag": "v1.189.0",
+      "published_at": "2026-12-09T21:10:09Z"
+    },
+    {
+      "repo": "zed-industries/zed",
+      "tag": "v1.32.0",
+      "published_at": "2026-12-09T16:06:59Z"
+    },
+    {
+      "repo": "neovim/neovim",
+      "tag": "v0.13.0",
+      "published_at": "2026-12-09T17:42:01Z"
+    },
+    {
       "repo": "jdx/mise",
-      "tag": "v2026.12.5",
-      "published_at": "2026-12-07T11:23:31Z"
+      "tag": "v2026.12.6",
+      "published_at": "2026-12-09T11:49:48Z"
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "tag": "v0.48.0",
+      "published_at": "2026-12-09T20:37:32Z"
+    },
+    {
+      "repo": "penpot/penpot",
+      "tag": "2.20.0",
+      "published_at": "2026-12-09T14:19:25Z"
     }
   ],
   "stale_push": [
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 994
+      "days": 995
     }
   ],
   "errors": [
+    {
+      "repo": "mrhlaingbwardev/web-security-skill",
+      "error": [
+        {
+          "type": "NOT_FOUND",
+          "path": [
+            "r21"
+          ],
+          "locations": [
+            {
+              "line": 590,
+              "column": 5
+            }
+          ],
+          "message": "Could not resolve to a Repository with the name 'mrhlaingbwardev/web-security-skill'."
+        }
+      ]
+    },
     {
       "repo": "AIPentest/CyberStrikeAI",
       "error": [
