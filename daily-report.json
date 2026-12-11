@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T11:19:46.785064+00:00",
+  "generated": "2026-12-11T12:08:30.336083+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -38,43 +38,58 @@
     },
     {
       "repo": "openai/codex",
-      "tag": "rust-v0.175.0",
-      "published_at": "2026-12-09T01:53:45Z"
+      "tag": "rust-v0.177.1",
+      "published_at": "2026-12-11T05:52:49Z"
+    },
+    {
+      "repo": "aaif-goose/goose",
+      "tag": "v1.63.0",
+      "published_at": "2026-12-10T16:52:13Z"
     },
     {
       "repo": "OpenHands/OpenHands",
-      "tag": "v1.51.0",
-      "published_at": "2026-12-08T14:47:47Z"
+      "tag": "v1.53.0",
+      "published_at": "2026-12-11T02:24:09Z"
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.4.11",
-      "published_at": "2026-12-10T06:21:57Z"
+      "tag": "v19.5.0",
+      "published_at": "2026-12-11T11:23:29Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.49",
-      "published_at": "2026-12-09T17:45:50Z"
+      "tag": "sdk-typescript-v0.1.50",
+      "published_at": "2026-12-10T18:31:35Z"
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.341",
-      "published_at": "2026-12-09T20:25:55Z"
+      "tag": "v2.1.345",
+      "published_at": "2026-12-10T22:04:55Z"
+    },
+    {
+      "repo": "charmbracelet/crush",
+      "tag": "v1.0.0",
+      "published_at": "2026-12-10T15:43:42Z"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v22.0.0",
-      "published_at": "2026-12-09T09:44:19Z"
+      "tag": "v22.1.0",
+      "published_at": "2026-12-11T04:01:24Z"
     },
     {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/test-server@2.0.5",
-      "published_at": "2026-12-09T20:57:24Z"
+      "tag": "@ai-sdk/vue@3.0.346",
+      "published_at": "2026-12-11T01:06:14Z"
     },
     {
       "repo": "vllm-project/vllm",
       "tag": "v0.35.0",
       "published_at": "2026-12-08T11:07:57Z"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "tag": "v2.8.0",
+      "published_at": "2026-12-11T08:00:33Z"
     },
     {
       "repo": "openai/openai-agents-python",
@@ -83,8 +98,8 @@
     },
     {
       "repo": "langchain-ai/langchain",
-      "tag": "langchain-core==1.9.3",
-      "published_at": "2026-12-09T19:30:08Z"
+      "tag": "langchain-core==1.9.4",
+      "published_at": "2026-12-10T21:01:39Z"
     },
     {
       "repo": "crewAIInc/crewAI",
@@ -103,13 +118,13 @@
     },
     {
       "repo": "langchain-ai/langgraph",
-      "tag": "1.3.1",
-      "published_at": "2026-12-10T01:28:12Z"
+      "tag": "cli==0.5.1",
+      "published_at": "2026-12-11T00:26:40Z"
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.113.1",
-      "published_at": "2026-12-09T23:03:18Z"
+      "tag": "v1.113.2",
+      "published_at": "2026-12-11T00:01:52Z"
     },
     {
       "repo": "snyk/agent-scan",
@@ -138,13 +153,13 @@
     },
     {
       "repo": "OpenCTI-Platform/opencti",
-      "tag": "7.261207.0",
-      "published_at": "2026-12-07T09:42:17Z"
+      "tag": "7.261210.0",
+      "published_at": "2026-12-10T14:27:01Z"
     },
     {
       "repo": "MISP/MISP",
-      "tag": "v2.5.54",
-      "published_at": "2026-12-07T13:19:39Z"
+      "tag": "v3.0.0",
+      "published_at": "2026-12-10T13:27:53Z"
     },
     {
       "repo": "Yamato-Security/hayabusa",
@@ -182,9 +197,24 @@
       "published_at": "2026-12-09T21:10:09Z"
     },
     {
+      "repo": "astral-sh/uv",
+      "tag": "0.13.14",
+      "published_at": "2026-12-10T15:16:26Z"
+    },
+    {
       "repo": "zed-industries/zed",
       "tag": "v1.32.0",
       "published_at": "2026-12-09T16:06:59Z"
+    },
+    {
+      "repo": "cli/cli",
+      "tag": "v2.107.0",
+      "published_at": "2026-12-10T22:12:56Z"
+    },
+    {
+      "repo": "astral-sh/ruff",
+      "tag": "0.17.7",
+      "published_at": "2026-12-10T16:25:04Z"
     },
     {
       "repo": "neovim/neovim",
@@ -211,7 +241,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 995
+      "days": 996
     }
   ],
   "errors": [
