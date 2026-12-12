@@ -726,3 +726,30 @@ candidates:
   added: '2026-12-09'
   reason: Widely used cloud asset inventory tool for security and compliance queries, docs at cloudquery.io. Repo license MPL-2.0 per GitHub, but some plugins and the hosted platform are commercial; check license/cost at scoring. Created 2020-11-18, last push 2026-12-08, frequent plugin releases (latest 2026-12-04). Confirm subcategory (Cloud Governance vs Cloud Posture) at scoring.
   source: gap-check cloud-kubernetes-security Cloud Governance (https://github.com/cloudquery/cloudquery)
+- repo: swisskyrepo/PayloadsAllTheThings
+  category: offensive-security
+  name: PayloadsAllTheThings
+  description: Reference collection of payloads, bypasses and methodology notes for web application security testing, pentests and CTFs.
+  tags: []
+  subcategory: Web
+  added: '2026-12-12'
+  reason: Widely cited web pentest reference (companion to SecLists), with a docs site at swisskyrepo.github.io/PayloadsAllTheThings. MIT, created 2016-10-18, last push 2026-12-09, release 4.2 on 2025-07-26. Knowledge resource rather than a tool; confirm subcategory at scoring.
+  source: gap-check offensive-security Web (https://github.com/swisskyrepo/PayloadsAllTheThings)
+- repo: openbao/openbao
+  category: devsecops-appsec
+  name: OpenBao
+  description: Open-source secrets management for storing, issuing and rotating secrets, certificates and encryption keys; community fork of HashiCorp Vault under the Linux Foundation.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-12'
+  reason: OSI-licensed (MPL-2.0) Vault fork after Vault moved to BSL, self-hostable, docs at openbao.org. Created 2023-11-09, last push 2026-12-11, release v2.7.3 on 2026-11-19.
+  source: gap-check devsecops-appsec Secrets (https://github.com/openbao/openbao)
+- repo: thinkst/opencanary
+  category: defensive-security
+  name: OpenCanary
+  description: Modular low-interaction honeypot daemon that emulates network services and alerts on attacker interaction.
+  tags: []
+  subcategory: Detection Engineering
+  added: '2026-12-12'
+  reason: Lightweight self-hosted deception/honeypot from Thinkst (Canary), useful for early intrusion detection on internal networks. BSD-3-Clause, created 2015-08-05, last push 2026-12-11, release v0.9.10 on 2026-09-21. Confirm subcategory (Detection Engineering vs a Deception subcategory) at scoring.
+  source: gap-check defensive-security deception (https://github.com/thinkst/opencanary)
