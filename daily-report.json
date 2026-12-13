@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:21:15.565043+00:00",
+  "generated": "2026-12-13T10:05:42.416176+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -24,7 +24,12 @@
     }
   ],
   "missing": [],
-  "renamed": [],
+  "renamed": [
+    {
+      "repo": "VoltAgent/awesome-agent-skills",
+      "canonical": "VoltAgent/claude-code-skills"
+    }
+  ],
   "new_releases": [
     {
       "repo": "anomalyco/opencode",
@@ -38,8 +43,8 @@
     },
     {
       "repo": "openai/codex",
-      "tag": "rust-v0.177.3",
-      "published_at": "2026-12-11T23:26:08Z"
+      "tag": "rust-v0.177.4",
+      "published_at": "2026-12-12T21:59:07Z"
     },
     {
       "repo": "aaif-goose/goose",
@@ -48,13 +53,13 @@
     },
     {
       "repo": "OpenHands/OpenHands",
-      "tag": "v1.53.0",
-      "published_at": "2026-12-11T02:24:09Z"
+      "tag": "v1.54.0",
+      "published_at": "2026-12-12T19:42:56Z"
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.5.1",
-      "published_at": "2026-12-11T18:01:07Z"
+      "tag": "v19.6.0",
+      "published_at": "2026-12-13T02:12:50Z"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -138,8 +143,13 @@
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.113.3",
-      "published_at": "2026-12-12T04:39:42Z"
+      "tag": "v1.113.4",
+      "published_at": "2026-12-13T04:22:53Z"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "tag": "0.128.0",
+      "published_at": "2026-12-13T07:33:50Z"
     },
     {
       "repo": "snyk/agent-scan",
@@ -252,6 +262,11 @@
       "published_at": "2026-12-12T11:45:03Z"
     },
     {
+      "repo": "jesseduffield/lazygit",
+      "tag": "v0.68.0",
+      "published_at": "2026-12-12T15:26:25Z"
+    },
+    {
       "repo": "Comfy-Org/ComfyUI",
       "tag": "v0.48.0",
       "published_at": "2026-12-09T20:37:32Z"
@@ -260,13 +275,18 @@
       "repo": "penpot/penpot",
       "tag": "2.20.0",
       "published_at": "2026-12-09T14:19:25Z"
+    },
+    {
+      "repo": "blader/humanizer",
+      "tag": "v5.0.0",
+      "published_at": "2026-12-13T07:49:05Z"
     }
   ],
   "stale_push": [
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 997
+      "days": 998
     }
   ],
   "errors": [
