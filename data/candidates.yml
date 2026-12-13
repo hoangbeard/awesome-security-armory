@@ -753,3 +753,30 @@ candidates:
   added: '2026-12-12'
   reason: Lightweight self-hosted deception/honeypot from Thinkst (Canary), useful for early intrusion detection on internal networks. BSD-3-Clause, created 2015-08-05, last push 2026-12-11, release v0.9.10 on 2026-09-21. Confirm subcategory (Detection Engineering vs a Deception subcategory) at scoring.
   source: gap-check defensive-security deception (https://github.com/thinkst/opencanary)
+- repo: greenbone/openvas-scanner
+  category: offensive-security
+  name: OpenVAS Scanner
+  description: Network vulnerability scanner engine of Greenbone Community Edition, running authenticated and unauthenticated tests from a continuously updated feed.
+  tags: []
+  subcategory: Vulnerability Discovery
+  added: '2026-12-13'
+  reason: Long-standing open-source network vulnerability scanner (core of OpenVAS/Greenbone), docs at greenbone.github.io/docs. GPL-2.0, created 2018-01-22, last push 2026-12-11, release v23.53.1 on 2026-12-04. Confirm subcategory (Vulnerability Discovery vs Recon) at scoring.
+  source: gap-check offensive-security vulnerability scanning (https://github.com/greenbone/openvas-scanner)
+- repo: mandiant/flare-floss
+  category: defensive-security
+  name: FLOSS
+  description: FLARE Obfuscated String Solver that automatically extracts and deobfuscates strings from malware binaries.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-13'
+  reason: Standard malware triage tool from Mandiant FLARE, companion to capa. Apache-2.0, created 2016-03-02, last push 2026-12-10, release v3.2.0 on 2026-10-16.
+  source: gap-check defensive-security Malware Analysis (https://github.com/mandiant/flare-floss)
+- repo: VirusTotal/yara-x
+  category: defensive-security
+  name: YARA-X
+  description: Rust rewrite of YARA by VirusTotal for writing and running pattern-matching rules to identify and classify malware.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-13'
+  reason: Official successor to YARA from VirusTotal, docs at virustotal.github.io/yara-x. BSD-3-Clause, created 2022-10-14, last push 2026-12-10, release v1.25.0 on 2026-11-26. Confirm subcategory (Malware Analysis vs Detection Engineering) at scoring.
+  source: gap-check defensive-security Malware Analysis (https://github.com/VirusTotal/yara-x)
