@@ -672,3 +672,111 @@ candidates:
   added: '2026-12-06'
   reason: Baseline network discovery tool in pentests, CTFs and security courses, with extensive docs at nmap.org; complements RustScan already in candidates. GitHub repo is the official mirror of the SVN tree. Licensed under the Nmap Public Source License (GitHub reports NOASSERTION, not OSI-approved), so Watchlist only under the hard gate. Created 2012-03-09, last push 2026-12-06, no GitHub releases (releases ship on nmap.org).
   source: gap-check offensive-security Recon (https://github.com/nmap/nmap)
+- repo: OJ/gobuster
+  category: offensive-security
+  name: Gobuster
+  description: Fast Go brute-forcer for web directories and files, DNS subdomains, virtual hosts, S3/GCS buckets and fuzzing.
+  tags: []
+  subcategory: Web
+  added: '2026-12-08'
+  reason: Staple content and subdomain discovery tool in web pentests, CTFs and security courses, shipped in Kali, with usage docs in the README. Apache-2.0, created 2014-11-14, last push 2026-12-05, latest release v3.8.2 on 2025-09-04 (release cadence slow; weigh maintenance at scoring).
+  source: gap-check offensive-security Web (https://github.com/OJ/gobuster)
+- repo: radareorg/radare2
+  category: defensive-security
+  name: radare2
+  description: UNIX-like reverse engineering framework and command-line toolset for disassembling, debugging, patching and analyzing binaries.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-08'
+  reason: Long-running open-source reverse engineering framework used for malware analysis, exploit work and CTFs, with docs and book at radare.org. COPYING.md says most code is LGPLv3 with some GPL plugins (GitHub API reports NOASSERTION), so it may need a license_overrides entry. Created 2012-07-03, last push 2026-12-07, release 6.2.6 on 2026-11-05. Could also fit offensive-security; confirm category at scoring.
+  source: gap-check defensive-security Malware Analysis / reverse engineering (https://github.com/radareorg/radare2)
+- repo: hahwul/dalfox
+  category: offensive-security
+  name: Dalfox
+  description: Parameter analysis and XSS scanner with DOM, blind and stored XSS checks, pipeline mode and a REST server.
+  tags: []
+  subcategory: Web
+  added: '2026-12-08'
+  reason: Widely used XSS scanner in bug bounty workflows, pipeline-friendly and documented at dalfox.hahwul.com. MIT, created 2020-04-12, last push 2026-12-07, release v3.3.0 on 2026-11-08. Narrow scope (XSS only); weigh practical use at scoring.
+  source: gap-check offensive-security Web (https://github.com/hahwul/dalfox)
+- repo: Gallopsled/pwntools
+  category: offensive-security
+  name: pwntools
+  description: Python CTF framework and exploit development library for crafting payloads, ROP chains, shellcode and talking to local or remote processes.
+  tags: []
+  subcategory: Exploitation
+  added: '2026-12-09'
+  reason: De facto exploit development library in CTFs, binary exploitation courses and pentests, documented at docs.pwntools.com. LICENSE-pwntools.txt says most code is MIT with a few GPL/BSD-2 pieces in pwnlib/constants and pwnlib/data (GitHub API reports NOASSERTION), so it may need a license_overrides entry. Created 2013-04-29, last push 2026-11-25, release 4.15.1 on 2026-11-17.
+  source: gap-check offensive-security Exploitation (https://github.com/Gallopsled/pwntools)
+- repo: projectdiscovery/interactsh
+  category: offensive-security
+  name: Interactsh
+  description: Out-of-band interaction server and client for detecting blind SSRF, XXE, RCE and other OOB vulnerabilities over DNS, HTTP, SMTP and LDAP.
+  tags: []
+  subcategory: Web
+  added: '2026-12-09'
+  reason: Common open-source OOB testing tool used with nuclei and in bug bounty workflows, self-hostable (public server app.interactsh.com is a hosted service, note privacy at scoring). MIT, created 2021-01-29, last push 2026-12-08, release v1.4.1 on 2026-09-30.
+  source: gap-check offensive-security Web (https://github.com/projectdiscovery/interactsh)
+- repo: cloudquery/cloudquery
+  category: cloud-kubernetes-security
+  name: CloudQuery
+  description: ELT framework that syncs cloud and SaaS asset configuration into SQL databases for inventory, security posture queries and compliance.
+  tags: []
+  subcategory: Cloud Governance
+  added: '2026-12-09'
+  reason: Widely used cloud asset inventory tool for security and compliance queries, docs at cloudquery.io. Repo license MPL-2.0 per GitHub, but some plugins and the hosted platform are commercial; check license/cost at scoring. Created 2020-11-18, last push 2026-12-08, frequent plugin releases (latest 2026-12-04). Confirm subcategory (Cloud Governance vs Cloud Posture) at scoring.
+  source: gap-check cloud-kubernetes-security Cloud Governance (https://github.com/cloudquery/cloudquery)
+- repo: swisskyrepo/PayloadsAllTheThings
+  category: offensive-security
+  name: PayloadsAllTheThings
+  description: Reference collection of payloads, bypasses and methodology notes for web application security testing, pentests and CTFs.
+  tags: []
+  subcategory: Web
+  added: '2026-12-12'
+  reason: Widely cited web pentest reference (companion to SecLists), with a docs site at swisskyrepo.github.io/PayloadsAllTheThings. MIT, created 2016-10-18, last push 2026-12-09, release 4.2 on 2025-07-26. Knowledge resource rather than a tool; confirm subcategory at scoring.
+  source: gap-check offensive-security Web (https://github.com/swisskyrepo/PayloadsAllTheThings)
+- repo: openbao/openbao
+  category: devsecops-appsec
+  name: OpenBao
+  description: Open-source secrets management for storing, issuing and rotating secrets, certificates and encryption keys; community fork of HashiCorp Vault under the Linux Foundation.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-12'
+  reason: OSI-licensed (MPL-2.0) Vault fork after Vault moved to BSL, self-hostable, docs at openbao.org. Created 2023-11-09, last push 2026-12-11, release v2.7.3 on 2026-11-19.
+  source: gap-check devsecops-appsec Secrets (https://github.com/openbao/openbao)
+- repo: thinkst/opencanary
+  category: defensive-security
+  name: OpenCanary
+  description: Modular low-interaction honeypot daemon that emulates network services and alerts on attacker interaction.
+  tags: []
+  subcategory: Detection Engineering
+  added: '2026-12-12'
+  reason: Lightweight self-hosted deception/honeypot from Thinkst (Canary), useful for early intrusion detection on internal networks. BSD-3-Clause, created 2015-08-05, last push 2026-12-11, release v0.9.10 on 2026-09-21. Confirm subcategory (Detection Engineering vs a Deception subcategory) at scoring.
+  source: gap-check defensive-security deception (https://github.com/thinkst/opencanary)
+- repo: greenbone/openvas-scanner
+  category: offensive-security
+  name: OpenVAS Scanner
+  description: Network vulnerability scanner engine of Greenbone Community Edition, running authenticated and unauthenticated tests from a continuously updated feed.
+  tags: []
+  subcategory: Vulnerability Discovery
+  added: '2026-12-13'
+  reason: Long-standing open-source network vulnerability scanner (core of OpenVAS/Greenbone), docs at greenbone.github.io/docs. GPL-2.0, created 2018-01-22, last push 2026-12-11, release v23.53.1 on 2026-12-04. Confirm subcategory (Vulnerability Discovery vs Recon) at scoring.
+  source: gap-check offensive-security vulnerability scanning (https://github.com/greenbone/openvas-scanner)
+- repo: mandiant/flare-floss
+  category: defensive-security
+  name: FLOSS
+  description: FLARE Obfuscated String Solver that automatically extracts and deobfuscates strings from malware binaries.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-13'
+  reason: Standard malware triage tool from Mandiant FLARE, companion to capa. Apache-2.0, created 2016-03-02, last push 2026-12-10, release v3.2.0 on 2026-10-16.
+  source: gap-check defensive-security Malware Analysis (https://github.com/mandiant/flare-floss)
+- repo: VirusTotal/yara-x
+  category: defensive-security
+  name: YARA-X
+  description: Rust rewrite of YARA by VirusTotal for writing and running pattern-matching rules to identify and classify malware.
+  tags: []
+  subcategory: Malware Analysis
+  added: '2026-12-13'
+  reason: Official successor to YARA from VirusTotal, docs at virustotal.github.io/yara-x. BSD-3-Clause, created 2022-10-14, last push 2026-12-10, release v1.25.0 on 2026-11-26. Confirm subcategory (Malware Analysis vs Detection Engineering) at scoring.
+  source: gap-check defensive-security Malware Analysis (https://github.com/VirusTotal/yara-x)
