@@ -780,3 +780,30 @@ candidates:
   added: '2026-12-13'
   reason: Official successor to YARA from VirusTotal, docs at virustotal.github.io/yara-x. BSD-3-Clause, created 2022-10-14, last push 2026-12-10, release v1.25.0 on 2026-11-26. Confirm subcategory (Malware Analysis vs Detection Engineering) at scoring.
   source: gap-check defensive-security Malware Analysis (https://github.com/VirusTotal/yara-x)
+- repo: northpolesec/santa
+  category: defensive-security
+  name: Santa (North Pole Security)
+  description: Binary and file access authorization system for macOS that allowlists or blocks executions and logs process events.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-15'
+  reason: Actively maintained continuation of Google's Santa macOS application control by its original maintainers, docs at northpole.dev. Apache-2.0, created 2024-09-30, last push 2026-11-24, release 2026.10 on 2026-11-24. Confirm subcategory (Endpoint & DFIR vs a new Application Control subcategory) at scoring.
+  source: gap-check defensive-security macOS endpoint control (https://github.com/northpolesec/santa)
+- repo: splunk/security_content
+  category: defensive-security
+  name: Splunk Security Content
+  description: Open library of detections, analytic stories and playbooks mapped to MITRE ATT&CK, published as the Splunk ES Content Update.
+  tags: []
+  subcategory: Detection Engineering
+  added: '2026-12-15'
+  reason: Large vendor-maintained detection rule corpus with docs at research.splunk.com, useful as reference even outside Splunk. Apache-2.0, created 2018-12-18, last push 2026-12-15, release v6.12.0 on 2026-12-02. Rules target Splunk SPL, so note vendor lock-in at scoring.
+  source: gap-check defensive-security Detection Engineering (https://github.com/splunk/security_content)
+- repo: deepfence/ThreatMapper
+  category: cloud-kubernetes-security
+  name: ThreatMapper
+  description: Open-source CNAPP that scans cloud, Kubernetes, container and host workloads for vulnerabilities, secrets, malware and compliance issues and ranks attack paths.
+  tags: []
+  subcategory: Cloud Posture
+  added: '2026-12-15'
+  reason: Self-hosted cloud-native application protection platform with docs at threatmapper.org. Apache-2.0, created 2020-02-06, last push 2026-06-01, latest release v2.5.8 on 2026-03-07. Activity has slowed (no push since June), so check maintenance at scoring and consider Watchlist.
+  source: earlier routine shortlist / gap-check cloud-kubernetes-security CNAPP (https://github.com/deepfence/ThreatMapper)
