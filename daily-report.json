@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T10:43:45.274020+00:00",
+  "generated": "2026-12-15T16:39:49.616656+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -32,9 +32,89 @@
   ],
   "new_releases": [
     {
+      "repo": "Kilo-Org/kilocode",
+      "tag": "v7.9.0",
+      "published_at": "2026-12-15T14:55:59Z"
+    },
+    {
       "repo": "can1357/oh-my-pi",
       "tag": "v19.6.1",
       "published_at": "2026-12-14T07:13:31Z"
+    },
+    {
+      "repo": "QwenLM/qwen-code",
+      "tag": "sdk-typescript-v0.1.54",
+      "published_at": "2026-12-15T15:20:00Z"
+    },
+    {
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.347",
+      "published_at": "2026-12-14T19:55:28Z"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "tag": "v22.4.0",
+      "published_at": "2026-12-14T23:03:21Z"
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "tag": "langchain-core==1.9.5",
+      "published_at": "2026-12-14T21:09:50Z"
+    },
+    {
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpointconformance==0.0.3",
+      "published_at": "2026-12-14T23:05:17Z"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "tag": "v1.113.5",
+      "published_at": "2026-12-15T04:05:24Z"
+    },
+    {
+      "repo": "peass-ng/PEASS-ng",
+      "tag": "20261215-121e17a7",
+      "published_at": "2026-12-15T06:22:24Z"
+    },
+    {
+      "repo": "wazuh/wazuh",
+      "tag": "v5.0.0",
+      "published_at": "2026-12-15T12:52:24Z"
+    },
+    {
+      "repo": "OpenCTI-Platform/opencti",
+      "tag": "7.261215.0",
+      "published_at": "2026-12-15T14:32:07Z"
+    },
+    {
+      "repo": "OISF/suricata",
+      "tag": "suricata-8.0.9",
+      "published_at": "2026-12-15T14:13:39Z"
+    },
+    {
+      "repo": "DataDog/stratus-red-team",
+      "tag": "v2.39.0",
+      "published_at": "2026-12-14T16:47:21Z"
+    },
+    {
+      "repo": "DefectDojo/django-DefectDojo",
+      "tag": "3.6.100",
+      "published_at": "2026-12-14T22:27:20Z"
+    },
+    {
+      "repo": "jdx/mise",
+      "tag": "v2026.12.9",
+      "published_at": "2026-12-15T11:30:45Z"
+    },
+    {
+      "repo": "junegunn/fzf",
+      "tag": "v0.76.0",
+      "published_at": "2026-12-14T13:05:08Z"
+    },
+    {
+      "repo": "Comfy-Org/ComfyUI",
+      "tag": "v0.49.0",
+      "published_at": "2026-12-15T01:20:26Z"
     },
     {
       "repo": "vercel-labs/skills",
@@ -46,7 +126,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 999
+      "days": 1000
     }
   ],
   "errors": [
