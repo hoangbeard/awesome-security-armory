@@ -807,3 +807,30 @@ candidates:
   added: '2026-12-15'
   reason: Self-hosted cloud-native application protection platform with docs at threatmapper.org. Apache-2.0, created 2020-02-06, last push 2026-06-01, latest release v2.5.8 on 2026-03-07. Activity has slowed (no push since June), so check maintenance at scoring and consider Watchlist.
   source: earlier routine shortlist / gap-check cloud-kubernetes-security CNAPP (https://github.com/deepfence/ThreatMapper)
+- repo: google/tsunami-security-scanner
+  category: offensive-security
+  name: Tsunami
+  description: Extensible network security scanner from Google that fingerprints exposed services and runs plugins to detect high-severity, verifiable vulnerabilities with low false positives.
+  tags: []
+  subcategory: Vulnerability Scanning
+  added: '2026-12-16'
+  reason: Google-maintained general-purpose vulnerability scanner with a plugin model and docs in repo. Apache-2.0, created 2020-06-03, last push 2026-11-16, release v0.2.0 on 2026-02-19. Plugins live in a separate repo (google/tsunami-security-scanner-plugins); check release cadence at scoring.
+  source: gap-check offensive-security Vulnerability Scanning (https://github.com/google/tsunami-security-scanner)
+- repo: ossf/malicious-packages
+  category: devsecops-appsec
+  name: OpenSSF Malicious Packages
+  description: Open database of malicious open-source packages (npm, PyPI, crates.io and more) published in OSV format for use by scanners and registries.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-16'
+  reason: OpenSSF-run feed of confirmed malicious packages consumed via OSV, useful for supply-chain blocking and detection. Apache-2.0, created 2023-03-09, last push 2026-12-16. Data repository rather than a tool and has no releases; confirm fit and subcategory at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/ossf/malicious-packages)
+- repo: cisagov/ScubaGear
+  category: cloud-kubernetes-security
+  name: ScubaGear
+  description: CISA assessment tool that checks Microsoft 365 tenant configuration against the SCuBA secure configuration baselines and produces reports.
+  tags: []
+  subcategory: Cloud Posture
+  added: '2026-12-16'
+  reason: CISA-maintained M365 posture assessment with docs and baselines in repo. Created 2022-07-21, last push 2026-12-15, release v2.0.0 on 2026-10-22. License is CC0-1.0, which is not OSI-approved, so Watchlist only per the license gate; PowerShell/Windows only.
+  source: gap-check cloud-kubernetes-security SaaS/M365 posture (https://github.com/cisagov/ScubaGear)
