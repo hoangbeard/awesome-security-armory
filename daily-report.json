@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T16:39:49.616656+00:00",
+  "generated": "2026-12-16T10:17:54.269559+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -37,24 +37,39 @@
       "published_at": "2026-12-15T14:55:59Z"
     },
     {
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.74.0",
+      "published_at": "2026-12-15T21:16:30Z"
+    },
+    {
+      "repo": "openai/codex",
+      "tag": "rust-v0.178.0",
+      "published_at": "2026-12-15T22:13:51Z"
+    },
+    {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.6.1",
-      "published_at": "2026-12-14T07:13:31Z"
+      "tag": "v19.7.0",
+      "published_at": "2026-12-15T20:31:17Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.54",
-      "published_at": "2026-12-15T15:20:00Z"
+      "tag": "sdk-typescript-v0.1.55",
+      "published_at": "2026-12-15T20:26:20Z"
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.347",
-      "published_at": "2026-12-14T19:55:28Z"
+      "tag": "v2.1.348",
+      "published_at": "2026-12-15T20:07:02Z"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v22.4.0",
-      "published_at": "2026-12-14T23:03:21Z"
+      "tag": "v22.5.0",
+      "published_at": "2026-12-16T08:10:22Z"
+    },
+    {
+      "repo": "vercel/ai",
+      "tag": "@ai-sdk/xai@5.0.64",
+      "published_at": "2026-12-15T23:29:25Z"
     },
     {
       "repo": "langchain-ai/langchain",
@@ -63,8 +78,8 @@
     },
     {
       "repo": "langchain-ai/langgraph",
-      "tag": "checkpointconformance==0.0.3",
-      "published_at": "2026-12-14T23:05:17Z"
+      "tag": "cli==0.5.2",
+      "published_at": "2026-12-15T17:57:10Z"
     },
     {
       "repo": "BerriAI/litellm",
@@ -72,9 +87,14 @@
       "published_at": "2026-12-15T04:05:24Z"
     },
     {
+      "repo": "cisco-ai-defense/mcp-scanner",
+      "tag": "4.8.9",
+      "published_at": "2026-12-15T23:46:06Z"
+    },
+    {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261215-121e17a7",
-      "published_at": "2026-12-15T06:22:24Z"
+      "tag": "20261216-710a5638",
+      "published_at": "2026-12-16T02:23:38Z"
     },
     {
       "repo": "wazuh/wazuh",
@@ -102,6 +122,11 @@
       "published_at": "2026-12-14T22:27:20Z"
     },
     {
+      "repo": "astral-sh/uv",
+      "tag": "0.13.16",
+      "published_at": "2026-12-16T03:51:36Z"
+    },
+    {
       "repo": "jdx/mise",
       "tag": "v2026.12.9",
       "published_at": "2026-12-15T11:30:45Z"
@@ -117,6 +142,11 @@
       "published_at": "2026-12-15T01:20:26Z"
     },
     {
+      "repo": "NVIDIA/SkillSpector",
+      "tag": "v2.14.0",
+      "published_at": "2026-12-15T18:20:47Z"
+    },
+    {
       "repo": "vercel-labs/skills",
       "tag": "v1.11.0",
       "published_at": "2026-12-14T05:32:03Z"
@@ -126,7 +156,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1000
+      "days": 1001
     }
   ],
   "errors": [
