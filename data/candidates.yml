@@ -834,3 +834,30 @@ candidates:
   added: '2026-12-16'
   reason: CISA-maintained M365 posture assessment with docs and baselines in repo. Created 2022-07-21, last push 2026-12-15, release v2.0.0 on 2026-10-22. License is CC0-1.0, which is not OSI-approved, so Watchlist only per the license gate; PowerShell/Windows only.
   source: gap-check cloud-kubernetes-security SaaS/M365 posture (https://github.com/cisagov/ScubaGear)
+- repo: coreruleset/coreruleset
+  category: defensive-security
+  name: OWASP CRS
+  description: OWASP Core Rule Set, generic attack-detection rules for ModSecurity and compatible WAFs (Coraza and others) covering SQLi, XSS, RCE and other OWASP Top 10 classes.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-17'
+  reason: OWASP flagship WAF rule set with docs site (coreruleset.org) and regular releases. Apache-2.0, created 2020-05-13, last push 2026-12-17, release v4.31.0 on 2026-11-23. Rule set rather than a standalone tool; subcategory could be a new Web Application Firewall bucket, confirm at scoring.
+  source: gap-check defensive-security WAF (https://github.com/coreruleset/coreruleset)
+- repo: safedep/vet
+  category: devsecops-appsec
+  name: vet
+  description: Software supply chain security tool that scans dependencies for vulnerabilities, malicious packages and policy violations, with CEL-based policy as code for CI gating.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-17'
+  reason: Actively maintained OSS supply-chain gate with docs and GitHub Action. Apache-2.0, created 2022-12-30, last push 2026-12-16, release v1.20.0 on 2026-10-07. Vendor-backed (SafeDep); malicious-package lookups can use a SafeDep cloud API, note privacy at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/safedep/vet)
+- repo: VoltAgent/awesome-claude-code-subagents
+  category: ai-skills
+  name: Awesome Claude Code Subagents
+  description: Curated collection of Claude Code subagent definitions grouped by domain, including security, code review, infrastructure and language specialists.
+  tags: []
+  subcategory: Coding Workflows
+  added: '2026-12-17'
+  reason: Large community subagent pack for Claude Code with install instructions in README. MIT, created 2025-07-30, last push 2026-12-13, no releases. Same org as VoltAgent/awesome-agent-skills (already listed); check overlap, quality of the security subagents and star growth at scoring.
+  source: gap-check ai-skills subagent packs (https://github.com/VoltAgent/awesome-claude-code-subagents)
