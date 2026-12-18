@@ -861,3 +861,30 @@ candidates:
   added: '2026-12-17'
   reason: Large community subagent pack for Claude Code with install instructions in README. MIT, created 2025-07-30, last push 2026-12-13, no releases. Same org as VoltAgent/awesome-agent-skills (already listed); check overlap, quality of the security subagents and star growth at scoring.
   source: gap-check ai-skills subagent packs (https://github.com/VoltAgent/awesome-claude-code-subagents)
+- repo: kubernetes-sigs/security-profiles-operator
+  category: cloud-kubernetes-security
+  name: Security Profiles Operator
+  description: Kubernetes SIG operator that manages, records and binds seccomp, SELinux and AppArmor security profiles across cluster nodes.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-18'
+  reason: Official Kubernetes SIG project for cluster-wide seccomp/SELinux/AppArmor profile lifecycle with in-repo docs and recording workflows. Apache-2.0, created 2020-04-24, last push 2026-12-17, release v1.1.3 on 2026-12-01. Confirm fit under Runtime Security vs Kubernetes Posture at scoring.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/kubernetes-sigs/security-profiles-operator)
+- repo: corazawaf/coraza
+  category: defensive-security
+  name: OWASP Coraza WAF
+  description: Enterprise-grade Go web application firewall library compatible with ModSecurity SecLang and OWASP Core Rule Set, supporting Envoy, Caddy and Traefik.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-18'
+  reason: OWASP flagship Go WAF engine with docs at coraza.io and active maintenance, pairing directly with coreruleset/coreruleset. Apache-2.0, created 2020-05-27, last push 2026-12-17, release v3.8.2 on 2026-12-16. Primarily a library/plugin engine rather than a standalone appliance; confirm WAF/Intrusion Prevention bucket at scoring.
+  source: gap-check defensive-security WAF (https://github.com/corazawaf/coraza)
+- repo: spiffe/spire
+  category: cloud-kubernetes-security
+  name: SPIRE
+  description: CNCF graduated SPIFFE Runtime Environment that performs node and workload attestation and issues short-lived X.509 and JWT SVIDs for zero-trust service identity.
+  tags: []
+  subcategory: Workload Identity
+  added: '2026-12-18'
+  reason: CNCF Graduated workload identity platform with thorough docs at spiffe.io and frequent releases. Apache-2.0, created 2017-08-11, last push 2026-12-17, release v1.16.1 on 2026-12-14. Subcategory Workload Identity is new under cloud-kubernetes-security (or could map to Runtime Security); confirm at scoring.
+  source: gap-check cloud-kubernetes-security Workload Identity (https://github.com/spiffe/spire)
