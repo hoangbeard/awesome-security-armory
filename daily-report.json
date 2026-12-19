@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T02:07:58.319053+00:00",
+  "generated": "2026-12-19T02:07:47.388753+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -33,13 +33,13 @@
   "new_releases": [
     {
       "repo": "Kilo-Org/kilocode",
-      "tag": "v7.9.0",
-      "published_at": "2026-12-15T14:55:59Z"
+      "tag": "v7.10.0",
+      "published_at": "2026-12-18T15:37:12Z"
     },
     {
       "repo": "anomalyco/opencode",
-      "tag": "v2.6.3",
-      "published_at": "2026-12-17T20:43:56Z"
+      "tag": "v2.6.4",
+      "published_at": "2026-12-18T11:30:33Z"
     },
     {
       "repo": "cline/cline",
@@ -62,9 +62,14 @@
       "published_at": "2026-12-17T17:58:54Z"
     },
     {
+      "repo": "OpenHands/OpenHands",
+      "tag": "v1.57.0",
+      "published_at": "2026-12-18T20:34:48Z"
+    },
+    {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.8.0",
-      "published_at": "2026-12-17T23:54:58Z"
+      "tag": "v19.8.2",
+      "published_at": "2026-12-18T06:43:42Z"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -73,8 +78,8 @@
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.352",
-      "published_at": "2026-12-17T18:35:15Z"
+      "tag": "v2.1.353",
+      "published_at": "2026-12-18T20:34:55Z"
     },
     {
       "repo": "charmbracelet/crush",
@@ -83,18 +88,23 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v22.6.0",
-      "published_at": "2026-12-17T14:25:07Z"
+      "tag": "v22.7.0",
+      "published_at": "2026-12-18T13:55:32Z"
     },
     {
       "repo": "Jeffallan/claude-skills",
-      "tag": "v0.6.1",
-      "published_at": "2026-12-17T14:17:47Z"
+      "tag": "v0.6.2",
+      "published_at": "2026-12-18T18:31:52Z"
     },
     {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/alibaba@1.0.82",
-      "published_at": "2026-12-17T23:04:50Z"
+      "tag": "@ai-sdk/vue@3.0.351",
+      "published_at": "2026-12-18T20:58:22Z"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "tag": "v2.9.0",
+      "published_at": "2026-12-18T07:16:33Z"
     },
     {
       "repo": "ggml-org/llama.cpp",
@@ -102,9 +112,19 @@
       "published_at": "2026-12-16T10:52:54Z"
     },
     {
+      "repo": "openai/openai-agents-python",
+      "tag": "v0.28.0",
+      "published_at": "2026-12-18T17:02:54Z"
+    },
+    {
       "repo": "langchain-ai/langchain",
       "tag": "langchain-core==1.9.5",
       "published_at": "2026-12-14T21:09:50Z"
+    },
+    {
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.54",
+      "published_at": "2026-12-19T01:12:48Z"
     },
     {
       "repo": "pydantic/pydantic-ai",
@@ -113,18 +133,23 @@
     },
     {
       "repo": "langchain-ai/langgraph",
-      "tag": "1.3.4",
-      "published_at": "2026-12-16T17:53:02Z"
+      "tag": "1.3.5",
+      "published_at": "2026-12-18T16:12:26Z"
     },
     {
       "repo": "ollama/ollama",
-      "tag": "v0.40.23",
-      "published_at": "2026-12-14T20:48:44Z"
+      "tag": "v0.40.24",
+      "published_at": "2026-12-17T22:05:01Z"
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "tag": "v2.4.0",
+      "published_at": "2026-12-18T23:33:21Z"
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.114.0",
-      "published_at": "2026-12-16T19:32:16Z"
+      "tag": "v1.114.1",
+      "published_at": "2026-12-18T05:02:38Z"
     },
     {
       "repo": "cisco-ai-defense/mcp-scanner",
@@ -155,6 +180,11 @@
       "repo": "OISF/suricata",
       "tag": "suricata-8.0.9",
       "published_at": "2026-12-15T14:13:39Z"
+    },
+    {
+      "repo": "MISP/MISP",
+      "tag": "v3.0.1",
+      "published_at": "2026-12-18T16:27:01Z"
     },
     {
       "repo": "Velocidex/velociraptor",
@@ -207,6 +237,11 @@
       "published_at": "2026-12-17T19:23:53Z"
     },
     {
+      "repo": "step-security/harden-runner",
+      "tag": "v2.24.1",
+      "published_at": "2026-12-18T17:01:25Z"
+    },
+    {
       "repo": "astral-sh/uv",
       "tag": "0.14.0",
       "published_at": "2026-12-17T22:59:47Z"
@@ -233,8 +268,8 @@
     },
     {
       "repo": "jdx/mise",
-      "tag": "v2026.12.11",
-      "published_at": "2026-12-17T20:35:51Z"
+      "tag": "v2026.12.12",
+      "published_at": "2026-12-18T16:58:24Z"
     },
     {
       "repo": "junegunn/fzf",
@@ -261,7 +296,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1003
+      "days": 1004
     }
   ],
   "errors": [
@@ -271,11 +306,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r43"
+            "r20"
           ],
           "locations": [
             {
-              "line": 1206,
+              "line": 562,
               "column": 5
             }
           ],
@@ -289,11 +324,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r45"
+            "r22"
           ],
           "locations": [
             {
-              "line": 1262,
+              "line": 618,
               "column": 5
             }
           ],
