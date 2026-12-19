@@ -888,3 +888,30 @@ candidates:
   added: '2026-12-18'
   reason: CNCF Graduated workload identity platform with thorough docs at spiffe.io and frequent releases. Apache-2.0, created 2017-08-11, last push 2026-12-17, release v1.16.1 on 2026-12-14. Subcategory Workload Identity is new under cloud-kubernetes-security (or could map to Runtime Security); confirm at scoring.
   source: gap-check cloud-kubernetes-security Workload Identity (https://github.com/spiffe/spire)
+- repo: stackrox/kube-linter
+  category: cloud-kubernetes-security
+  name: KubeLinter
+  description: Static analysis tool that checks Kubernetes YAML files and Helm charts for security misconfigurations and production readiness best practices.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-19'
+  reason: Mature Red Hat/StackRox OSS static analyzer for Kubernetes manifests and Helm charts with docs at docs.kubelinter.io and local CLI execution. Apache-2.0, created 2020-08-13, last push 2026-12-16, release v0.8.3 on 2026-03-10.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/stackrox/kube-linter)
+- repo: FairwindsOps/polaris
+  category: cloud-kubernetes-security
+  name: Polaris
+  description: Kubernetes configuration validation CLI, dashboard and admission webhook that audits clusters and manifests for security, efficiency and reliability best practices.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-19'
+  reason: Actively maintained Kubernetes posture auditor with frequent releases, local CLI/in-cluster webhook modes and docs at fairwinds.com/polaris. Apache-2.0, created 2018-11-15, last push 2026-12-17, release v10.2.9 on 2026-12-17.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/FairwindsOps/polaris)
+- repo: owasp-modsecurity/ModSecurity
+  category: defensive-security
+  name: OWASP ModSecurity
+  description: Open-source cross-platform web application firewall (WAF) engine (libmodsecurity v3) for Nginx, Apache and IIS, executing OWASP Core Rule Set SecLang rules.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-19'
+  reason: OWASP-stewarded standard WAF engine pairing directly with coreruleset/coreruleset alongside Coraza. Apache-2.0, created 2011-02-02, last push 2026-12-14, release v3.0.18 on 2026-12-14. Confirm WAF/Intrusion Prevention bucket at scoring.
+  source: gap-check defensive-security WAF (https://github.com/owasp-modsecurity/ModSecurity)
