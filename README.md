@@ -27,29 +27,29 @@ Tags: 🤖 uses AI · 💰 open-core or a paid edition · ⚠️ license is not 
 
 ## AI Coding Agents & Harness
 
-8 Main, 8 Watchlist.
+7 Main, 9 Watchlist.
 
-### Main (8)
+### Main (7)
 
-- [kilocode](https://github.com/Kilo-Org/kilocode) - Open-source AI coding agent for VS Code and JetBrains. 🤖 💰 · ⭐ 28.3k · 🕒 2026-12 · 🎯 83.5 · IDE Agents.
-- [cline](https://github.com/cline/cline) - Autonomous coding agent extension for VS Code with human-in-the-loop approvals. 🤖 · ⭐ 72.2k · 🕒 2026-12 · 🎯 82.2 · IDE Agents.
-- [gemini-cli](https://github.com/google-gemini/gemini-cli) - Google's open-source AI agent that brings Gemini to the terminal. 🤖 · ⭐ 110k · 🕒 2026-12 · 🎯 84.7 · Terminal Agents.
-- [codex](https://github.com/openai/codex) - OpenAI's lightweight coding agent that runs in the terminal. 🤖 · ⭐ 138.3k · 🕒 2026-12 · 🎯 86.8 · Terminal Agents.
-- [goose](https://github.com/aaif-goose/goose) - Extensible local AI agent that automates engineering tasks via MCP. 🤖 · ⭐ 57.6k · 🕒 2026-12 · 🎯 83.5 · Agent Harness.
-- [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for autonomous software development agents. 🤖 💰 · ⭐ 95.5k · 🕒 2026-12 · 🎯 78.8 · Autonomous Agents.
+- [kilocode](https://github.com/Kilo-Org/kilocode) - Open-source AI coding agent for VS Code and JetBrains. 🤖 💰 · ⭐ 28.4k · 🕒 2026-12 · 🎯 89.5 · IDE Agents.
+- [cline](https://github.com/cline/cline) - Autonomous coding agent extension for VS Code with human-in-the-loop approvals. 🤖 · ⭐ 72.3k · 🕒 2026-12 · 🎯 83.6 · IDE Agents.
+- [gemini-cli](https://github.com/google-gemini/gemini-cli) - Google's open-source AI agent that brings Gemini to the terminal. 🤖 · ⭐ 110.1k · 🕒 2026-12 · 🎯 84.4 · Terminal Agents.
+- [codex](https://github.com/openai/codex) - OpenAI's lightweight coding agent that runs in the terminal. 🤖 · ⭐ 139.3k · 🕒 2026-12 · 🎯 85.9 · Terminal Agents.
+- [goose](https://github.com/aaif-goose/goose) - Extensible local AI agent that automates engineering tasks via MCP. 🤖 · ⭐ 57.9k · 🕒 2026-12 · 🎯 83.6 · Agent Harness.
+- [OpenHands](https://github.com/OpenHands/OpenHands) - Platform for autonomous software development agents. 🤖 💰 · ⭐ 95.9k · 🕒 2026-12 · 🎯 83.4 · Autonomous Agents.
 - [continue](https://github.com/continuedev/continue) - Open-source AI code assistant and agent for IDEs and CI. 🤖 💰 · ⭐ 36.7k · 🕒 2026-12 · 🎯 73.2 · IDE Agents.
-- [qwen-code](https://github.com/QwenLM/qwen-code) - Terminal coding agent optimized for Qwen models. 🤖 · ⭐ 31.4k · 🕒 2026-12 · 🎯 82.5 · Terminal Agents.
 
-### Watchlist (8)
+### Watchlist (9)
 
-- [opencode](https://github.com/anomalyco/opencode) - Open-source terminal coding agent that works with many model providers. 🤖 · ⭐ 232.9k · 🕒 2026-12 · 🎯 93.6 · Terminal Agents.
-- [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - Plugin-based agent harness from DeepSeek for building and running coding agents. 🤖 🌱 · ⭐ 294.6k · 🕒 2026-12 · 🎯 78.5 · Agent Harness.
-- [oh-my-pi](https://github.com/can1357/oh-my-pi) - Coding agent with an integrated IDE, built by Stencil Labs. 🤖 · ⭐ 41.1k · 🕒 2026-12 · 🎯 84.3 · IDE Agents.
-- [claude-code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal. 🤖 💰 ⚠️ · ⭐ 159.2k · 🕒 2026-12 · 🎯 72.9 · Terminal Agents.
-- [crush](https://github.com/charmbracelet/crush) - Glamorous terminal AI coding agent from Charm. 🤖 ⚠️ · ⭐ 29.7k · 🕒 2026-12 · 🎯 75.7 · Terminal Agents.
-- [aider](https://github.com/Aider-AI/aider) - AI pair programming in the terminal with git-aware edits. 🤖 · ⭐ 50.5k · 🕒 2026-05 · 🎯 58 · Terminal Agents.
-- [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that resolves GitHub issues autonomously using LLMs. 🤖 · ⭐ 21k · 🕒 2026-12 · 🎯 64.4 · Autonomous Agents.
-- [grok-build](https://github.com/xai-org/grok-build) - xAI's coding agent harness and terminal UI. 🤖 🌱 · ⭐ 28.3k · 🕒 2026-09 · 🎯 56.5 · Agent Harness.
+- [opencode](https://github.com/anomalyco/opencode) - Open-source terminal coding agent that works with many model providers. 🤖 · ⭐ 234.7k · 🕒 2026-12 · 🎯 93.2 · Terminal Agents.
+- [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - Plugin-based agent harness from DeepSeek for building and running coding agents. 🤖 🌱 · ⭐ 297.9k · 🕒 2026-12 · 🎯 78.7 · Agent Harness.
+- [oh-my-pi](https://github.com/can1357/oh-my-pi) - Coding agent with an integrated IDE, built by Stencil Labs. 🤖 · ⭐ 41.5k · 🕒 2026-12 · 🎯 90.1 · IDE Agents.
+- [qwen-code](https://github.com/QwenLM/qwen-code) - Terminal coding agent optimized for Qwen models. 🤖 · ⭐ 31.5k · 🕒 2026-12 · 🎯 82.7 · Terminal Agents.
+- [claude-code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal. 🤖 💰 ⚠️ · ⭐ 159.9k · 🕒 2026-12 · 🎯 72.2 · Terminal Agents.
+- [crush](https://github.com/charmbracelet/crush) - Glamorous terminal AI coding agent from Charm. 🤖 ⚠️ · ⭐ 29.8k · 🕒 2026-12 · 🎯 76.7 · Terminal Agents.
+- [aider](https://github.com/Aider-AI/aider) - AI pair programming in the terminal with git-aware edits. 🤖 · ⭐ 50.5k · 🕒 2026-05 · 🎯 59.3 · Terminal Agents.
+- [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that resolves GitHub issues autonomously using LLMs. 🤖 · ⭐ 21k · 🕒 2026-12 · 🎯 64 · Autonomous Agents.
+- [grok-build](https://github.com/xai-org/grok-build) - xAI's coding agent harness and terminal UI. 🤖 🌱 · ⭐ 28.3k · 🕒 2026-09 · 🎯 55.7 · Agent Harness.
 
 ## AI Skills
 
@@ -57,40 +57,40 @@ Tags: 🤖 uses AI · 💰 open-core or a paid edition · ⚠️ license is not 
 
 ### Main (13)
 
-- [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - Large catalog of reusable skills for Claude Code, Codex, Cursor, and Gemini CLI, with a local index and plugin packaging. 🤖 · ⭐ 51.5k · 🕒 2026-12 · 🎯 92.6 · Skill Indexes.
-- [awesome-copilot](https://github.com/github/awesome-copilot) - GitHub's community library of Copilot instructions, agents, skills, and hooks. 🤖 · ⭐ 42.1k · 🕒 2026-12 · 🎯 89.2 · Vendor Skills.
-- [nvidia-skills](https://github.com/NVIDIA/skills) - NVIDIA's agent skills for CUDA, RAG, simulation, and other NVIDIA product workflows. 🤖 · ⭐ 4.5k · 🕒 2026-12 · 🎯 84 · Vendor Skills.
-- [agent-skills](https://github.com/addyosmani/agent-skills) - Engineering skill pack for AI coding agents. 🤖 · ⭐ 124.6k · 🕒 2026-12 · 🎯 82 · Coding Workflows.
+- [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - Large catalog of reusable skills for Claude Code, Codex, Cursor, and Gemini CLI, with a local index and plugin packaging. 🤖 · ⭐ 52.6k · 🕒 2026-12 · 🎯 92.2 · Skill Indexes.
+- [awesome-copilot](https://github.com/github/awesome-copilot) - GitHub's community library of Copilot instructions, agents, skills, and hooks. 🤖 · ⭐ 42.3k · 🕒 2026-12 · 🎯 89.3 · Vendor Skills.
+- [nvidia-skills](https://github.com/NVIDIA/skills) - NVIDIA's agent skills for CUDA, RAG, simulation, and other NVIDIA product workflows. 🤖 · ⭐ 4.6k · 🕒 2026-12 · 🎯 84.4 · Vendor Skills.
+- [agent-skills](https://github.com/addyosmani/agent-skills) - Engineering skill pack for AI coding agents. 🤖 · ⭐ 125.9k · 🕒 2026-12 · 🎯 82.4 · Coding Workflows.
 - [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - Curated index of agent skills from vendor teams and the community for Claude Code, Codex, Gemini CLI, and Cursor. 🤖 · Skill Indexes.
-- [claude-skills](https://github.com/alirezarezvani/claude-skills) - Broad skill pack for coding agents, including engineering skills and non-engineering workflows such as marketing and operations. 🤖 · ⭐ 31.2k · 🕒 2026-12 · 🎯 81.3 · Coding Workflows.
-- [agents](https://github.com/wshobson/agents) - Markdown plugins, skills, and commands for several coding agents, generated per tool from one source. 🤖 · ⭐ 43.6k · 🕒 2026-12 · 🎯 74.3 · Coding Workflows.
-- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of Claude Code plugins. 🤖 · ⭐ 49.8k · 🕒 2026-12 · 🎯 71.3 · Vendor Skills.
-- [gemini-skills](https://github.com/google-gemini/gemini-skills) - Skills for the Gemini API, SDK, and agent integrations. 🤖 · ⭐ 5.3k · 🕒 2026-12 · 🎯 70.6 · Vendor Skills.
-- [fullstack-skills](https://github.com/Jeffallan/claude-skills) - Skill pack of full-stack development workflows for Claude Code. 🤖 · ⭐ 12.7k · 🕒 2026-12 · 🎯 80.1 · Coding Workflows.
-- [clawsec](https://github.com/prompt-security/clawsec) - Security skill suite that checks agent configuration drift, skill integrity, and local audit findings. 🤖 · ⭐ 1.1k · 🕒 2026-12 · 🎯 67.4 · Security Skills.
-- [buildwithclaude](https://github.com/davepoon/buildwithclaude) - Directory of Claude skills, agents, commands, hooks, and plugins. 🤖 · ⭐ 3.9k · 🕒 2026-12 · 🎯 71.8 · Skill Indexes.
-- [ECC](https://github.com/affaan-m/ECC) - Skill and harness pack for coding agents, covering memory, security checks, and research-first workflows. 🤖 · ⭐ 322.5k · 🕒 2026-12 · 🎯 90.8 · Coding Workflows.
+- [claude-skills](https://github.com/alirezarezvani/claude-skills) - Broad skill pack for coding agents, including engineering skills and non-engineering workflows such as marketing and operations. 🤖 · ⭐ 31.5k · 🕒 2026-12 · 🎯 81.3 · Coding Workflows.
+- [agents](https://github.com/wshobson/agents) - Markdown plugins, skills, and commands for several coding agents, generated per tool from one source. 🤖 · ⭐ 44k · 🕒 2026-12 · 🎯 76.3 · Coding Workflows.
+- [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of Claude Code plugins. 🤖 · ⭐ 50.3k · 🕒 2026-12 · 🎯 70.6 · Vendor Skills.
+- [gemini-skills](https://github.com/google-gemini/gemini-skills) - Skills for the Gemini API, SDK, and agent integrations. 🤖 · ⭐ 7.4k · 🕒 2026-12 · 🎯 72.6 · Vendor Skills.
+- [fullstack-skills](https://github.com/Jeffallan/claude-skills) - Skill pack of full-stack development workflows for Claude Code. 🤖 · ⭐ 12.8k · 🕒 2026-12 · 🎯 81.1 · Coding Workflows.
+- [clawsec](https://github.com/prompt-security/clawsec) - Security skill suite that checks agent configuration drift, skill integrity, and local audit findings. 🤖 · ⭐ 1.1k · 🕒 2026-12 · 🎯 67.8 · Security Skills.
+- [buildwithclaude](https://github.com/davepoon/buildwithclaude) - Directory of Claude skills, agents, commands, hooks, and plugins. 🤖 · ⭐ 3.9k · 🕒 2026-12 · 🎯 74.9 · Skill Indexes.
+- [ECC](https://github.com/affaan-m/ECC) - Skill and harness pack for coding agents, covering memory, security checks, and research-first workflows. 🤖 · ⭐ 325.6k · 🕒 2026-12 · 🎯 90.5 · Coding Workflows.
 
 ### Watchlist (18)
 
-- [sentry-skills](https://github.com/getsentry/skills) - Agent skills the Sentry team uses for development. 🤖 · ⭐ 1.2k · 🕒 2026-12 · 🎯 63.8 · Vendor Skills.
-- [engineer-skills](https://github.com/mattpocock/skills) - Personal engineering skills published from a coding agent's skills directory. 🤖 · ⭐ 346.5k · 🕒 2026-12 · 🎯 72.1 · Coding Workflows.
-- [superpowers](https://github.com/obra/superpowers) - Skills framework and software-development workflow pack for coding agents. 🤖 · ⭐ 337.4k · 🕒 2026-12 · 🎯 69.3 · Coding Workflows.
-- [claude-red](https://github.com/SnailSploit/Claude-Red) - Curated offensive-security skills for coding agents, packaged as SKILL.md playbooks. 🤖 · ⭐ 12.1k · 🕒 2026-11 · 🎯 61.9 · Security Skills.
-- [google-skills](https://github.com/google/skills) - Agent skills for Google products and technologies. 🤖 · ⭐ 26.1k · 🕒 2026-12 · 🎯 65.5 · Vendor Skills.
-- [microsoft-skills](https://github.com/microsoft/skills) - Microsoft skills, MCP servers, and Agents.md files that ground coding agents in SDK usage. 🤖 · ⭐ 3.3k · 🕒 2026-12 · 🎯 70.6 · Vendor Skills.
-- [trailofbits-skills](https://github.com/trailofbits/skills) - Trail of Bits skills for security research, vulnerability detection, and audit workflows. 🤖 ⚠️ · ⭐ 8.8k · 🕒 2026-12 · 🎯 56.5 · Security Skills.
-- [supabase-agent-skills](https://github.com/supabase/agent-skills) - Agent skills for developers using Supabase from a coding agent. 🤖 · ⭐ 3.2k · 🕒 2026-12 · 🎯 64.5 · Vendor Skills.
-- [vercel-agent-skills](https://github.com/vercel-labs/agent-skills) - Vercel's official collection of agent skills. 🤖 ⚠️ · ⭐ 35.9k · 🕒 2026-12 · 🎯 59.1 · Vendor Skills.
-- [agentskills](https://github.com/agentskills/agentskills) - Specification and documentation for the Agent Skills format used by coding agents. 🤖 · ⭐ 28.1k · 🕒 2026-11 · 🎯 57.7 · Skill Format.
-- [openai-plugins](https://github.com/openai/plugins) - OpenAI's Codex plugins repository, which the deprecated skills catalog points to. 🤖 ⚠️ · ⭐ 8.7k · 🕒 2026-12 · 🎯 51.7 · Vendor Skills.
-- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill for multi-phase security audits that emits machine-readable findings. 🤖 🌱 · ⭐ 87.2k · 🕒 2026-12 · 🎯 50.6 · Security Skills.
-- [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) - Curated list of Claude skills. 🤖 ⚠️ · ⭐ 10.5k · 🕒 2026-11 · 🎯 49.4 · Skill Indexes.
-- [openai-skills](https://github.com/openai/skills) - Deprecated skills catalog for Codex. 🤖 ⚠️ · ⭐ 29.6k · 🕒 2026-10 · 🎯 50.4 · Vendor Skills.
-- [anthropic-skills](https://github.com/anthropics/skills) - Anthropic's public examples of Agent Skills for Claude. 🤖 ⚠️ · ⭐ 207.8k · 🕒 2026-12 · 🎯 49.6 · Vendor Skills.
-- [cursor-plugins](https://github.com/cursor/plugins) - Cursor's plugin specification and official plugins. 🤖 ⚠️ · ⭐ 24.2k · 🕒 2026-12 · 🎯 57.5 · Vendor Skills.
-- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - Curated Cursor rules files for project-specific agent behavior. 🤖 · ⭐ 41.2k · 🕒 2026-05 · 🎯 51.1 · Cursor Rules.
-- [SecuritySkills](https://github.com/UnitOneAI/SecuritySkills) - Security skills for coding agents, mapped to OWASP, NIST, MITRE ATT&CK, and CIS. 🤖 · ⭐ 129 · 🕒 2026-06 · 🎯 51.1 · Security Skills.
+- [sentry-skills](https://github.com/getsentry/skills) - Agent skills the Sentry team uses for development. 🤖 · ⭐ 1.3k · 🕒 2026-12 · 🎯 69.5 · Vendor Skills.
+- [engineer-skills](https://github.com/mattpocock/skills) - Personal engineering skills published from a coding agent's skills directory. 🤖 · ⭐ 353.7k · 🕒 2026-12 · 🎯 72.6 · Coding Workflows.
+- [superpowers](https://github.com/obra/superpowers) - Skills framework and software-development workflow pack for coding agents. 🤖 · ⭐ 341.2k · 🕒 2026-12 · 🎯 68.9 · Coding Workflows.
+- [claude-red](https://github.com/SnailSploit/Claude-Red) - Curated offensive-security skills for coding agents, packaged as SKILL.md playbooks. 🤖 · ⭐ 12.8k · 🕒 2026-11 · 🎯 61.7 · Security Skills.
+- [google-skills](https://github.com/google/skills) - Agent skills for Google products and technologies. 🤖 · ⭐ 26.3k · 🕒 2026-12 · 🎯 66.3 · Vendor Skills.
+- [microsoft-skills](https://github.com/microsoft/skills) - Microsoft skills, MCP servers, and Agents.md files that ground coding agents in SDK usage. 🤖 · ⭐ 3.4k · 🕒 2026-12 · 🎯 70.9 · Vendor Skills.
+- [trailofbits-skills](https://github.com/trailofbits/skills) - Trail of Bits skills for security research, vulnerability detection, and audit workflows. 🤖 ⚠️ · ⭐ 9.1k · 🕒 2026-12 · 🎯 56.2 · Security Skills.
+- [supabase-agent-skills](https://github.com/supabase/agent-skills) - Agent skills for developers using Supabase from a coding agent. 🤖 · ⭐ 3.3k · 🕒 2026-12 · 🎯 64.6 · Vendor Skills.
+- [vercel-agent-skills](https://github.com/vercel-labs/agent-skills) - Vercel's official collection of agent skills. 🤖 ⚠️ · ⭐ 36.2k · 🕒 2026-12 · 🎯 59 · Vendor Skills.
+- [agentskills](https://github.com/agentskills/agentskills) - Specification and documentation for the Agent Skills format used by coding agents. 🤖 · ⭐ 28.3k · 🕒 2026-11 · 🎯 57.6 · Skill Format.
+- [openai-plugins](https://github.com/openai/plugins) - OpenAI's Codex plugins repository, which the deprecated skills catalog points to. 🤖 ⚠️ · ⭐ 12.4k · 🕒 2026-12 · 🎯 53.2 · Vendor Skills.
+- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill for multi-phase security audits that emits machine-readable findings. 🤖 🌱 · ⭐ 89.2k · 🕒 2026-12 · 🎯 70.2 · Security Skills.
+- [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) - Curated list of Claude skills. 🤖 ⚠️ · ⭐ 10.6k · 🕒 2026-11 · 🎯 47.8 · Skill Indexes.
+- [openai-skills](https://github.com/openai/skills) - Deprecated skills catalog for Codex. 🤖 ⚠️ · ⭐ 30.6k · 🕒 2026-10 · 🎯 50.4 · Vendor Skills.
+- [anthropic-skills](https://github.com/anthropics/skills) - Anthropic's public examples of Agent Skills for Claude. 🤖 ⚠️ · ⭐ 210.2k · 🕒 2026-12 · 🎯 49.6 · Vendor Skills.
+- [cursor-plugins](https://github.com/cursor/plugins) - Cursor's plugin specification and official plugins. 🤖 ⚠️ · ⭐ 26.6k · 🕒 2026-12 · 🎯 58.4 · Vendor Skills.
+- [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - Curated Cursor rules files for project-specific agent behavior. 🤖 · ⭐ 41.3k · 🕒 2026-05 · 🎯 55 · Cursor Rules.
+- [SecuritySkills](https://github.com/UnitOneAI/SecuritySkills) - Security skills for coding agents, mapped to OWASP, NIST, MITRE ATT&CK, and CIS. 🤖 · ⭐ 133 · 🕒 2026-06 · 🎯 51 · Security Skills.
 
 ## LLM, Agent Framework & MCP
 
@@ -98,20 +98,20 @@ Tags: 🤖 uses AI · 💰 open-core or a paid edition · ⚠️ license is not 
 
 ### Main (14)
 
-- [ai](https://github.com/vercel/ai) - TypeScript toolkit for building AI applications and agents. 🤖 · ⭐ 28.5k · 🕒 2026-12 · 🎯 86.6 · SDKs & Gateways.
-- [vllm](https://github.com/vllm-project/vllm) - High-throughput, memory-efficient LLM inference and serving engine. 🤖 · ⭐ 98.8k · 🕒 2026-12 · 🎯 84 · Inference Serving.
-- [servers](https://github.com/modelcontextprotocol/servers) - Reference Model Context Protocol (MCP) server implementations. 🤖 · ⭐ 92.8k · 🕒 2026-12 · 🎯 87.5 · MCP.
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) - LLM inference in C/C++ with broad hardware support. 🤖 · ⭐ 139.2k · 🕒 2026-12 · 🎯 85.4 · Local Inference.
-- [openai-agents-python](https://github.com/openai/openai-agents-python) - Lightweight Python framework for multi-agent workflows from OpenAI. 🤖 · ⭐ 31.2k · 🕒 2026-12 · 🎯 88.8 · Agent Frameworks.
-- [LangChain](https://github.com/langchain-ai/langchain) - Framework for building LLM-powered applications and agents. 🤖 💰 · ⭐ 150.8k · 🕒 2026-12 · 🎯 84.4 · Agent Frameworks.
-- [crewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing, collaborative AI agents. 🤖 💰 · ⭐ 61.8k · 🕒 2026-12 · 🎯 84.3 · Agent Frameworks.
-- [pydantic-ai](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team. 🤖 · ⭐ 21.7k · 🕒 2026-12 · 🎯 89.9 · Agent Frameworks.
-- [browser-use](https://github.com/browser-use/browser-use) - Library that lets AI agents control a web browser. 🤖 💰 · ⭐ 123.4k · 🕒 2026-12 · 🎯 79.7 · Browser Agents.
-- [langgraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-actor agent workflows as graphs. 🤖 💰 · ⭐ 46.3k · 🕒 2026-12 · 🎯 83.5 · Agent Frameworks.
-- [llama_index](https://github.com/run-llama/llama_index) - Data framework for building RAG and agent applications over your data. 🤖 💰 · ⭐ 53.3k · 🕒 2026-12 · 🎯 80.3 · RAG & Data.
-- [ollama](https://github.com/ollama/ollama) - Run and manage open LLMs locally with a simple CLI and API. 🤖 · ⭐ 190.1k · 🕒 2026-12 · 🎯 81.7 · Local Inference.
-- [python-sdk](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP servers and clients. 🤖 · ⭐ 25.1k · 🕒 2026-12 · 🎯 75.7 · MCP.
-- [litellm](https://github.com/BerriAI/litellm) - Python SDK and proxy gateway to call 100+ LLM APIs in OpenAI format. 🤖 💰 · ⭐ 65.1k · 🕒 2026-12 · 🎯 87.1 · SDKs & Gateways.
+- [ai](https://github.com/vercel/ai) - TypeScript toolkit for building AI applications and agents. 🤖 · ⭐ 28.7k · 🕒 2026-12 · 🎯 90 · SDKs & Gateways.
+- [vllm](https://github.com/vllm-project/vllm) - High-throughput, memory-efficient LLM inference and serving engine. 🤖 · ⭐ 99.2k · 🕒 2026-12 · 🎯 84 · Inference Serving.
+- [servers](https://github.com/modelcontextprotocol/servers) - Reference Model Context Protocol (MCP) server implementations. 🤖 · ⭐ 93k · 🕒 2026-12 · 🎯 95.5 · MCP.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - LLM inference in C/C++ with broad hardware support. 🤖 · ⭐ 140k · 🕒 2026-12 · 🎯 86 · Local Inference.
+- [openai-agents-python](https://github.com/openai/openai-agents-python) - Lightweight Python framework for multi-agent workflows from OpenAI. 🤖 · ⭐ 31.4k · 🕒 2026-12 · 🎯 90.8 · Agent Frameworks.
+- [LangChain](https://github.com/langchain-ai/langchain) - Framework for building LLM-powered applications and agents. 🤖 💰 · ⭐ 151k · 🕒 2026-12 · 🎯 83.3 · Agent Frameworks.
+- [crewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing, collaborative AI agents. 🤖 💰 · ⭐ 62.1k · 🕒 2026-12 · 🎯 86.2 · Agent Frameworks.
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai) - Type-safe Python agent framework from the Pydantic team. 🤖 · ⭐ 21.8k · 🕒 2026-12 · 🎯 90 · Agent Frameworks.
+- [browser-use](https://github.com/browser-use/browser-use) - Library that lets AI agents control a web browser. 🤖 💰 · ⭐ 124k · 🕒 2026-12 · 🎯 83.4 · Browser Agents.
+- [langgraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-actor agent workflows as graphs. 🤖 💰 · ⭐ 46.6k · 🕒 2026-12 · 🎯 83.7 · Agent Frameworks.
+- [llama_index](https://github.com/run-llama/llama_index) - Data framework for building RAG and agent applications over your data. 🤖 💰 · ⭐ 53.3k · 🕒 2026-12 · 🎯 80.2 · RAG & Data.
+- [ollama](https://github.com/ollama/ollama) - Run and manage open LLMs locally with a simple CLI and API. 🤖 · ⭐ 190.9k · 🕒 2026-12 · 🎯 81.6 · Local Inference.
+- [python-sdk](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK for building MCP servers and clients. 🤖 · ⭐ 25.2k · 🕒 2026-12 · 🎯 74.8 · MCP.
+- [litellm](https://github.com/BerriAI/litellm) - Python SDK and proxy gateway to call 100+ LLM APIs in OpenAI format. 🤖 💰 · ⭐ 65.4k · 🕒 2026-12 · 🎯 87.7 · SDKs & Gateways.
 
 ### Watchlist (0)
 
@@ -124,22 +124,22 @@ None this round.
 ### Main (10)
 
 - [PyRIT](https://github.com/microsoft/PyRIT) - Python Risk Identification Tool for red teaming generative AI systems. 🤖 · ⭐ 5.4k · 🕒 2026-12 · 🎯 96.5 · LLM Red Teaming.
-- [promptfoo](https://github.com/promptfoo/promptfoo) - Test, evaluate and red-team LLM apps and agents from the CLI or CI. 🤖 💰 · ⭐ 28.3k · 🕒 2026-12 · 🎯 94.6 · LLM Red Teaming.
+- [promptfoo](https://github.com/promptfoo/promptfoo) - Test, evaluate and red-team LLM apps and agents from the CLI or CI. 🤖 💰 · ⭐ 28.7k · 🕒 2026-12 · 🎯 94.4 · LLM Red Teaming.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation and testing library for LLM agents and ML models. 🤖 💰 · ⭐ 6k · 🕒 2026-12 · 🎯 85.3 · LLM Red Teaming.
-- [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable guardrails to LLM-based conversational systems. 🤖 · ⭐ 7.7k · 🕒 2026-12 · 🎯 87.2 · Guardrails.
-- [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner that probes for jailbreaks, leaks and other failures. 🤖 · ⭐ 10.4k · 🕒 2026-12 · 🎯 81.5 · LLM Red Teaming.
-- [presidio](https://github.com/data-privacy-stack/presidio) - SDK for detecting and anonymizing PII in text and images. ⭐ 12.3k · 🕒 2026-12 · 🎯 77 · Data Protection.
-- [agent-scan](https://github.com/snyk/agent-scan) - Scanner for security issues in AI agents and MCP server configurations. 🤖 · ⭐ 3.3k · 🕒 2026-12 · 🎯 81.4 · Agent & MCP Scanning.
-- [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Python library for ML security: evasion, poisoning, extraction and inference attacks and defenses. 🤖 · ⭐ 6.4k · 🕒 2026-12 · 🎯 79.2 · Adversarial ML.
-- [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scanner for finding security risks in MCP servers and tools. 🤖 · ⭐ 1.1k · 🕒 2026-12 · 🎯 74.6 · Agent & MCP Scanning.
-- [agentic_security](https://github.com/msoedov/agentic_security) - Vulnerability scanner and red-teaming kit for agentic LLM workflows. 🤖 · ⭐ 2.1k · 🕒 2026-12 · 🎯 82.3 · LLM Red Teaming.
+- [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable guardrails to LLM-based conversational systems. 🤖 · ⭐ 7.7k · 🕒 2026-12 · 🎯 86.2 · Guardrails.
+- [garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner that probes for jailbreaks, leaks and other failures. 🤖 · ⭐ 10.7k · 🕒 2026-12 · 🎯 81.2 · LLM Red Teaming.
+- [presidio](https://github.com/data-privacy-stack/presidio) - SDK for detecting and anonymizing PII in text and images. ⭐ 12.4k · 🕒 2026-12 · 🎯 76.5 · Data Protection.
+- [agent-scan](https://github.com/snyk/agent-scan) - Scanner for security issues in AI agents and MCP server configurations. 🤖 · ⭐ 3.4k · 🕒 2026-12 · 🎯 82 · Agent & MCP Scanning.
+- [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Python library for ML security: evasion, poisoning, extraction and inference attacks and defenses. 🤖 · ⭐ 6.4k · 🕒 2026-12 · 🎯 80 · Adversarial ML.
+- [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scanner for finding security risks in MCP servers and tools. 🤖 · ⭐ 1.2k · 🕒 2026-12 · 🎯 80.8 · Agent & MCP Scanning.
+- [agentic_security](https://github.com/msoedov/agentic_security) - Vulnerability scanner and red-teaming kit for agentic LLM workflows. 🤖 · ⭐ 2.1k · 🕒 2026-12 · 🎯 83.2 · LLM Red Teaming.
 
 ### Watchlist (4)
 
-- [guardrails](https://github.com/guardrails-ai/guardrails) - Framework for validating and structuring LLM inputs and outputs. 🤖 💰 · ⭐ 7.7k · 🕒 2026-12 · 🎯 69 · Guardrails.
-- [deepteam](https://github.com/confident-ai/deepteam) - Framework for red teaming LLM systems with automated attacks. 🤖 · ⭐ 3.2k · 🕒 2026-12 · 🎯 60.6 · LLM Red Teaming.
-- [modelscan](https://github.com/protectai/modelscan) - Scanner that detects unsafe code in serialized ML model files. 🤖 · ⭐ 811 · 🕒 2026-09 · 🎯 55.6 · Model Supply Chain.
-- [agentic-radar](https://github.com/splx-ai/agentic-radar) - Security scanner that maps and analyzes agentic AI workflows. 🤖 · ⭐ 1.1k · 🕒 2026-11 · 🎯 62.2 · Agent & MCP Scanning.
+- [guardrails](https://github.com/guardrails-ai/guardrails) - Framework for validating and structuring LLM inputs and outputs. 🤖 💰 · ⭐ 7.7k · 🕒 2026-12 · 🎯 67.6 · Guardrails.
+- [deepteam](https://github.com/confident-ai/deepteam) - Framework for red teaming LLM systems with automated attacks. 🤖 · ⭐ 3.2k · 🕒 2026-12 · 🎯 58.5 · LLM Red Teaming.
+- [modelscan](https://github.com/protectai/modelscan) - Scanner that detects unsafe code in serialized ML model files. 🤖 · ⭐ 818 · 🕒 2026-09 · 🎯 55.3 · Model Supply Chain.
+- [agentic-radar](https://github.com/splx-ai/agentic-radar) - Security scanner that maps and analyzes agentic AI workflows. 🤖 · ⭐ 1.1k · 🕒 2026-11 · 🎯 62.1 · Agent & MCP Scanning.
 
 ## Offensive / Red Team
 
@@ -147,24 +147,24 @@ None this round.
 
 ### Main (11)
 
-- [metasploit-framework](https://github.com/rapid7/metasploit-framework) - Widely used penetration testing and exploitation framework. ⭐ 39.8k · 🕒 2026-12 · 🎯 82.1 · Exploitation.
-- [nuclei](https://github.com/projectdiscovery/nuclei) - Fast, template-based vulnerability scanner. 💰 · ⭐ 33.8k · 🕒 2026-12 · 🎯 89.7 · Vulnerability Scanning.
-- [impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols, widely used in AD attacks. ⭐ 16.4k · 🕒 2026-12 · 🎯 83.5 · Active Directory.
-- [BloodHound](https://github.com/SpecterOps/BloodHound) - Attack path analysis for Active Directory and Entra ID. 💰 · ⭐ 3.7k · 🕒 2026-12 · 🎯 78.4 · Active Directory.
-- [httpx](https://github.com/projectdiscovery/httpx) - Multi-purpose HTTP toolkit for probing hosts at scale. ⭐ 10.7k · 🕒 2026-12 · 🎯 84.5 · Recon.
-- [subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool. ⭐ 15k · 🕒 2026-12 · 🎯 84.2 · Recon.
+- [metasploit-framework](https://github.com/rapid7/metasploit-framework) - Widely used penetration testing and exploitation framework. ⭐ 39.9k · 🕒 2026-12 · 🎯 82.7 · Exploitation.
+- [nuclei](https://github.com/projectdiscovery/nuclei) - Fast, template-based vulnerability scanner. 💰 · ⭐ 33.9k · 🕒 2026-12 · 🎯 90 · Vulnerability Scanning.
+- [impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols, widely used in AD attacks. ⭐ 16.4k · 🕒 2026-12 · 🎯 83.8 · Active Directory.
+- [BloodHound](https://github.com/SpecterOps/BloodHound) - Attack path analysis for Active Directory and Entra ID. 💰 · ⭐ 3.7k · 🕒 2026-12 · 🎯 78 · Active Directory.
+- [httpx](https://github.com/projectdiscovery/httpx) - Multi-purpose HTTP toolkit for probing hosts at scale. ⭐ 10.8k · 🕒 2026-12 · 🎯 85.1 · Recon.
+- [subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool. ⭐ 15k · 🕒 2026-12 · 🎯 84.3 · Recon.
 - [Empire](https://github.com/BC-SECURITY/Empire) - Post-exploitation and adversary emulation C2 framework. ⭐ 5.4k · 🕒 2026-11 · 🎯 80.9 · C2 & Post-Exploitation.
-- [PEASS-ng](https://github.com/peass-ng/PEASS-ng) - Privilege escalation enumeration scripts for Linux, Windows and macOS. ⭐ 21k · 🕒 2026-12 · 🎯 78.7 · Privilege Escalation.
-- [strix](https://github.com/usestrix/strix) - Autonomous AI agents that pentest applications and suggest fixes. 🤖 💰 · ⭐ 80.3k · 🕒 2026-12 · 🎯 74.8 · AI Pentest Agents.
-- [pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for penetration testing tasks. 🤖 · ⭐ 36.2k · 🕒 2026-12 · 🎯 69.1 · AI Pentest Agents.
-- [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection detection and database takeover tool. ⭐ 39.2k · 🕒 2026-12 · 🎯 77.4 · Web.
+- [PEASS-ng](https://github.com/peass-ng/PEASS-ng) - Privilege escalation enumeration scripts for Linux, Windows and macOS. ⭐ 21k · 🕒 2026-12 · 🎯 78.8 · Privilege Escalation.
+- [strix](https://github.com/usestrix/strix) - Autonomous AI agents that pentest applications and suggest fixes. 🤖 💰 · ⭐ 81.3k · 🕒 2026-12 · 🎯 75.5 · AI Pentest Agents.
+- [pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for penetration testing tasks. 🤖 · ⭐ 36.6k · 🕒 2026-12 · 🎯 68.8 · AI Pentest Agents.
+- [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection detection and database takeover tool. ⭐ 39.3k · 🕒 2026-12 · 🎯 77.7 · Web.
 
 ### Watchlist (4)
 
-- [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) - AI-powered offensive security agent harness. 🤖 · ⭐ 4.2k · 🕒 2026-12 · 🎯 81.8 · AI Pentest Agents.
-- [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer written in Go. ⭐ 17.2k · 🕒 2026-09 · 🎯 65.9 · Web.
-- [feroxbuster](https://github.com/epi052/feroxbuster) - Fast recursive content discovery tool written in Rust. ⭐ 8.2k · 🕒 2026-12 · 🎯 60.4 · Web.
-- [amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and asset discovery. ⭐ 15.6k · 🕒 2026-12 · 🎯 56.5 · Recon.
+- [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) - AI-powered offensive security agent harness. 🤖 · ⭐ 4.4k · 🕒 2026-12 · 🎯 81.6 · AI Pentest Agents.
+- [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer written in Go. ⭐ 17.2k · 🕒 2026-09 · 🎯 65.3 · Web.
+- [feroxbuster](https://github.com/epi052/feroxbuster) - Fast recursive content discovery tool written in Rust. ⭐ 8.2k · 🕒 2026-12 · 🎯 61.8 · Web.
+- [amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and asset discovery. ⭐ 15.7k · 🕒 2026-12 · 🎯 55 · Recon.
 
 ## Defensive / Blue Team
 
@@ -172,24 +172,24 @@ None this round.
 
 ### Main (11)
 
-- [wazuh](https://github.com/wazuh/wazuh) - Open-source XDR and SIEM platform for threat detection and compliance. 💰 · ⭐ 18.2k · 🕒 2026-12 · 🎯 91.1 · SIEM & XDR.
-- [zeek](https://github.com/zeek/zeek) - Network security monitoring and traffic analysis framework. ⭐ 8.4k · 🕒 2026-12 · 🎯 90.3 · Network Security Monitoring.
-- [plaso](https://github.com/log2timeline/plaso) - Super timeline generation for digital forensics. ⭐ 2.2k · 🕒 2026-11 · 🎯 83.7 · Endpoint & DFIR.
-- [opencti](https://github.com/OpenCTI-Platform/opencti) - Open cyber threat intelligence platform. 💰 · ⭐ 10.6k · 🕒 2026-12 · 🎯 88 · Threat Intelligence.
-- [suricata](https://github.com/OISF/suricata) - High-performance network IDS, IPS and security monitoring engine. ⭐ 7k · 🕒 2026-12 · 🎯 86.8 · Network Security Monitoring.
-- [MISP](https://github.com/MISP/MISP) - Threat intelligence sharing platform. ⭐ 6.8k · 🕒 2026-12 · 🎯 85 · Threat Intelligence.
-- [osquery](https://github.com/osquery/osquery) - SQL-powered endpoint visibility and monitoring framework. ⭐ 23.9k · 🕒 2026-12 · 🎯 85.6 · Endpoint & DFIR.
-- [velociraptor](https://github.com/Velocidex/velociraptor) - Endpoint visibility, collection and DFIR tool using VQL. ⭐ 4.6k · 🕒 2026-12 · 🎯 84.1 · Endpoint & DFIR.
-- [yara](https://github.com/VirusTotal/yara) - Pattern-matching tool for identifying and classifying malware. ⭐ 10.1k · 🕒 2026-12 · 🎯 75.6 · Detection Engineering.
-- [Shuffle](https://github.com/Shuffle/Shuffle) - Open-source SOAR and security automation platform. 💰 · ⭐ 2.5k · 🕒 2026-12 · 🎯 81.3 · SOAR.
-- [capa](https://github.com/mandiant/capa) - Identifies capabilities in executable files. ⭐ 6.4k · 🕒 2026-12 · 🎯 73.4 · Malware Analysis.
+- [wazuh](https://github.com/wazuh/wazuh) - Open-source XDR and SIEM platform for threat detection and compliance. 💰 · ⭐ 18.3k · 🕒 2026-12 · 🎯 91 · SIEM & XDR.
+- [zeek](https://github.com/zeek/zeek) - Network security monitoring and traffic analysis framework. ⭐ 8.4k · 🕒 2026-12 · 🎯 90.2 · Network Security Monitoring.
+- [plaso](https://github.com/log2timeline/plaso) - Super timeline generation for digital forensics. ⭐ 2.2k · 🕒 2026-11 · 🎯 83.4 · Endpoint & DFIR.
+- [opencti](https://github.com/OpenCTI-Platform/opencti) - Open cyber threat intelligence platform. 💰 · ⭐ 10.7k · 🕒 2026-12 · 🎯 87.1 · Threat Intelligence.
+- [suricata](https://github.com/OISF/suricata) - High-performance network IDS, IPS and security monitoring engine. ⭐ 7k · 🕒 2026-12 · 🎯 87.3 · Network Security Monitoring.
+- [MISP](https://github.com/MISP/MISP) - Threat intelligence sharing platform. ⭐ 6.8k · 🕒 2026-12 · 🎯 85.4 · Threat Intelligence.
+- [osquery](https://github.com/osquery/osquery) - SQL-powered endpoint visibility and monitoring framework. ⭐ 23.9k · 🕒 2026-12 · 🎯 85.9 · Endpoint & DFIR.
+- [velociraptor](https://github.com/Velocidex/velociraptor) - Endpoint visibility, collection and DFIR tool using VQL. ⭐ 4.6k · 🕒 2026-12 · 🎯 84.5 · Endpoint & DFIR.
+- [yara](https://github.com/VirusTotal/yara) - Pattern-matching tool for identifying and classifying malware. ⭐ 10.1k · 🕒 2026-12 · 🎯 75 · Detection Engineering.
+- [Shuffle](https://github.com/Shuffle/Shuffle) - Open-source SOAR and security automation platform. 💰 · ⭐ 2.5k · 🕒 2026-12 · 🎯 80.3 · SOAR.
+- [capa](https://github.com/mandiant/capa) - Identifies capabilities in executable files. ⭐ 6.5k · 🕒 2026-12 · 🎯 75 · Malware Analysis.
 
 ### Watchlist (4)
 
-- [hayabusa](https://github.com/Yamato-Security/hayabusa) - Fast Windows event log forensics timeline generator and threat hunting tool. ⭐ 3.6k · 🕒 2026-12 · 🎯 76.5 · Endpoint & DFIR.
-- [securityonion](https://github.com/Security-Onion-Solutions/securityonion) - Free platform for threat hunting, network monitoring and log management. 💰 ⚠️ · ⭐ 5.1k · 🕒 2026-12 · 🎯 76.4 · SIEM & XDR.
-- [sigma](https://github.com/SigmaHQ/sigma) - Generic signature format and rule repository for SIEM detections. ⚠️ · ⭐ 11.7k · 🕒 2026-12 · 🎯 71.7 · Detection Engineering.
-- [detection-rules](https://github.com/elastic/detection-rules) - Detection rules for Elastic Security. ⚠️ · ⭐ 3k · 🕒 2026-12 · 🎯 71.7 · Detection Engineering.
+- [hayabusa](https://github.com/Yamato-Security/hayabusa) - Fast Windows event log forensics timeline generator and threat hunting tool. ⭐ 3.6k · 🕒 2026-12 · 🎯 76.9 · Endpoint & DFIR.
+- [securityonion](https://github.com/Security-Onion-Solutions/securityonion) - Free platform for threat hunting, network monitoring and log management. 💰 ⚠️ · ⭐ 5.1k · 🕒 2026-12 · 🎯 75.7 · SIEM & XDR.
+- [sigma](https://github.com/SigmaHQ/sigma) - Generic signature format and rule repository for SIEM detections. ⚠️ · ⭐ 11.8k · 🕒 2026-12 · 🎯 70.8 · Detection Engineering.
+- [detection-rules](https://github.com/elastic/detection-rules) - Detection rules for Elastic Security. ⚠️ · ⭐ 3.1k · 🕒 2026-12 · 🎯 71.7 · Detection Engineering.
 
 ## Cloud & Kubernetes Security
 
@@ -197,22 +197,22 @@ None this round.
 
 ### Main (10)
 
-- [kubescape](https://github.com/kubescape/kubescape) - Kubernetes security posture, misconfiguration and vulnerability scanner. ⭐ 12.1k · 🕒 2026-12 · 🎯 95.7 · Kubernetes Posture.
-- [kyverno](https://github.com/kyverno/kyverno) - Kubernetes-native policy engine for validation, mutation and generation. ⭐ 8.4k · 🕒 2026-12 · 🎯 90.5 · Policy as Code.
-- [prowler](https://github.com/prowler-cloud/prowler) - Cloud security posture and compliance scanner for AWS, Azure, GCP and Kubernetes. 💰 · ⭐ 15.4k · 🕒 2026-12 · 🎯 92.8 · Cloud Posture.
-- [cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) - Rules engine for cloud security, cost and governance policies as code. ⭐ 6.1k · 🕒 2026-12 · 🎯 86.7 · Cloud Governance.
-- [tetragon](https://github.com/cilium/tetragon) - eBPF-based security observability and runtime enforcement. ⭐ 5.3k · 🕒 2026-12 · 🎯 92.6 · Runtime Security.
-- [falco](https://github.com/falcosecurity/falco) - Cloud-native runtime security and threat detection. ⭐ 9.7k · 🕒 2026-12 · 🎯 83.9 · Runtime Security.
+- [kubescape](https://github.com/kubescape/kubescape) - Kubernetes security posture, misconfiguration and vulnerability scanner. ⭐ 12.1k · 🕒 2026-12 · 🎯 96.4 · Kubernetes Posture.
+- [kyverno](https://github.com/kyverno/kyverno) - Kubernetes-native policy engine for validation, mutation and generation. ⭐ 8.5k · 🕒 2026-12 · 🎯 90.4 · Policy as Code.
+- [prowler](https://github.com/prowler-cloud/prowler) - Cloud security posture and compliance scanner for AWS, Azure, GCP and Kubernetes. 💰 · ⭐ 15.5k · 🕒 2026-12 · 🎯 93.2 · Cloud Posture.
+- [cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) - Rules engine for cloud security, cost and governance policies as code. ⭐ 6.1k · 🕒 2026-12 · 🎯 86.8 · Cloud Governance.
+- [tetragon](https://github.com/cilium/tetragon) - eBPF-based security observability and runtime enforcement. ⭐ 5.3k · 🕒 2026-12 · 🎯 92.4 · Runtime Security.
+- [falco](https://github.com/falcosecurity/falco) - Cloud-native runtime security and threat detection. ⭐ 9.7k · 🕒 2026-12 · 🎯 83 · Runtime Security.
 - [stackrox](https://github.com/stackrox/stackrox) - Kubernetes-native security platform for vulnerability, config and runtime checks. ⭐ 1.3k · 🕒 2026-12 · 🎯 89.5 · Kubernetes Posture.
 - [gatekeeper](https://github.com/open-policy-agent/gatekeeper) - OPA-based policy controller for Kubernetes admission control. ⭐ 4.3k · 🕒 2026-12 · 🎯 80 · Policy as Code.
-- [stratus-red-team](https://github.com/DataDog/stratus-red-team) - Granular, actionable adversary emulation for the cloud. ⭐ 2.5k · 🕒 2026-12 · 🎯 82.7 · Cloud Offensive.
-- [steampipe](https://github.com/turbot/steampipe) - Query cloud APIs and services with SQL. ⭐ 8k · 🕒 2026-12 · 🎯 88.8 · Cloud Governance.
+- [stratus-red-team](https://github.com/DataDog/stratus-red-team) - Granular, actionable adversary emulation for the cloud. ⭐ 2.5k · 🕒 2026-12 · 🎯 82.3 · Cloud Offensive.
+- [steampipe](https://github.com/turbot/steampipe) - Query cloud APIs and services with SQL. ⭐ 8k · 🕒 2026-12 · 🎯 89 · Cloud Governance.
 
 ### Watchlist (4)
 
-- [pacu](https://github.com/RhinoSecurityLabs/pacu) - AWS exploitation framework for offensive security testing. ⭐ 5.4k · 🕒 2026-11 · 🎯 72.3 · Cloud Offensive.
-- [cloudfox](https://github.com/BishopFox/cloudfox) - Finds exploitable attack paths in cloud infrastructure. ⭐ 2.6k · 🕒 2026-11 · 🎯 66.4 · Cloud Offensive.
-- [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks Kubernetes deployments against the CIS Benchmark. ⭐ 8.3k · 🕒 2026-11 · 🎯 66.7 · Kubernetes Posture.
+- [pacu](https://github.com/RhinoSecurityLabs/pacu) - AWS exploitation framework for offensive security testing. ⭐ 5.4k · 🕒 2026-11 · 🎯 70.1 · Cloud Offensive.
+- [cloudfox](https://github.com/BishopFox/cloudfox) - Finds exploitable attack paths in cloud infrastructure. ⭐ 2.7k · 🕒 2026-11 · 🎯 66.3 · Cloud Offensive.
+- [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks Kubernetes deployments against the CIS Benchmark. ⭐ 8.3k · 🕒 2026-12 · 🎯 66.2 · Kubernetes Posture.
 - [ScoutSuite](https://github.com/nccgroup/ScoutSuite) - Multi-cloud security auditing tool. ⭐ 7.9k · 🕒 2025-09 · 🎯 57.8 · Cloud Posture.
 
 ## DevSecOps / AppSec
@@ -221,25 +221,25 @@ None this round.
 
 ### Main (15)
 
-- [DependencyCheck](https://github.com/dependency-check/DependencyCheck) - OWASP software composition analysis tool that detects known-vulnerable dependencies. ⭐ 7.8k · 🕒 2026-12 · 🎯 85.7 · SCA.
-- [osv-scanner](https://github.com/google/osv-scanner) - Vulnerability scanner using the OSV.dev database. ⭐ 11.8k · 🕒 2026-12 · 🎯 88.3 · SCA.
-- [trivy](https://github.com/aquasecurity/trivy) - Scanner for vulnerabilities, misconfigurations, secrets and SBOM across containers, code and clouds. ⭐ 40.2k · 🕒 2026-12 · 🎯 86.8 · Container & SCA.
-- [cosign](https://github.com/sigstore/cosign) - Signing and verification for containers and other artifacts. ⭐ 6.5k · 🕒 2026-12 · 🎯 87 · Supply Chain.
-- [trufflehog](https://github.com/trufflesecurity/trufflehog) - Finds, verifies and analyzes leaked credentials. 💰 · ⭐ 30.1k · 🕒 2026-12 · 🎯 87.1 · Secrets.
-- [syft](https://github.com/anchore/syft) - Generates SBOMs from container images and filesystems. ⭐ 10.1k · 🕒 2026-12 · 🎯 76.8 · SBOM.
-- [grype](https://github.com/anchore/grype) - Vulnerability scanner for container images and filesystems. ⭐ 13.5k · 🕒 2026-12 · 🎯 82.9 · Container & SCA.
+- [DependencyCheck](https://github.com/dependency-check/DependencyCheck) - OWASP software composition analysis tool that detects known-vulnerable dependencies. ⭐ 7.8k · 🕒 2026-12 · 🎯 85.8 · SCA.
+- [osv-scanner](https://github.com/google/osv-scanner) - Vulnerability scanner using the OSV.dev database. ⭐ 11.8k · 🕒 2026-12 · 🎯 89.3 · SCA.
+- [trivy](https://github.com/aquasecurity/trivy) - Scanner for vulnerabilities, misconfigurations, secrets and SBOM across containers, code and clouds. ⭐ 41.2k · 🕒 2026-12 · 🎯 87 · Container & SCA.
+- [cosign](https://github.com/sigstore/cosign) - Signing and verification for containers and other artifacts. ⭐ 6.6k · 🕒 2026-12 · 🎯 87.5 · Supply Chain.
+- [trufflehog](https://github.com/trufflesecurity/trufflehog) - Finds, verifies and analyzes leaked credentials. 💰 · ⭐ 30.2k · 🕒 2026-12 · 🎯 86.5 · Secrets.
+- [syft](https://github.com/anchore/syft) - Generates SBOMs from container images and filesystems. ⭐ 10.1k · 🕒 2026-12 · 🎯 76.4 · SBOM.
+- [grype](https://github.com/anchore/grype) - Vulnerability scanner for container images and filesystems. ⭐ 13.5k · 🕒 2026-12 · 🎯 83.2 · Container & SCA.
 - [dependency-track](https://github.com/DependencyTrack/dependency-track) - SBOM-based component analysis and supply chain risk platform. ⭐ 4.6k · 🕒 2026-12 · 🎯 79 · SBOM.
-- [django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) - DevSecOps vulnerability management and ASPM platform. 💰 · ⭐ 5.4k · 🕒 2026-12 · 🎯 84.4 · ASPM.
-- [checkov](https://github.com/bridgecrewio/checkov) - Static analysis for infrastructure as code misconfigurations. 💰 · ⭐ 9.2k · 🕒 2026-12 · 🎯 82.4 · IaC.
-- [semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages with custom rules. 💰 · ⭐ 18.3k · 🕒 2026-12 · 🎯 84.6 · SAST.
-- [zaproxy](https://github.com/zaproxy/zaproxy) - OWASP ZAP web application security scanner. ⭐ 16.4k · 🕒 2026-12 · 🎯 78.8 · DAST.
-- [scorecard](https://github.com/ossf/scorecard) - Automated security health checks for open-source projects. ⭐ 5.9k · 🕒 2026-12 · 🎯 77.2 · Supply Chain.
-- [bandit](https://github.com/PyCQA/bandit) - Finds common security issues in Python code. ⭐ 8.4k · 🕒 2026-12 · 🎯 82.6 · SAST.
-- [harden-runner](https://github.com/step-security/harden-runner) - Network egress filtering and runtime security for GitHub Actions runners. 💰 · ⭐ 1.3k · 🕒 2026-12 · 🎯 80.2 · CI/CD Security.
+- [django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) - DevSecOps vulnerability management and ASPM platform. 💰 · ⭐ 5.4k · 🕒 2026-12 · 🎯 85.1 · ASPM.
+- [checkov](https://github.com/bridgecrewio/checkov) - Static analysis for infrastructure as code misconfigurations. 💰 · ⭐ 9.2k · 🕒 2026-12 · 🎯 82.1 · IaC.
+- [semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages with custom rules. 💰 · ⭐ 18.4k · 🕒 2026-12 · 🎯 85.5 · SAST.
+- [zaproxy](https://github.com/zaproxy/zaproxy) - OWASP ZAP web application security scanner. ⭐ 16.5k · 🕒 2026-12 · 🎯 79.2 · DAST.
+- [scorecard](https://github.com/ossf/scorecard) - Automated security health checks for open-source projects. ⭐ 6k · 🕒 2026-12 · 🎯 77.1 · Supply Chain.
+- [bandit](https://github.com/PyCQA/bandit) - Finds common security issues in Python code. ⭐ 8.4k · 🕒 2026-12 · 🎯 80.5 · SAST.
+- [harden-runner](https://github.com/step-security/harden-runner) - Network egress filtering and runtime security for GitHub Actions runners. 💰 · ⭐ 1.3k · 🕒 2026-12 · 🎯 78.5 · CI/CD Security.
 
 ### Watchlist (1)
 
-- [gitleaks](https://github.com/gitleaks/gitleaks) - Detects secrets like passwords and API keys in Git repos and files. ⭐ 31.8k · 🕒 2026-12 · 🎯 74.1 · Secrets.
+- [gitleaks](https://github.com/gitleaks/gitleaks) - Detects secrets like passwords and API keys in Git repos and files. ⭐ 32k · 🕒 2026-12 · 🎯 74 · Secrets.
 
 ## Software & Dev Tools
 
@@ -247,23 +247,23 @@ None this round.
 
 ### Main (11)
 
-- [uv](https://github.com/astral-sh/uv) - Extremely fast Python package and project manager written in Rust. ⭐ 93.3k · 🕒 2026-12 · 🎯 92 · Package Managers.
-- [opentofu](https://github.com/opentofu/opentofu) - Open-source infrastructure as code tool forked from Terraform. ⭐ 31.2k · 🕒 2026-12 · 🎯 90 · Infrastructure as Code.
-- [zed](https://github.com/zed-industries/zed) - High-performance multiplayer code editor with built-in AI. 🤖 · ⭐ 96.8k · 🕒 2026-12 · 🎯 84.8 · Editors.
-- [cli](https://github.com/cli/cli) - GitHub's official command-line tool. ⭐ 47.6k · 🕒 2026-12 · 🎯 90.6 · Git.
-- [ruff](https://github.com/astral-sh/ruff) - Extremely fast Python linter and formatter written in Rust. ⭐ 51.9k · 🕒 2026-12 · 🎯 90.6 · Linters.
-- [Neovim](https://github.com/neovim/neovim) - Hyperextensible Vim-based text editor. ⭐ 104.4k · 🕒 2026-12 · 🎯 82.2 · Editors.
-- [mise](https://github.com/jdx/mise) - Dev tools, env vars and task runner in one tool. ⭐ 37k · 🕒 2026-12 · 🎯 88.9 · Environment.
-- [jq](https://github.com/jqlang/jq) - Command-line JSON processor. ⭐ 36.6k · 🕒 2026-12 · 🎯 84 · CLI.
-- [lazygit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for Git commands. ⭐ 84.5k · 🕒 2026-12 · 🎯 73.7 · Git.
-- [bat](https://github.com/sharkdp/bat) - Cat clone with syntax highlighting and Git integration. ⭐ 61.8k · 🕒 2026-12 · 🎯 72.3 · CLI.
-- [ripgrep](https://github.com/BurntSushi/ripgrep) - Recursive regex search that respects .gitignore, very fast. ⭐ 71k · 🕒 2026-11 · 🎯 74 · CLI.
+- [uv](https://github.com/astral-sh/uv) - Extremely fast Python package and project manager written in Rust. ⭐ 93.5k · 🕒 2026-12 · 🎯 91.4 · Package Managers.
+- [opentofu](https://github.com/opentofu/opentofu) - Open-source infrastructure as code tool forked from Terraform. ⭐ 31.3k · 🕒 2026-12 · 🎯 90.1 · Infrastructure as Code.
+- [zed](https://github.com/zed-industries/zed) - High-performance multiplayer code editor with built-in AI. 🤖 · ⭐ 97.3k · 🕒 2026-12 · 🎯 84.4 · Editors.
+- [cli](https://github.com/cli/cli) - GitHub's official command-line tool. ⭐ 47.7k · 🕒 2026-12 · 🎯 90.1 · Git.
+- [ruff](https://github.com/astral-sh/ruff) - Extremely fast Python linter and formatter written in Rust. ⭐ 52.1k · 🕒 2026-12 · 🎯 91.5 · Linters.
+- [Neovim](https://github.com/neovim/neovim) - Hyperextensible Vim-based text editor. ⭐ 104.5k · 🕒 2026-12 · 🎯 82.9 · Editors.
+- [mise](https://github.com/jdx/mise) - Dev tools, env vars and task runner in one tool. ⭐ 37.2k · 🕒 2026-12 · 🎯 90.2 · Environment.
+- [jq](https://github.com/jqlang/jq) - Command-line JSON processor. ⭐ 36.6k · 🕒 2026-12 · 🎯 79.7 · CLI.
+- [lazygit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for Git commands. ⭐ 84.6k · 🕒 2026-12 · 🎯 75.1 · Git.
+- [bat](https://github.com/sharkdp/bat) - Cat clone with syntax highlighting and Git integration. ⭐ 61.9k · 🕒 2026-12 · 🎯 73.3 · CLI.
+- [ripgrep](https://github.com/BurntSushi/ripgrep) - Recursive regex search that respects .gitignore, very fast. ⭐ 71.2k · 🕒 2026-11 · 🎯 73.2 · CLI.
 
 ### Watchlist (3)
 
-- [tldraw](https://github.com/tldraw/tldraw) - SDK for building infinite canvas and whiteboard apps. ⚠️ · ⭐ 51.8k · 🕒 2026-12 · 🎯 77.9 · Design & UI.
-- [fzf](https://github.com/junegunn/fzf) - General-purpose command-line fuzzy finder. ⭐ 85k · 🕒 2026-12 · 🎯 71.4 · CLI.
-- [pre-commit](https://github.com/pre-commit/pre-commit) - Framework for managing multi-language Git pre-commit hooks. ⭐ 15.7k · 🕒 2026-12 · 🎯 70.6 · Git.
+- [tldraw](https://github.com/tldraw/tldraw) - SDK for building infinite canvas and whiteboard apps. ⚠️ · ⭐ 51.9k · 🕒 2026-12 · 🎯 78.1 · Design & UI.
+- [fzf](https://github.com/junegunn/fzf) - General-purpose command-line fuzzy finder. ⭐ 85k · 🕒 2026-12 · 🎯 71.5 · CLI.
+- [pre-commit](https://github.com/pre-commit/pre-commit) - Framework for managing multi-language Git pre-commit hooks. ⭐ 15.7k · 🕒 2026-12 · 🎯 68.4 · Git.
 
 ## Appendix
 

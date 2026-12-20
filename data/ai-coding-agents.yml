@@ -103,9 +103,9 @@ items:
   tags:
   - ai
   subcategory: Terminal Agents
-  tier: main
+  tier: watchlist
   added: '2026-11-09'
-  notes: 'Watchlist: anomaly: 6119 commits in 90 days (9.6 per contributor), likely automated/agent commits.'
+  notes: 'anomaly: 5468 commits in 90 days (7.9 per contributor), likely automated/agent commits'
 - repo: anthropics/claude-code
   name: claude-code
   description: Anthropic's agentic coding tool for the terminal.
