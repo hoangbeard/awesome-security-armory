@@ -915,3 +915,30 @@ candidates:
   added: '2026-12-19'
   reason: OWASP-stewarded standard WAF engine pairing directly with coreruleset/coreruleset alongside Coraza. Apache-2.0, created 2011-02-02, last push 2026-12-14, release v3.0.18 on 2026-12-14. Confirm WAF/Intrusion Prevention bucket at scoring.
   source: gap-check defensive-security WAF (https://github.com/owasp-modsecurity/ModSecurity)
+- repo: aquasecurity/trivy-operator
+  category: cloud-kubernetes-security
+  name: Trivy Operator
+  description: Kubernetes-native security toolkit that continuously scans clusters for vulnerabilities, misconfigurations, RBAC issues, secrets, and generates SBOMs as CRDs.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-20'
+  reason: Aqua Security Kubernetes-native operator extending Trivy to continuous in-cluster security reporting with docs at aquasecurity.github.io/trivy-operator/latest. Apache-2.0, created 2022-05-08, last push 2026-12-17, release v0.37.0 on 2026-12-07.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/aquasecurity/trivy-operator)
+- repo: Checkmarx/2ms
+  category: devsecops-appsec
+  name: 2ms (Too Many Secrets)
+  description: Open-source secret detection CLI that scans files, git repositories, and collaboration platforms like Confluence, Slack, and Discord for exposed credentials.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-20'
+  reason: Actively maintained Checkmarx OSS secrets scanner covering git plus chat/wiki collaboration tools with local CLI execution. Apache-2.0, created 2023-03-02, last push 2026-12-18, release v5.5.0 on 2026-12-03.
+  source: gap-check devsecops-appsec Secrets (https://github.com/Checkmarx/2ms)
+- repo: OWASP/Nettacker
+  category: offensive-security
+  name: OWASP Nettacker
+  description: Automated penetration testing and vulnerability scanning framework for information gathering, network/web vulnerability discovery, and report generation.
+  tags: []
+  subcategory: Vulnerability Scanning
+  added: '2026-12-20'
+  reason: OWASP flagship automated pentesting and vulnerability scanning framework with docs at owasp.org/nettacker and active maintenance. Apache-2.0, created 2017-04-21, last push 2026-12-20, release 0.4.1 on 2026-08-24.
+  source: gap-check offensive-security Vulnerability Scanning (https://github.com/OWASP/Nettacker)
