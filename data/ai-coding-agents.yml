@@ -19,9 +19,9 @@ items:
   tags:
   - ai
   subcategory: Terminal Agents
-  tier: main
+  tier: watchlist
   added: '2026-11-09'
-  notes: 'anomaly: 5571 commits in 90 days (5.1 per contributor), likely automated/agent commits'
+  notes: 'anomaly: 10767 commits in 90 days (9.6 per contributor), likely automated/agent commits'
 - repo: cline/cline
   name: cline
   description: Autonomous coding agent extension for VS Code with human-in-the-loop approvals.
@@ -103,9 +103,9 @@ items:
   tags:
   - ai
   subcategory: Terminal Agents
-  tier: main
+  tier: watchlist
   added: '2026-11-09'
-  notes: 'Watchlist: anomaly: 6119 commits in 90 days (9.6 per contributor), likely automated/agent commits.'
+  notes: 'anomaly: 5468 commits in 90 days (7.9 per contributor), likely automated/agent commits'
 - repo: anthropics/claude-code
   name: claude-code
   description: Anthropic's agentic coding tool for the terminal.
@@ -143,16 +143,6 @@ items:
   - ai
   subcategory: Autonomous Agents
   tier: watchlist
-  added: '2026-11-09'
-  notes: null
-- repo: TabbyML/tabby
-  name: tabby
-  description: Self-hosted AI coding assistant and code completion server.
-  tags:
-  - ai
-  - open-core
-  subcategory: Self-hosted Assistants
-  tier: main
   added: '2026-11-09'
   notes: null
 - repo: xai-org/grok-build

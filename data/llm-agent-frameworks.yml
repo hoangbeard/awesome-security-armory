@@ -132,6 +132,6 @@ items:
   - ai
   - open-core
   subcategory: SDKs & Gateways
-  tier: watchlist
+  tier: main
   added: '2026-11-09'
   notes: 'Watchlist: anomaly: 17411 commits in 90 days (8.3 per contributor), likely automated/agent commits.'

@@ -100,9 +100,9 @@ items:
   tags:
   - ai
   subcategory: Vendor Skills
-  tier: main
+  tier: watchlist
   added: '2026-11-09'
-  notes: null
+  notes: score under 65 for 2 consecutive weeks
 - repo: prompt-security/clawsec
   name: clawsec
   description: Security skill suite that checks agent configuration drift, skill integrity, and local audit findings.
