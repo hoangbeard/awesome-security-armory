@@ -44,4 +44,15 @@ fi
 git -c user.name="github-actions[bot]" \
   -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
   commit -m "$message"
-git push origin "HEAD:${branch}"
+
+for attempt in 1 2 3; do
+  if git push origin "HEAD:${branch}"; then
+    exit 0
+  fi
+  if [[ "$attempt" -eq 3 ]]; then
+    echo "failed to push to ${branch} after ${attempt} attempts" >&2
+    exit 1
+  fi
+  git fetch origin "${branch}"
+  git rebase --autostash "origin/${branch}"
+done
