@@ -216,3 +216,9 @@ removed:
   last_score: null
   reason: HTTP 404 (not found)
   source: weekly-rescore
+- repo: TabbyML/tabby
+  category: ai-coding-agents
+  removed: '2026-12-14'
+  last_score: 67.8
+  reason: archived
+  source: weekly-rescore

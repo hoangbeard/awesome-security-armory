@@ -74,9 +74,9 @@ items:
   description: Fast Windows event log forensics timeline generator and threat hunting tool.
   tags: []
   subcategory: Endpoint & DFIR
-  tier: main
+  tier: watchlist
   added: '2026-11-09'
-  notes: null
+  notes: no OSI license (⚠️)
 - repo: VirusTotal/yara
   name: yara
   description: Pattern-matching tool for identifying and classifying malware.
