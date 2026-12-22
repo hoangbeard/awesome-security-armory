@@ -780,3 +780,165 @@ candidates:
   added: '2026-12-13'
   reason: Official successor to YARA from VirusTotal, docs at virustotal.github.io/yara-x. BSD-3-Clause, created 2022-10-14, last push 2026-12-10, release v1.25.0 on 2026-11-26. Confirm subcategory (Malware Analysis vs Detection Engineering) at scoring.
   source: gap-check defensive-security Malware Analysis (https://github.com/VirusTotal/yara-x)
+- repo: northpolesec/santa
+  category: defensive-security
+  name: Santa (North Pole Security)
+  description: Binary and file access authorization system for macOS that allowlists or blocks executions and logs process events.
+  tags: []
+  subcategory: Endpoint & DFIR
+  added: '2026-12-15'
+  reason: Actively maintained continuation of Google's Santa macOS application control by its original maintainers, docs at northpole.dev. Apache-2.0, created 2024-09-30, last push 2026-11-24, release 2026.10 on 2026-11-24. Confirm subcategory (Endpoint & DFIR vs a new Application Control subcategory) at scoring.
+  source: gap-check defensive-security macOS endpoint control (https://github.com/northpolesec/santa)
+- repo: splunk/security_content
+  category: defensive-security
+  name: Splunk Security Content
+  description: Open library of detections, analytic stories and playbooks mapped to MITRE ATT&CK, published as the Splunk ES Content Update.
+  tags: []
+  subcategory: Detection Engineering
+  added: '2026-12-15'
+  reason: Large vendor-maintained detection rule corpus with docs at research.splunk.com, useful as reference even outside Splunk. Apache-2.0, created 2018-12-18, last push 2026-12-15, release v6.12.0 on 2026-12-02. Rules target Splunk SPL, so note vendor lock-in at scoring.
+  source: gap-check defensive-security Detection Engineering (https://github.com/splunk/security_content)
+- repo: deepfence/ThreatMapper
+  category: cloud-kubernetes-security
+  name: ThreatMapper
+  description: Open-source CNAPP that scans cloud, Kubernetes, container and host workloads for vulnerabilities, secrets, malware and compliance issues and ranks attack paths.
+  tags: []
+  subcategory: Cloud Posture
+  added: '2026-12-15'
+  reason: Self-hosted cloud-native application protection platform with docs at threatmapper.org. Apache-2.0, created 2020-02-06, last push 2026-06-01, latest release v2.5.8 on 2026-03-07. Activity has slowed (no push since June), so check maintenance at scoring and consider Watchlist.
+  source: earlier routine shortlist / gap-check cloud-kubernetes-security CNAPP (https://github.com/deepfence/ThreatMapper)
+- repo: google/tsunami-security-scanner
+  category: offensive-security
+  name: Tsunami
+  description: Extensible network security scanner from Google that fingerprints exposed services and runs plugins to detect high-severity, verifiable vulnerabilities with low false positives.
+  tags: []
+  subcategory: Vulnerability Scanning
+  added: '2026-12-16'
+  reason: Google-maintained general-purpose vulnerability scanner with a plugin model and docs in repo. Apache-2.0, created 2020-06-03, last push 2026-11-16, release v0.2.0 on 2026-02-19. Plugins live in a separate repo (google/tsunami-security-scanner-plugins); check release cadence at scoring.
+  source: gap-check offensive-security Vulnerability Scanning (https://github.com/google/tsunami-security-scanner)
+- repo: ossf/malicious-packages
+  category: devsecops-appsec
+  name: OpenSSF Malicious Packages
+  description: Open database of malicious open-source packages (npm, PyPI, crates.io and more) published in OSV format for use by scanners and registries.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-16'
+  reason: OpenSSF-run feed of confirmed malicious packages consumed via OSV, useful for supply-chain blocking and detection. Apache-2.0, created 2023-03-09, last push 2026-12-16. Data repository rather than a tool and has no releases; confirm fit and subcategory at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/ossf/malicious-packages)
+- repo: cisagov/ScubaGear
+  category: cloud-kubernetes-security
+  name: ScubaGear
+  description: CISA assessment tool that checks Microsoft 365 tenant configuration against the SCuBA secure configuration baselines and produces reports.
+  tags: []
+  subcategory: Cloud Posture
+  added: '2026-12-16'
+  reason: CISA-maintained M365 posture assessment with docs and baselines in repo. Created 2022-07-21, last push 2026-12-15, release v2.0.0 on 2026-10-22. License is CC0-1.0, which is not OSI-approved, so Watchlist only per the license gate; PowerShell/Windows only.
+  source: gap-check cloud-kubernetes-security SaaS/M365 posture (https://github.com/cisagov/ScubaGear)
+- repo: coreruleset/coreruleset
+  category: defensive-security
+  name: OWASP CRS
+  description: OWASP Core Rule Set, generic attack-detection rules for ModSecurity and compatible WAFs (Coraza and others) covering SQLi, XSS, RCE and other OWASP Top 10 classes.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-17'
+  reason: OWASP flagship WAF rule set with docs site (coreruleset.org) and regular releases. Apache-2.0, created 2020-05-13, last push 2026-12-17, release v4.31.0 on 2026-11-23. Rule set rather than a standalone tool; subcategory could be a new Web Application Firewall bucket, confirm at scoring.
+  source: gap-check defensive-security WAF (https://github.com/coreruleset/coreruleset)
+- repo: safedep/vet
+  category: devsecops-appsec
+  name: vet
+  description: Software supply chain security tool that scans dependencies for vulnerabilities, malicious packages and policy violations, with CEL-based policy as code for CI gating.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-17'
+  reason: Actively maintained OSS supply-chain gate with docs and GitHub Action. Apache-2.0, created 2022-12-30, last push 2026-12-16, release v1.20.0 on 2026-10-07. Vendor-backed (SafeDep); malicious-package lookups can use a SafeDep cloud API, note privacy at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/safedep/vet)
+- repo: VoltAgent/awesome-claude-code-subagents
+  category: ai-skills
+  name: Awesome Claude Code Subagents
+  description: Curated collection of Claude Code subagent definitions grouped by domain, including security, code review, infrastructure and language specialists.
+  tags: []
+  subcategory: Coding Workflows
+  added: '2026-12-17'
+  reason: Large community subagent pack for Claude Code with install instructions in README. MIT, created 2025-07-30, last push 2026-12-13, no releases. Same org as VoltAgent/awesome-agent-skills (already listed); check overlap, quality of the security subagents and star growth at scoring.
+  source: gap-check ai-skills subagent packs (https://github.com/VoltAgent/awesome-claude-code-subagents)
+- repo: kubernetes-sigs/security-profiles-operator
+  category: cloud-kubernetes-security
+  name: Security Profiles Operator
+  description: Kubernetes SIG operator that manages, records and binds seccomp, SELinux and AppArmor security profiles across cluster nodes.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-18'
+  reason: Official Kubernetes SIG project for cluster-wide seccomp/SELinux/AppArmor profile lifecycle with in-repo docs and recording workflows. Apache-2.0, created 2020-04-24, last push 2026-12-17, release v1.1.3 on 2026-12-01. Confirm fit under Runtime Security vs Kubernetes Posture at scoring.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/kubernetes-sigs/security-profiles-operator)
+- repo: corazawaf/coraza
+  category: defensive-security
+  name: OWASP Coraza WAF
+  description: Enterprise-grade Go web application firewall library compatible with ModSecurity SecLang and OWASP Core Rule Set, supporting Envoy, Caddy and Traefik.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-18'
+  reason: OWASP flagship Go WAF engine with docs at coraza.io and active maintenance, pairing directly with coreruleset/coreruleset. Apache-2.0, created 2020-05-27, last push 2026-12-17, release v3.8.2 on 2026-12-16. Primarily a library/plugin engine rather than a standalone appliance; confirm WAF/Intrusion Prevention bucket at scoring.
+  source: gap-check defensive-security WAF (https://github.com/corazawaf/coraza)
+- repo: spiffe/spire
+  category: cloud-kubernetes-security
+  name: SPIRE
+  description: CNCF graduated SPIFFE Runtime Environment that performs node and workload attestation and issues short-lived X.509 and JWT SVIDs for zero-trust service identity.
+  tags: []
+  subcategory: Workload Identity
+  added: '2026-12-18'
+  reason: CNCF Graduated workload identity platform with thorough docs at spiffe.io and frequent releases. Apache-2.0, created 2017-08-11, last push 2026-12-17, release v1.16.1 on 2026-12-14. Subcategory Workload Identity is new under cloud-kubernetes-security (or could map to Runtime Security); confirm at scoring.
+  source: gap-check cloud-kubernetes-security Workload Identity (https://github.com/spiffe/spire)
+- repo: stackrox/kube-linter
+  category: cloud-kubernetes-security
+  name: KubeLinter
+  description: Static analysis tool that checks Kubernetes YAML files and Helm charts for security misconfigurations and production readiness best practices.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-19'
+  reason: Mature Red Hat/StackRox OSS static analyzer for Kubernetes manifests and Helm charts with docs at docs.kubelinter.io and local CLI execution. Apache-2.0, created 2020-08-13, last push 2026-12-16, release v0.8.3 on 2026-03-10.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/stackrox/kube-linter)
+- repo: FairwindsOps/polaris
+  category: cloud-kubernetes-security
+  name: Polaris
+  description: Kubernetes configuration validation CLI, dashboard and admission webhook that audits clusters and manifests for security, efficiency and reliability best practices.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-19'
+  reason: Actively maintained Kubernetes posture auditor with frequent releases, local CLI/in-cluster webhook modes and docs at fairwinds.com/polaris. Apache-2.0, created 2018-11-15, last push 2026-12-17, release v10.2.9 on 2026-12-17.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/FairwindsOps/polaris)
+- repo: owasp-modsecurity/ModSecurity
+  category: defensive-security
+  name: OWASP ModSecurity
+  description: Open-source cross-platform web application firewall (WAF) engine (libmodsecurity v3) for Nginx, Apache and IIS, executing OWASP Core Rule Set SecLang rules.
+  tags: []
+  subcategory: Intrusion Prevention
+  added: '2026-12-19'
+  reason: OWASP-stewarded standard WAF engine pairing directly with coreruleset/coreruleset alongside Coraza. Apache-2.0, created 2011-02-02, last push 2026-12-14, release v3.0.18 on 2026-12-14. Confirm WAF/Intrusion Prevention bucket at scoring.
+  source: gap-check defensive-security WAF (https://github.com/owasp-modsecurity/ModSecurity)
+- repo: aquasecurity/trivy-operator
+  category: cloud-kubernetes-security
+  name: Trivy Operator
+  description: Kubernetes-native security toolkit that continuously scans clusters for vulnerabilities, misconfigurations, RBAC issues, secrets, and generates SBOMs as CRDs.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-20'
+  reason: Aqua Security Kubernetes-native operator extending Trivy to continuous in-cluster security reporting with docs at aquasecurity.github.io/trivy-operator/latest. Apache-2.0, created 2022-05-08, last push 2026-12-17, release v0.37.0 on 2026-12-07.
+  source: gap-check cloud-kubernetes-security Kubernetes Posture (https://github.com/aquasecurity/trivy-operator)
+- repo: Checkmarx/2ms
+  category: devsecops-appsec
+  name: 2ms (Too Many Secrets)
+  description: Open-source secret detection CLI that scans files, git repositories, and collaboration platforms like Confluence, Slack, and Discord for exposed credentials.
+  tags: []
+  subcategory: Secrets
+  added: '2026-12-20'
+  reason: Actively maintained Checkmarx OSS secrets scanner covering git plus chat/wiki collaboration tools with local CLI execution. Apache-2.0, created 2023-03-02, last push 2026-12-18, release v5.5.0 on 2026-12-03.
+  source: gap-check devsecops-appsec Secrets (https://github.com/Checkmarx/2ms)
+- repo: OWASP/Nettacker
+  category: offensive-security
+  name: OWASP Nettacker
+  description: Automated penetration testing and vulnerability scanning framework for information gathering, network/web vulnerability discovery, and report generation.
+  tags: []
+  subcategory: Vulnerability Scanning
+  added: '2026-12-20'
+  reason: OWASP flagship automated pentesting and vulnerability scanning framework with docs at owasp.org/nettacker and active maintenance. Apache-2.0, created 2017-04-21, last push 2026-12-20, release 0.4.1 on 2026-08-24.
+  source: gap-check offensive-security Vulnerability Scanning (https://github.com/OWASP/Nettacker)
