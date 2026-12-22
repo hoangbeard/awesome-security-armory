@@ -942,3 +942,30 @@ candidates:
   added: '2026-12-20'
   reason: OWASP flagship automated pentesting and vulnerability scanning framework with docs at owasp.org/nettacker and active maintenance. Apache-2.0, created 2017-04-21, last push 2026-12-20, release 0.4.1 on 2026-08-24.
   source: gap-check offensive-security Vulnerability Scanning (https://github.com/OWASP/Nettacker)
+- repo: NVIDIA/SkillEvaluator
+  category: ai-security
+  name: SkillEvaluator
+  description: Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, and harness compatibility checks.
+  tags: []
+  subcategory: Agent & MCP Scanning
+  added: '2026-12-22'
+  reason: Official NVIDIA framework for evaluating AI agent skills and plugins with built-in security scanning and docs at docs.nvidia.com/skills/skillevaluator, companion to NVIDIA/SkillSpector. Apache-2.0, created 2026-06-24, last push 2026-12-21, release v1.5.0 on 2026-12-16.
+  source: GitHub search agent skills security (https://github.com/NVIDIA/SkillEvaluator)
+- repo: confident-ai/deepeval
+  category: ai-security
+  name: DeepEval
+  description: Open-source LLM evaluation framework with safety, hallucination, bias, and toxicity metrics for testing LLM applications in CI/CD.
+  tags: []
+  subcategory: Guardrails
+  added: '2026-12-22'
+  reason: Widely adopted OSS LLM evaluation framework with safety and toxicity testing, companion to confident-ai/deepteam, docs at deepeval.com. Apache-2.0, created 2023-08-10, last push 2026-12-21, release python-v4.2.4 on 2026-09-22. Confirm subcategory (Guardrails vs LLM Red Teaming) at scoring.
+  source: gap-check ai-security LLM evaluation (https://github.com/confident-ai/deepeval)
+- repo: OWASP/threat-dragon
+  category: devsecops-appsec
+  name: OWASP Threat Dragon
+  description: Open-source threat modeling tool from OWASP for creating system diagrams, recording threats, and tracking mitigations in the SDLC.
+  tags: []
+  subcategory: ASPM
+  added: '2026-12-22'
+  reason: OWASP flagship open-source threat modeling web and desktop application with docs at owasp.org/projects/threat-dragon. Apache-2.0, created 2020-06-02, last push 2026-12-16, release v2.6.2 on 2026-05-10. Confirm subcategory (ASPM vs Threat Modeling) at scoring.
+  source: gap-check devsecops-appsec threat modeling (https://github.com/OWASP/threat-dragon)
