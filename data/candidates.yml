@@ -969,3 +969,30 @@ candidates:
   added: '2026-12-22'
   reason: OWASP flagship open-source threat modeling web and desktop application with docs at owasp.org/projects/threat-dragon. Apache-2.0, created 2020-06-02, last push 2026-12-16, release v2.6.2 on 2026-05-10. Confirm subcategory (ASPM vs Threat Modeling) at scoring.
   source: gap-check devsecops-appsec threat modeling (https://github.com/OWASP/threat-dragon)
+- repo: ossf/allstar
+  category: devsecops-appsec
+  name: OpenSSF Allstar
+  description: GitHub App from OpenSSF that continuously sets, checks, and enforces repository and organization security policies.
+  tags: []
+  subcategory: CI/CD Security
+  added: '2026-12-23'
+  reason: Official OpenSSF GitHub App for continuous GitHub org/repo security policy enforcement (branch protection, binary artifacts, outside collaborators). Apache-2.0, created 2021-05-25, last push 2026-12-14, release v4.7 on 2026-11-20.
+  source: gap-check devsecops-appsec CI/CD Security (https://github.com/ossf/allstar)
+- repo: in-toto/witness
+  category: devsecops-appsec
+  name: Witness
+  description: Pluggable software supply chain attestation and verification framework that automates, normalizes, and verifies artifact provenance.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-23'
+  reason: CNCF in-toto subproject for pluggable supply chain attestation and policy verification with docs at witness.dev. Apache-2.0, created 2021-12-03, last push 2026-11-23, release v0.12.0 on 2026-07-10.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/in-toto/witness)
+- repo: chainloop-dev/chainloop
+  category: devsecops-appsec
+  name: Chainloop
+  description: Open-source software supply chain and agentic SDLC attestation control plane for collecting SBOMs, VEX, SARIF, SLSA provenance, and AI session records.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-23'
+  reason: Active open-source supply chain and agentic SDLC attestation control plane built on Sigstore and in-toto with docs at docs.chainloop.dev. Apache-2.0, created 2023-03-06, last push 2026-12-22, release v1.142.3 on 2026-12-20.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/chainloop-dev/chainloop)
