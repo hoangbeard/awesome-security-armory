@@ -996,3 +996,30 @@ candidates:
   added: '2026-12-23'
   reason: Active open-source supply chain and agentic SDLC attestation control plane built on Sigstore and in-toto with docs at docs.chainloop.dev. Apache-2.0, created 2023-03-06, last push 2026-12-22, release v1.142.3 on 2026-12-20.
   source: gap-check devsecops-appsec Supply Chain (https://github.com/chainloop-dev/chainloop)
+- repo: google/capslock
+  category: devsecops-appsec
+  name: Capslock
+  description: Capability analysis CLI from Google for Go packages that traces transitive calls to privileged standard library operations to surface supply chain risk.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-24'
+  reason: Google open-source capability analyzer for Go dependencies (network, file I/O, unsafe, reflection, exec) to aid supply chain security review. BSD-3-Clause, created 2023-07-24, last push 2026-12-15, latest tag v0.3.4.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/google/capslock)
+- repo: external-secrets/external-secrets
+  category: cloud-kubernetes-security
+  name: External Secrets Operator
+  description: Kubernetes operator that integrates external secret management systems (AWS Secrets Manager, HashiCorp Vault, GCP Secret Manager, Azure Key Vault) and syncs them into Kubernetes Secrets.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-24'
+  reason: Widely adopted CNCF Kubernetes operator for syncing external secret stores into clusters with docs at external-secrets.io. Apache-2.0, created 2020-11-17, last push 2026-12-23, release v3.0.0 on 2026-12-18. Confirm subcategory (Kubernetes Posture vs Workload Identity) at scoring.
+  source: gap-check cloud-kubernetes-security Kubernetes secrets management (https://github.com/external-secrets/external-secrets)
+- repo: google/clusterfuzz
+  category: devsecops-appsec
+  name: ClusterFuzz
+  description: Scalable fuzzing infrastructure from Google that runs continuous fuzzing, crash minimization, deduplication, and regression tracking at scale.
+  tags: []
+  subcategory: Fuzzing
+  added: '2026-12-24'
+  reason: Google open-source scalable fuzzing backend powering OSS-Fuzz and Chrome fuzzing with docs at google.github.io/clusterfuzz. Apache-2.0, created 2019-01-29, last push 2026-12-22, release v2.54.0 on 2026-12-22.
+  source: gap-check devsecops-appsec Fuzzing (https://github.com/google/clusterfuzz)
