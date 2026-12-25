@@ -1023,3 +1023,30 @@ candidates:
   added: '2026-12-24'
   reason: Google open-source scalable fuzzing backend powering OSS-Fuzz and Chrome fuzzing with docs at google.github.io/clusterfuzz. Apache-2.0, created 2019-01-29, last push 2026-12-22, release v2.54.0 on 2026-12-22.
   source: gap-check devsecops-appsec Fuzzing (https://github.com/google/clusterfuzz)
+- repo: UKGovernmentBEIS/inspect_ai
+  category: ai-security
+  name: Inspect AI
+  description: Open-source evaluation framework from the UK AI Security Institute for testing LLM and AI agent security, safety, and capabilities in sandboxed environments.
+  tags: []
+  subcategory: LLM Red Teaming
+  added: '2026-12-25'
+  reason: UK AI Security Institute open-source framework for reproducible LLM and agent security/safety evaluations with sandboxed execution and docs at inspect.aisi.org.uk. MIT, created 2023-11-14, last push 2026-12-24, release 0.3.298 on 2026-12-16.
+  source: gap-check ai-security LLM evaluation & red teaming (https://github.com/UKGovernmentBEIS/inspect_ai)
+- repo: chainguard-dev/apko
+  category: devsecops-appsec
+  name: apko
+  description: Declarative OCI container image builder that constructs minimal, reproducible, distroless images directly from APK packages with built-in SBOM generation.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-25'
+  reason: Chainguard open-source tool for building minimal, reproducible distroless OCI images with embedded SBOMs and docs at apko.dev. Apache-2.0, created 2022-02-08, last push 2026-12-23, release v1.5.26 on 2026-12-23.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/chainguard-dev/apko)
+- repo: cert-manager/cert-manager
+  category: cloud-kubernetes-security
+  name: cert-manager
+  description: CNCF Graduated Kubernetes controller that automates X.509 TLS certificate issuance, renewal, and workload identity management across clusters.
+  tags: []
+  subcategory: Workload Identity
+  added: '2026-12-25'
+  reason: CNCF Graduated standard for automated TLS certificate lifecycle and workload identity in Kubernetes with docs at cert-manager.io. Apache-2.0, created 2017-05-24, last push 2026-12-25, release v1.22.0 on 2026-12-17. Confirm subcategory (Workload Identity vs Kubernetes Posture) at scoring.
+  source: gap-check cloud-kubernetes-security Kubernetes TLS & workload identity (https://github.com/cert-manager/cert-manager)
