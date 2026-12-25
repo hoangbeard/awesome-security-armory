@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:13:14.986869+00:00",
+  "generated": "2026-12-25T03:06:48.388023+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -48,28 +48,33 @@
     },
     {
       "repo": "OpenHands/OpenHands",
-      "tag": "v1.59.0",
-      "published_at": "2026-12-23T20:16:39Z"
+      "tag": "v1.60.0",
+      "published_at": "2026-12-24T11:55:30Z"
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.8.12",
-      "published_at": "2026-12-23T16:37:22Z"
+      "tag": "v19.8.14",
+      "published_at": "2026-12-24T04:57:55Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.60",
-      "published_at": "2026-12-22T06:13:22Z"
+      "tag": "sdk-typescript-v0.1.61",
+      "published_at": "2026-12-24T12:50:27Z"
     },
     {
       "repo": "anthropics/claude-code",
-      "tag": "v2.1.357",
-      "published_at": "2026-12-23T03:05:04Z"
+      "tag": "v2.1.358",
+      "published_at": "2026-12-24T03:55:01Z"
+    },
+    {
+      "repo": "charmbracelet/crush",
+      "tag": "v1.2.1",
+      "published_at": "2026-12-24T21:42:20Z"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v23.2.0",
-      "published_at": "2026-12-23T16:41:12Z"
+      "tag": "v23.3.0",
+      "published_at": "2026-12-24T16:05:03Z"
     },
     {
       "repo": "addyosmani/agent-skills",
@@ -83,8 +88,8 @@
     },
     {
       "repo": "openai/openai-agents-python",
-      "tag": "v0.29.0",
-      "published_at": "2026-12-21T21:11:58Z"
+      "tag": "v0.30.0",
+      "published_at": "2026-12-24T08:30:07Z"
     },
     {
       "repo": "langchain-ai/langchain",
@@ -102,14 +107,19 @@
       "published_at": "2026-12-22T18:54:43Z"
     },
     {
+      "repo": "ollama/ollama",
+      "tag": "v0.40.26",
+      "published_at": "2026-12-24T04:43:37Z"
+    },
+    {
       "repo": "modelcontextprotocol/python-sdk",
       "tag": "v2.4.1",
       "published_at": "2026-12-21T13:12:47Z"
     },
     {
       "repo": "BerriAI/litellm",
-      "tag": "v1.115.0",
-      "published_at": "2026-12-22T21:49:52Z"
+      "tag": "v1.115.1",
+      "published_at": "2026-12-25T02:10:08Z"
     },
     {
       "repo": "Giskard-AI/giskard-oss",
@@ -133,8 +143,8 @@
     },
     {
       "repo": "OpenCTI-Platform/opencti",
-      "tag": "7.261223.0",
-      "published_at": "2026-12-23T15:10:58Z"
+      "tag": "7.261224.0",
+      "published_at": "2026-12-24T18:03:38Z"
     },
     {
       "repo": "MISP/MISP",
@@ -178,8 +188,8 @@
     },
     {
       "repo": "jdx/mise",
-      "tag": "v2026.12.16",
-      "published_at": "2026-12-23T18:13:07Z"
+      "tag": "v2026.12.17",
+      "published_at": "2026-12-24T22:37:48Z"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -196,7 +206,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1009
+      "days": 1010
     }
   ],
   "errors": [
