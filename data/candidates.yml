@@ -1050,3 +1050,30 @@ candidates:
   added: '2026-12-25'
   reason: CNCF Graduated standard for automated TLS certificate lifecycle and workload identity in Kubernetes with docs at cert-manager.io. Apache-2.0, created 2017-05-24, last push 2026-12-25, release v1.22.0 on 2026-12-17. Confirm subcategory (Workload Identity vs Kubernetes Posture) at scoring.
   source: gap-check cloud-kubernetes-security Kubernetes TLS & workload identity (https://github.com/cert-manager/cert-manager)
+- repo: kubernetes-sigs/secrets-store-csi-driver
+  category: cloud-kubernetes-security
+  name: Secrets Store CSI Driver
+  description: Kubernetes SIG-Auth CSI driver that mounts secrets, keys, and certificates from external secret stores directly into pods as ephemeral volumes.
+  tags: []
+  subcategory: Kubernetes Posture
+  added: '2026-12-26'
+  reason: Official Kubernetes SIG-Auth driver for mounting external secrets (Vault, AWS, Azure, GCP) into pods without storing them in etcd, with docs at secrets-store-csi-driver.sigs.k8s.io. Apache-2.0, created 2019-01-03, last push 2026-12-07, release v1.6.2 on 2026-11-05. Confirm subcategory (Kubernetes Posture vs Workload Identity) at scoring.
+  source: gap-check cloud-kubernetes-security Kubernetes secrets management (https://github.com/kubernetes-sigs/secrets-store-csi-driver)
+- repo: chainguard-dev/melange
+  category: devsecops-appsec
+  name: melange
+  description: Declarative APK package builder from source code designed for reproducible, tamper-evident software supply chain builds and pairing with apko.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-26'
+  reason: Chainguard open-source declarative APK builder from source that pairs with apko for reproducible distroless container builds and SBOM attestation. Apache-2.0, created 2022-03-07, last push 2026-12-22, release v0.67.0 on 2026-12-21.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/chainguard-dev/melange)
+- repo: anchore/grant
+  category: devsecops-appsec
+  name: Grant
+  description: Open-source license scanner from Anchore that inspects container images, SBOMs, and filesystems for OSS license compliance and policy enforcement.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-26'
+  reason: Anchore open-source OSS license compliance scanner for container images, SBOMs, and filesystems complementing Syft and Grype. Apache-2.0, created 2022-12-06, last push 2026-12-25, release v0.8.1 on 2026-12-16. Confirm subcategory (Supply Chain vs SCA) at scoring.
+  source: gap-check devsecops-appsec Supply Chain & license compliance (https://github.com/anchore/grant)
