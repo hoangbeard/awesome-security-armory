@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T02:57:46.549187+00:00",
+  "generated": "2026-12-27T02:29:06.041573+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -58,8 +58,8 @@
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.61",
-      "published_at": "2026-12-24T12:50:27Z"
+      "tag": "sdk-typescript-v0.1.62",
+      "published_at": "2026-12-26T07:46:39Z"
     },
     {
       "repo": "anthropics/claude-code",
@@ -73,8 +73,8 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v23.4.0",
-      "published_at": "2026-12-25T19:22:55Z"
+      "tag": "v23.5.0",
+      "published_at": "2026-12-26T18:24:09Z"
     },
     {
       "repo": "addyosmani/agent-skills",
@@ -83,8 +83,8 @@
     },
     {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@3.0.353",
-      "published_at": "2026-12-23T22:17:34Z"
+      "tag": "@ai-sdk/vue@3.0.354",
+      "published_at": "2026-12-27T00:24:35Z"
     },
     {
       "repo": "vllm-project/vllm",
@@ -103,8 +103,13 @@
     },
     {
       "repo": "langchain-ai/langchain",
-      "tag": "langchain-core==1.9.6",
-      "published_at": "2026-12-21T06:45:44Z"
+      "tag": "langchain-core==1.9.7",
+      "published_at": "2026-12-26T22:43:08Z"
+    },
+    {
+      "repo": "crewAIInc/crewAI",
+      "tag": "1.15.55",
+      "published_at": "2026-12-26T22:01:52Z"
     },
     {
       "repo": "pydantic/pydantic-ai",
@@ -148,8 +153,8 @@
     },
     {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261222-9951953f",
-      "published_at": "2026-12-22T08:47:30Z"
+      "tag": "20261226-18476f70",
+      "published_at": "2026-12-26T10:14:00Z"
     },
     {
       "repo": "OpenCTI-Platform/opencti",
@@ -203,13 +208,18 @@
     },
     {
       "repo": "jdx/mise",
-      "tag": "v2026.12.18",
-      "published_at": "2026-12-25T10:46:39Z"
+      "tag": "v2026.12.19",
+      "published_at": "2026-12-26T10:46:17Z"
     },
     {
       "repo": "jesseduffield/lazygit",
       "tag": "v0.69.0",
       "published_at": "2026-12-25T13:45:39Z"
+    },
+    {
+      "repo": "junegunn/fzf",
+      "tag": "v0.77.0",
+      "published_at": "2026-12-26T15:57:30Z"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -226,7 +236,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1011
+      "days": 1012
     }
   ],
   "errors": [
@@ -236,11 +246,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r43"
+            "r20"
           ],
           "locations": [
             {
-              "line": 1206,
+              "line": 562,
               "column": 5
             }
           ],
@@ -254,11 +264,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r45"
+            "r22"
           ],
           "locations": [
             {
-              "line": 1262,
+              "line": 618,
               "column": 5
             }
           ],
