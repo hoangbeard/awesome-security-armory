@@ -1077,3 +1077,30 @@ candidates:
   added: '2026-12-26'
   reason: Anchore open-source OSS license compliance scanner for container images, SBOMs, and filesystems complementing Syft and Grype. Apache-2.0, created 2022-12-06, last push 2026-12-25, release v0.8.1 on 2026-12-16. Confirm subcategory (Supply Chain vs SCA) at scoring.
   source: gap-check devsecops-appsec Supply Chain & license compliance (https://github.com/anchore/grant)
+- repo: joernio/joern
+  category: devsecops-appsec
+  name: Joern
+  description: Open-source code analysis platform that builds code property graphs for C/C++, Java, JavaScript, Python, Kotlin and binaries to query for vulnerabilities.
+  tags: []
+  subcategory: SAST
+  added: '2026-12-29'
+  reason: Widely used code-property-graph engine for vulnerability research and custom SAST queries, with docs at docs.joern.io and very frequent releases. Apache-2.0, created 2019-03-14, last push 2026-12-28, release v4.0.721 on 2026-12-27.
+  source: gap-check devsecops-appsec SAST (https://github.com/joernio/joern)
+- repo: inspektor-gadget/inspektor-gadget
+  category: cloud-kubernetes-security
+  name: Inspektor Gadget
+  description: eBPF-based toolkit and framework for data collection and system inspection on Kubernetes clusters and Linux hosts, including security-relevant tracing of processes, network and syscalls.
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-29'
+  reason: CNCF sandbox eBPF inspection framework for Kubernetes/Linux useful for runtime security investigation and audit, with docs at inspektor-gadget.io. Apache-2.0, created 2019-04-16, last push 2026-12-28, release v0.59.1 on 2026-12-11. Confirm subcategory (Runtime Security vs observability scope) at scoring.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/inspektor-gadget/inspektor-gadget)
+- repo: arkime/arkime
+  category: defensive-security
+  name: Arkime
+  description: Large-scale open-source full packet capture, indexing and search system for network security monitoring and incident response.
+  tags: []
+  subcategory: Network Security Monitoring
+  added: '2026-12-29'
+  reason: Long-standing full packet capture and session search platform (formerly Moloch) used by SOC/IR teams, self-hosted, with docs at arkime.com. Apache-2.0, created 2012-07-06, last push 2026-12-28, release v6.9.3 on 2026-12-10.
+  source: gap-check defensive-security Network Security Monitoring (https://github.com/arkime/arkime)
