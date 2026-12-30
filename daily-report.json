@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T04:46:53.398818+00:00",
+  "generated": "2026-12-30T03:28:32.412382+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
@@ -37,9 +37,14 @@
       "published_at": "2026-12-28T14:39:42Z"
     },
     {
+      "repo": "anomalyco/opencode",
+      "tag": "v2.7.0",
+      "published_at": "2026-12-29T08:51:22Z"
+    },
+    {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.8.16",
-      "published_at": "2026-12-29T03:30:19Z"
+      "tag": "v19.9.0",
+      "published_at": "2026-12-29T22:29:13Z"
     },
     {
       "repo": "QwenLM/qwen-code",
@@ -48,8 +53,8 @@
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "tag": "v23.7.0",
-      "published_at": "2026-12-28T18:49:29Z"
+      "tag": "v23.8.0",
+      "published_at": "2026-12-29T17:32:58Z"
     },
     {
       "repo": "prompt-security/clawsec",
@@ -58,8 +63,8 @@
     },
     {
       "repo": "vercel/ai",
-      "tag": "@ai-sdk/vue@3.0.355",
-      "published_at": "2026-12-29T02:24:06Z"
+      "tag": "@ai-sdk/vue@3.0.356",
+      "published_at": "2026-12-29T23:53:59Z"
     },
     {
       "repo": "langchain-ai/langchain",
@@ -77,9 +82,29 @@
       "published_at": "2026-12-28T17:07:56Z"
     },
     {
+      "repo": "langchain-ai/langgraph",
+      "tag": "checkpointpostgres==3.3.1",
+      "published_at": "2026-12-29T05:17:54Z"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "tag": "v1.116.0",
+      "published_at": "2026-12-29T23:57:19Z"
+    },
+    {
       "repo": "peass-ng/PEASS-ng",
-      "tag": "20261228-09a5ca5e",
-      "published_at": "2026-12-28T17:28:10Z"
+      "tag": "20261230-074ae668",
+      "published_at": "2026-12-30T03:11:18Z"
+    },
+    {
+      "repo": "OpenCTI-Platform/opencti",
+      "tag": "7.261229.0",
+      "published_at": "2026-12-29T16:56:56Z"
+    },
+    {
+      "repo": "Yamato-Security/hayabusa",
+      "tag": "v4.7.0",
+      "published_at": "2026-12-29T11:05:49Z"
     },
     {
       "repo": "DefectDojo/django-DefectDojo",
@@ -103,15 +128,20 @@
     },
     {
       "repo": "penpot/penpot",
-      "tag": "2.20.1",
-      "published_at": "2026-12-28T21:25:10Z"
+      "tag": "2.19.6",
+      "published_at": "2026-12-29T12:39:02Z"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "tag": "v1.13.1",
+      "published_at": "2026-12-29T10:14:26Z"
     }
   ],
   "stale_push": [
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1014
+      "days": 1015
     }
   ],
   "errors": [
@@ -121,11 +151,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r43"
+            "r20"
           ],
           "locations": [
             {
-              "line": 1206,
+              "line": 562,
               "column": 5
             }
           ],
@@ -139,11 +169,11 @@
         {
           "type": "NOT_FOUND",
           "path": [
-            "r45"
+            "r22"
           ],
           "locations": [
             {
-              "line": 1262,
+              "line": 618,
               "column": 5
             }
           ],
