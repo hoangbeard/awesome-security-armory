@@ -1104,3 +1104,30 @@ candidates:
   added: '2026-12-29'
   reason: Long-standing full packet capture and session search platform (formerly Moloch) used by SOC/IR teams, self-hosted, with docs at arkime.com. Apache-2.0, created 2012-07-06, last push 2026-12-28, release v6.9.3 on 2026-12-10.
   source: gap-check defensive-security Network Security Monitoring (https://github.com/arkime/arkime)
+- repo: ossf/package-analysis
+  category: devsecops-appsec
+  name: Package Analysis
+  description: OpenSSF project that runs dynamic and static analysis of open-source packages from npm, PyPI, RubyGems, crates.io and others in a sandbox to detect malicious behavior.
+  tags: []
+  subcategory: Supply Chain
+  added: '2026-12-31'
+  reason: OpenSSF-run malicious package detection pipeline that feeds ossf/malicious-packages; self-hostable analysis with documented sandboxing. Apache-2.0, created 2021-02-12, last push 2026-12-25, release rel-39 on 2026-12-14. No standalone docs site (README/docs folder); check docs at scoring.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/ossf/package-analysis)
+- repo: neuvector/neuvector
+  category: cloud-kubernetes-security
+  name: NeuVector
+  description: 'Open-source full-lifecycle container security platform for Kubernetes: runtime protection, network segmentation (container firewall), vulnerability and compliance scanning.'
+  tags: []
+  subcategory: Runtime Security
+  added: '2026-12-31'
+  reason: SUSE's open-sourced Kubernetes container security platform with docs at open-docs.neuvector.com and regular releases. Apache-2.0, created 2021-12-17, last push 2026-12-30, release v5.7.0 on 2026-11-20. Broad platform; confirm subcategory (Runtime Security vs Kubernetes Posture) at scoring.
+  source: gap-check cloud-kubernetes-security Runtime Security (https://github.com/neuvector/neuvector)
+- repo: kubewarden/adm-controller
+  category: cloud-kubernetes-security
+  name: Kubewarden
+  description: CNCF policy engine for Kubernetes admission control where policies are WebAssembly modules written in Rust, Go, Rego and other languages.
+  tags: []
+  subcategory: Policy as Code
+  added: '2026-12-31'
+  reason: CNCF sandbox Kubernetes admission policy engine (alternative to OPA Gatekeeper/Kyverno) with docs at docs.kubewarden.io and frequent releases. Apache-2.0, created 2020-12-04, last push 2026-12-30, release v1.40.0 on 2026-12-21. Repo renamed from kubewarden/kubewarden-controller (GitHub redirect).
+  source: gap-check cloud-kubernetes-security Policy as Code (https://github.com/kubewarden/adm-controller)
