@@ -1,9 +1,12 @@
 {
-  "generated": "2026-12-30T03:28:32.412382+00:00",
+  "generated": "2026-12-31T03:38:25.875655+00:00",
   "timezone": "Asia/Saigon (UTC+7)",
   "mode": "daily",
   "checked": 186,
   "archived": [
+    {
+      "repo": "guardrails-ai/guardrails"
+    },
     {
       "repo": "RooCodeInc/Roo-Code"
     },
@@ -43,18 +46,23 @@
     },
     {
       "repo": "can1357/oh-my-pi",
-      "tag": "v19.9.0",
-      "published_at": "2026-12-29T22:29:13Z"
+      "tag": "v19.9.1",
+      "published_at": "2026-12-30T21:49:17Z"
     },
     {
       "repo": "QwenLM/qwen-code",
-      "tag": "sdk-typescript-v0.1.64",
-      "published_at": "2026-12-29T01:35:33Z"
+      "tag": "sdk-typescript-v0.1.66",
+      "published_at": "2026-12-31T02:12:05Z"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
       "tag": "v23.8.0",
       "published_at": "2026-12-29T17:32:58Z"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "tag": "0.6.22",
+      "published_at": "2026-12-30T03:30:25Z"
     },
     {
       "repo": "prompt-security/clawsec",
@@ -97,6 +105,11 @@
       "published_at": "2026-12-30T03:11:18Z"
     },
     {
+      "repo": "log2timeline/plaso",
+      "tag": "20261229",
+      "published_at": "2026-12-29T03:46:32Z"
+    },
+    {
       "repo": "OpenCTI-Platform/opencti",
       "tag": "7.261229.0",
       "published_at": "2026-12-29T16:56:56Z"
@@ -123,8 +136,8 @@
     },
     {
       "repo": "jdx/mise",
-      "tag": "v2026.12.21",
-      "published_at": "2026-12-28T11:33:57Z"
+      "tag": "v2026.12.22",
+      "published_at": "2026-12-30T11:02:54Z"
     },
     {
       "repo": "penpot/penpot",
@@ -141,7 +154,7 @@
     {
       "repo": "aquasecurity/kube-hunter",
       "pushed_at": "2024-03-19T12:30:55Z",
-      "days": 1015
+      "days": 1016
     }
   ],
   "errors": [
