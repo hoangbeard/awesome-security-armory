@@ -1131,3 +1131,30 @@ candidates:
   added: '2026-12-31'
   reason: CNCF sandbox Kubernetes admission policy engine (alternative to OPA Gatekeeper/Kyverno) with docs at docs.kubewarden.io and frequent releases. Apache-2.0, created 2020-12-04, last push 2026-12-30, release v1.40.0 on 2026-12-21. Repo renamed from kubewarden/kubewarden-controller (GitHub redirect).
   source: gap-check cloud-kubernetes-security Policy as Code (https://github.com/kubewarden/adm-controller)
+- repo: notaryproject/notation
+  category: devsecops-appsec
+  name: Notation
+  description: CNCF Notary Project CLI to sign and verify OCI artifacts and container images, with plugins for KMS/HSM-backed keys.
+  tags: []
+  subcategory: Supply Chain
+  added: '2027-01-02'
+  reason: CNCF Notary Project signing tool, an alternative to Sigstore cosign for X.509/PKI-based artifact signing, docs at notaryproject.dev. Apache-2.0, created 2020-04-20, last push 2027-01-01, latest release v1.3.2 on 2025-04-27 (release cadence slow; check maintenance at scoring).
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/notaryproject/notation)
+- repo: goodwithtech/dockle
+  category: devsecops-appsec
+  name: Dockle
+  description: Container image linter for security that checks images against CIS Docker Benchmark and Dockerfile best practices.
+  tags: []
+  subcategory: Container & SCA
+  added: '2027-01-02'
+  reason: Widely used container image security linter, complements hadolint (Dockerfile) and Trivy (vulns); docs at containers.goodwith.tech. Apache-2.0, created 2019-05-23, last push 2026-12-01, latest release v0.4.15 on 2025-01-06 (check release cadence at scoring).
+  source: gap-check devsecops-appsec Container & SCA (https://github.com/goodwithtech/dockle)
+- repo: CycloneDX/cyclonedx-cli
+  category: devsecops-appsec
+  name: CycloneDX CLI
+  description: Official OWASP CycloneDX CLI for SBOM analysis, validation, merging, diffing, signing and format conversion.
+  tags: []
+  subcategory: Supply Chain
+  added: '2027-01-02'
+  reason: Official CycloneDX tool for working with SBOMs in supply-chain pipelines alongside cdxgen/Syft, docs at cyclonedx.org. Apache-2.0, created 2020-10-22, last push 2026-10-19, release v0.33.1 on 2026-07-23.
+  source: gap-check devsecops-appsec Supply Chain (https://github.com/CycloneDX/cyclonedx-cli)
